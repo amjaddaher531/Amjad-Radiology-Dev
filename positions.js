@@ -19,7 +19,7 @@ const mat={skin:new THREE.MeshStandardMaterial({color:0x6aa8ff,transparent:true,
  bone:new THREE.MeshStandardMaterial({color:0xe3ebf7,roughness:.55}),organ:new THREE.MeshStandardMaterial({color:0xd98b7a,roughness:.6}),
  ghost:new THREE.MeshStandardMaterial({color:0xaac4ee,transparent:true,opacity:.14,roughness:.8,depthWrite:false}),
  gold:new THREE.MeshStandardMaterial({color:0xffd36b,emissive:0xffa800,emissiveIntensity:.5,roughness:.4})};
-const FILES={skin:'skin.glb',skeleton:'skeleton.glb',viscera:'viscera.glb'};const LM={};const meshes=[];const loader=new GLTFLoader();let sL=1;
+const FILES={skin:'skin.glb',skeleton:'skeleton.glb',viscera:'viscera.glb',vessels:'vessels.glb'};const LM={};const meshes=[];const loader=new GLTFLoader();let sL=1;
 const loadEl=document.getElementById('load');
 function loadLayer(k){if(LM[k])return LM[k];loadEl.style.display='block';
  LM[k]=new Promise(res=>loader.load(FILES[k],g=>{g.scene.traverse(o=>{if(!o.isMesh)return;const nm=o.userData.name||o.name;o.userData.nm=nm;o.userData.layer=k;
@@ -116,7 +116,7 @@ function build(ex){clearEq();eq=new THREE.Group();world.add(eq);const q=state.q,
  addLabel(T.clone().lerp(D,.38).add(up.clone().multiplyScalar(h/2*.6+.12)),['SID '+sidTxt,'SID '+sidTxt]);
  fade=performance.now();fdone=false}
 function table0(ex){if(!state.erect){const c=state.sk.getCenter(V(0,0,0));table(eq,state.tableTop,c.z,Math.max(2.1,state.sk.getSize(V(0,0,0)).z+.5))}}
-function buildCT(ex,q,pos,crW,headW){const bot=structBox(ex.range[0],0),top=structBox(ex.range[1],0);const yb=bot?bot.min.y-.01:1.45,yt=top?top.max.y+.01:1.75;
+function buildCT(ex,q,pos,crW,headW){const bot=structBox(ex.range[0],0),top=structBox(ex.range[1],0);let yb=bot?bot.min.y-.01:1.45,yt=top?top.max.y+.01:1.75;if(ex.rangeCm){yb=crW.y-ex.rangeCm[0]/100;yt=crW.y+ex.rangeCm[1]/100}
  const c0=V(0,0,crW.clone().sub(pos).applyQuaternion(q.clone().invert()).z);
  const uA=V(0,0,0).crossVectors(headW,V(0,1,0));if(uA.length()<.1)uA.set(1,0,0);uA.normalize();const vA=V(0,0,0).crossVectors(headW,uA).normalize();
  const gm=track(new THREE.MeshStandardMaterial({color:0x2a4a8a,roughness:.35,metalness:.5}),.5);
@@ -157,10 +157,10 @@ function goProj(k){if(k.ex)chooseExam(k.ex);else showInfo(k)}
 function renderList(){if(!CAT)return;const n=nd(path);
  const cr=['<button data-c="0">'+b('الأجهزة','Modalities')+'</button>'];path.forEach((id,i)=>{cr.push('<button data-c="'+(i+1)+'">'+b(nd(path.slice(0,i+1)).name[0],nd(path.slice(0,i+1)).name[1])+'</button>')});
  document.getElementById('crumbs').innerHTML=cr.join(' / ');document.querySelectorAll('#crumbs button').forEach(bt=>bt.onclick=()=>{path=path.slice(0,+bt.dataset.c);renderList()});
- const xr=CAT.kids.find(x=>x.id=='x-ray'),st=stat(xr);document.getElementById('prog').innerHTML=b('الأشعة السينية: '+st[1]+' فحصاً جاهزاً من '+st[0]+' وضعية مفهرسة','X-ray: '+st[1]+' exams ready out of '+st[0]+' indexed views');
+ document.getElementById('prog').innerHTML=CAT.kids.filter(x=>!x.coming).map(m=>b(m.name[0]+': '+stat(m)[0]+' وضعية',m.name[1]+': '+stat(m)[0]+' views')).join(' · ');
  const L=document.getElementById('navlist');let h='';const kids=n.kids||[];
- if(kids.length&&kids.every(k=>k.p)){h=kids.map((k,i)=>'<button class="ex'+(cur&&k.ex==cur.id?' on':'')+'" data-a="p" data-i="'+i+'"><small>'+(k.ex?b('جاهز ✓','Ready ✓'):b('قيد الإضافة','Coming'))+'</small>'+b(k.name[0],k.name[1])+(k.d?'<em>'+b(k.d[0],k.d[1])+'</em>':'')+'</button>').join('')}
- else{h=kids.map((k,i)=>{const s=stat(k);return '<button class="ex" data-a="g" data-i="'+i+'"><small>'+(k.coming?b('قريباً','Coming soon'):(s[0]?s[0]+' '+bi(['وضعيات','views'])+(s[1]?' · '+s[1]+' '+bi(['جاهز','ready']):''):''))+'</small>'+b(k.name[0],k.name[1])+(k.d&&!path.length?'<em>'+b(k.d[0],k.d[1])+'</em>':'')+'</button>'}).join('')}
+ if(kids.length&&kids.every(k=>k.p)){h=kids.map((k,i)=>'<button class="ex'+(cur&&k.ex==cur.id?' on':'')+'" data-a="p" data-i="'+i+'"><small>'+(k.ex?'':b('قيد الإضافة','Coming'))+'</small>'+b(k.name[0],k.name[1])+(k.d?'<em>'+b(k.d[0],k.d[1])+'</em>':'')+'</button>').join('')}
+ else{h=kids.map((k,i)=>{const s=stat(k);return '<button class="ex" data-a="g" data-i="'+i+'"><small>'+(k.coming?b('قريباً','Coming soon'):(s[0]?s[0]+' '+bi(['وضعيات','views']):''))+'</small>'+b(k.name[0],k.name[1])+(k.d&&!path.length?'<em>'+b(k.d[0],k.d[1])+'</em>':'')+'</button>'}).join('')}
  if(n.coming){h+='<p class="note" style="margin-top:12px">'+b('هذا الجهاز قيد التجهيز. نبدأ بالأشعة السينية العادية ثم نضيف الباقي.','This modality is being prepared. We start with plain X-ray, then add the rest.')+'</p>';if(n.plan)h+='<ul class="plan">'+n.plan.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ul>'}
  L.innerHTML=h;L.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const k=kids[+bt.dataset.i];if(bt.dataset.a=='p'){goProj(k)}else{path=path.concat(k.id);renderList();if(path.length==2&&path[0]=='x-ray')showRegion(path[1])}})}
 const qs=document.getElementById('qs'),sr2=document.getElementById('sres2');
@@ -179,7 +179,7 @@ function sec(t,body){return '<div class="sec"><h5>'+b(t[0],t[1])+'</h5>'+body+'<
 function ul(a){return '<ul>'+a.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ul>'}
 function renderDetail(ex){const d=document.getElementById('detail');const ct=ex.type=='ct';
  const rows=[[['الوضعية','Position'],PS[ex.pose]],[['اتجاه الشعاع','Beam'],ct?['دوّار 360°','Rotating 360°']:beamTxt(ex)],[['المسافة SID','SID'],ct?['حسب الجهاز','Per scanner']:[Math.round(ex.sid*100)+' سم',Math.round(ex.sid*100)+' cm']],[['الكاسيت','Detector'],ct?['—','—']:[Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' سم',Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' cm']]];
- d.innerHTML=(ex.limb?'<div class="sidesw"><span>'+b('الجهة','Side')+':</span><button data-s="R" class="'+(limbSide=='R'?'on':'')+'">'+b('يمين','Right')+'</button><button data-s="L" class="'+(limbSide=='L'?'on':'')+'">'+b('يسار','Left')+'</button></div>':'')+'<h4>'+b(ex.name[0],ex.name[1])+'</h4><div class="draft">'+b('مسودة قيد المراجعة','Draft under review')+'</div><table class="kv">'+rows.map(r=>'<tr><th>'+b(r[0][0],r[0][1])+'</th><td>'+b(r[1][0],r[1][1])+'</td></tr>').join('')+'</table>'
+ d.innerHTML=(ex.limb?'<div class="sidesw"><span>'+b('الجهة','Side')+':</span><button data-s="R" class="'+(limbSide=='R'?'on':'')+'">'+b('يمين','Right')+'</button><button data-s="L" class="'+(limbSide=='L'?'on':'')+'">'+b('يسار','Left')+'</button></div>':'')+'<h4>'+b(ex.name[0],ex.name[1])+'</h4><table class="kv">'+rows.map(r=>'<tr><th>'+b(r[0][0],r[0][1])+'</th><td>'+b(r[1][0],r[1][1])+'</td></tr>').join('')+'</table>'
  +sec(['خطوات التصوير','Imaging steps'],'<ol>'+ex.steps.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ol>')+sec(['مسار الشعاع: الدخول والخروج','Beam path: entry and exit'],'<p>'+b(ex.inout[0],ex.inout[1])+'</p>')
  +sec(['معايير التعريض (إرشادية)','Exposure factors (indicative)'],'<table class="kv"><tr><th>kVp</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>mAs / mA</th><td>'+b(ex.exp.mas[0],ex.exp.mas[1])+'</td></tr><tr><th>'+b('مثال','Example')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الشبكة / AEC','Grid / AEC')+'</th><td>'+b(ex.exp.grid[0]+' · '+ex.exp.aec[0],ex.exp.grid[1]+' · '+ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والمريض وحجمه. اتبع بروتوكول قسمك ومستويات الجرعة المرجعية المحلية.','Values are approximate and vary with the equipment and patient size. Follow your department protocol and local reference dose levels.')+'</p>')
  +sec(['الاستطباب','Indications'],'<p>'+b(ex.ind[0],ex.ind[1])+'</p>')+sec(['وضعية المريض','Patient position'],'<p>'+b(ex.pos[0],ex.pos[1])+'</p>')+sec(['الشعاع المركزي','Central ray'],'<p>'+b(ex.crt[0],ex.crt[1])+'</p>')+sec(['التنفس','Breathing'],'<p>'+b(ex.br[0],ex.br[1])+'</p>')
@@ -197,7 +197,7 @@ function frame(t){requestAnimationFrame(frame);
  updCT(t);const mv=ctl.update(),cont=mv||dirty||ctState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;labels.forEach(l=>{const p=l.pos.clone().project(cam);const vis=p.z<1&&Math.abs(p.x)<1.1&&Math.abs(p.y)<1.1;l.el.style.display=vis?'block':'none';l.el.style.left=((p.x+1)/2*w)+'px';l.el.style.top=((1-p.y)/2*h)+'px'})}
 requestAnimationFrame(frame);
-Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json').then(r=>r.json()),fetch('catalog.json').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
+Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=8').then(r=>r.json()),fetch('catalog.json?v=8').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
 new MutationObserver(()=>{renderList()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 const touchy=matchMedia('(pointer:coarse)').matches,lk=document.getElementById('lock');
