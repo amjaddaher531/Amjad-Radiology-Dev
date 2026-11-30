@@ -65,7 +65,7 @@ async function showExam(ex){cur=ex;clearEq();document.getElementById('pick').cla
  anim={t0:performance.now(),dur:1100,from,to:{q,p:pos},done:false,ex};
 }
 function fly(crW,ex,q,erect){let dirB=beamDirBody(ex);const dirW=dirB.clone().applyQuaternion(q);
- let s=V(0,0,0).crossVectors(dirW,V(0,1,0));if(s.length()<.2)s=V(1,0,0);s.normalize();const dist=ex.type=='ct'?2.3:(ex.pose=='erect'?3.2:2.5);
+ let s=V(0,0,0).crossVectors(dirW,V(0,1,0));if(s.length()<.2)s=V(1,0,0);s.normalize();const dist=(ex.type=='ct'||ex.type=='mri')?2.3:(ex.pose=='erect'?3.2:2.5);
  camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:crW.clone().add(s.multiplyScalar(dist)).add(V(0,dist*.28,0)),tt:crW.clone()}}
 let camAnim=null;
 let limbSide='R';
@@ -80,6 +80,7 @@ function build(ex){clearEq();eq=new THREE.Group();world.add(eq);const q=state.q,
  const dirW=beamDirBody(ex).applyQuaternion(q).normalize();const headW=V(0,1,0).applyQuaternion(q);
  table0(ex);
  if(ex.type=='ct'){buildCT(ex,q,pos,crW,headW);return}
+ if(ex.type=='mri'){buildMRI(ex,q,pos,crW,headW);return}
  // entry/exit
  const rc=new THREE.Raycaster(crW.clone().sub(dirW.clone().multiplyScalar(2)),dirW,0,5);
  const hits=rc.intersectObjects(meshes.filter(m=>m.userData.layer=='skin'&&!m.userData.skip&&m.visible&&(!ex.limb||sideOK(m.userData.nm,limbSide))),false);let entry,exit,approx=false;
@@ -129,6 +130,21 @@ function buildCT(ex,q,pos,crW,headW){const bot=structBox(ex.range[0],0),top=stru
  addLabel(wb.clone().sub(uA.clone().multiplyScalar(.26)),['بداية المسح (قاعدة الجمجمة)','Scan start (skull base)'],'#ffd36b');addLabel(wt.clone().add(uA.clone().multiplyScalar(.26)),['نهاية المسح (قمة الرأس)','Scan end (vertex)'],'#ffd36b');
  ctState.lab=wb.clone();addLabel(wb.clone().add(vA.clone().multiplyScalar(.5)),['الجهاز (Gantry): يدور 360°','Gantry: rotates 360°']);ctState.gl=labels[labels.length-1];
  state.entry=null;state.exit=null;fade=performance.now();fdone=false;camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:crW.clone().add(V(1.5,.65,-1.7)),tt:crW.clone()}}
+function buildMRI(ex,q,pos,crW,headW){const bot=structBox(ex.range[0],0),top=structBox(ex.range[1],0);let yb=bot?bot.min.y-.01:1.45,yt=top?top.max.y+.01:1.75;if(ex.rangeCm){yb=crW.y-ex.rangeCm[0]/100;yt=crW.y+ex.rangeCm[1]/100}
+ const c0=V(0,0,crW.clone().sub(pos).applyQuaternion(q.clone().invert()).z);const W=y=>V(c0.x,y,c0.z).applyQuaternion(q).add(pos);
+ const uA=V(0,0,0).crossVectors(headW,V(0,1,0));if(uA.length()<.1)uA.set(1,0,0);uA.normalize();
+ const mid=W((yb+yt)/2),br=ex.boreR||.5,cr=ex.coilR||.2;
+ const bore=new THREE.Mesh(new THREE.CylinderGeometry(br,br,1.3,48,1,true),track(new THREE.MeshStandardMaterial({color:0x2a4a8a,roughness:.4,metalness:.4,side:THREE.DoubleSide}),.2));bore.position.copy(mid);bore.quaternion.setFromUnitVectors(V(0,1,0),headW);eq.add(bore);
+ [-.65,.65].forEach(s=>{const r=new THREE.Mesh(new THREE.TorusGeometry(br+.02,.035,12,56),track(new THREE.MeshStandardMaterial({color:0x2a4a8a,roughness:.35,metalness:.5}),.6));r.position.copy(mid.clone().add(headW.clone().multiplyScalar(s)));r.quaternion.setFromUnitVectors(V(0,0,1),headW);eq.add(r)});
+ const coil=new THREE.Mesh(new THREE.CylinderGeometry(cr,cr,yt-yb+.04,36,1,true),track(new THREE.MeshBasicMaterial({color:0xff9d3c,side:THREE.DoubleSide,depthWrite:false}),.28));coil.position.copy(mid);coil.quaternion.setFromUnitVectors(V(0,1,0),headW);eq.add(coil);
+ [yb,yt].forEach(y=>{const r=new THREE.Mesh(new THREE.TorusGeometry(cr+.01,.004,8,48),track(new THREE.MeshBasicMaterial({color:0xffd36b}),.9));r.position.copy(W(y));r.quaternion.setFromUnitVectors(V(0,0,1),headW);eq.add(r)});
+ const ob=uA.clone().multiplyScalar(br+.1),a=mid.clone().sub(headW.clone().multiplyScalar(.55)).add(ob),e2=mid.clone().add(headW.clone().multiplyScalar(.55)).add(ob),am=track(new THREE.MeshBasicMaterial({color:0x6fe0ff}),.95);
+ eq.add(cyl(a,e2,.006,am));const cone=new THREE.Mesh(new THREE.ConeGeometry(.025,.08,16),am);cone.position.copy(e2);cone.quaternion.setFromUnitVectors(V(0,1,0),headW);eq.add(cone);
+ addLabel(e2.clone().add(V(0,.06,0)),['المجال المغناطيسي B0 (على طول الفتحة)','Static field B0 (along the bore)'],'#6fe0ff');
+ addLabel(mid.clone().add(uA.clone().multiplyScalar(-cr-.14)).add(V(0,.1,0)),['الملف (Coil)','Coil'],'#ff9d3c');
+ addLabel(W(yb).sub(uA.clone().multiplyScalar(cr+.2)),['بداية التغطية','Coverage start'],'#ffd36b');addLabel(W(yt).add(uA.clone().multiplyScalar(cr+.2)),['نهاية التغطية','Coverage end'],'#ffd36b');
+ addLabel(mid.clone().add(headW.clone().multiplyScalar(.65)).add(uA.clone().multiplyScalar(-br-.05)),['فتحة المغناطيس (Bore)','Magnet bore']);
+ state.entry=null;state.exit=null;fade=performance.now();fdone=false;camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:mid.clone().add(V(1.5,.65,-1.7)),tt:mid.clone()}}
 let fade=0,fdone=true;
 function updCT(t){const s=ctState;if(!s)return;const p=(Math.sin(t/2600)+1)/2,y=s.yb+(s.yt-s.yb)*p;const c=V(s.c0.x,y,s.c0.z).applyQuaternion(s.q).add(s.pos);
  s.gantry.position.copy(c);s.disc.position.copy(c);const a=t/450,pt=(an,r)=>c.clone().add(s.uA.clone().multiplyScalar(Math.cos(an)*r)).add(s.vA.clone().multiplyScalar(Math.sin(an)*r));
@@ -177,12 +193,12 @@ const BM={AP:['من الأمام إلى الخلف (AP)','Anterior to posterior 
 const PS={erect:['واقف','Erect'],supine:['مستلقٍ على الظهر','Supine'],prone:['مستلقٍ على البطن','Prone'],'lat-L':['على الجانب الأيسر','Left lateral decubitus'],'lat-R':['على الجانب الأيمن','Right lateral decubitus']};
 function sec(t,body){return '<div class="sec"><h5>'+b(t[0],t[1])+'</h5>'+body+'</div>'}
 function ul(a){return '<ul>'+a.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ul>'}
-function renderDetail(ex){const d=document.getElementById('detail');const ct=ex.type=='ct';
- const rows=[[['الوضعية','Position'],PS[ex.pose]],[['اتجاه الشعاع','Beam'],ct?['دوّار 360°','Rotating 360°']:beamTxt(ex)],[['المسافة SID','SID'],ct?['حسب الجهاز','Per scanner']:[Math.round(ex.sid*100)+' سم',Math.round(ex.sid*100)+' cm']],[['الكاسيت','Detector'],ct?['—','—']:[Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' سم',Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' cm']]];
+function renderDetail(ex){const d=document.getElementById('detail');const ct=ex.type=='ct',mr=ex.type=='mri';
+ const rows=mr?[[['الوضعية','Position'],PS[ex.pose]],[['المبدأ','Principle'],['مجال مغناطيسي + موجات راديو (دون إشعاع)','Magnetic field + radio waves (no radiation)']],[['زمن الفحص','Scan time'],ex.exp.grid],[['الملف','Coil'],ex.exp.mas]]:[[['الوضعية','Position'],PS[ex.pose]],[['اتجاه الشعاع','Beam'],ct?['دوّار 360°','Rotating 360°']:beamTxt(ex)],[['المسافة SID','SID'],ct?['حسب الجهاز','Per scanner']:[Math.round(ex.sid*100)+' سم',Math.round(ex.sid*100)+' cm']],[['الكاسيت','Detector'],ct?['—','—']:[Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' سم',Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' cm']]];
  d.innerHTML=(ex.limb?'<div class="sidesw"><span>'+b('الجهة','Side')+':</span><button data-s="R" class="'+(limbSide=='R'?'on':'')+'">'+b('يمين','Right')+'</button><button data-s="L" class="'+(limbSide=='L'?'on':'')+'">'+b('يسار','Left')+'</button></div>':'')+'<h4>'+b(ex.name[0],ex.name[1])+'</h4><table class="kv">'+rows.map(r=>'<tr><th>'+b(r[0][0],r[0][1])+'</th><td>'+b(r[1][0],r[1][1])+'</td></tr>').join('')+'</table>'
- +sec(['خطوات التصوير','Imaging steps'],'<ol>'+ex.steps.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ol>')+sec(['مسار الشعاع: الدخول والخروج','Beam path: entry and exit'],'<p>'+b(ex.inout[0],ex.inout[1])+'</p>')
- +sec(['معايير التعريض (إرشادية)','Exposure factors (indicative)'],'<table class="kv"><tr><th>kVp</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>mAs / mA</th><td>'+b(ex.exp.mas[0],ex.exp.mas[1])+'</td></tr><tr><th>'+b('مثال','Example')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الشبكة / AEC','Grid / AEC')+'</th><td>'+b(ex.exp.grid[0]+' · '+ex.exp.aec[0],ex.exp.grid[1]+' · '+ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والمريض وحجمه. اتبع بروتوكول قسمك ومستويات الجرعة المرجعية المحلية.','Values are approximate and vary with the equipment and patient size. Follow your department protocol and local reference dose levels.')+'</p>')
- +sec(['الاستطباب','Indications'],'<p>'+b(ex.ind[0],ex.ind[1])+'</p>')+sec(['وضعية المريض','Patient position'],'<p>'+b(ex.pos[0],ex.pos[1])+'</p>')+sec(['الشعاع المركزي','Central ray'],'<p>'+b(ex.crt[0],ex.crt[1])+'</p>')+sec(['التنفس','Breathing'],'<p>'+b(ex.br[0],ex.br[1])+'</p>')
+ +sec(['خطوات التصوير','Imaging steps'],'<ol>'+ex.steps.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ol>')+sec(mr?['المجال والتعرض','Field and exposure']:['مسار الشعاع: الدخول والخروج','Beam path: entry and exit'],'<p>'+b(ex.inout[0],ex.inout[1])+'</p>')
+ +(mr?sec(['معايير البروتوكول (إرشادية)','Protocol parameters (indicative)'],'<table class="kv"><tr><th>'+b('شدة المجال','Field strength')+'</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>'+b('التسلسلات','Sequences')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الصبغة','Contrast')+'</th><td>'+b(ex.exp.aec[0],ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والشركة المصنّعة. اتبع بروتوكول قسمك.','Values are approximate and vary with scanner and vendor. Follow your department protocol.')+'</p>'):sec(['معايير التعريض (إرشادية)','Exposure factors (indicative)'],'<table class="kv"><tr><th>kVp</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>mAs / mA</th><td>'+b(ex.exp.mas[0],ex.exp.mas[1])+'</td></tr><tr><th>'+b('مثال','Example')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الشبكة / AEC','Grid / AEC')+'</th><td>'+b(ex.exp.grid[0]+' · '+ex.exp.aec[0],ex.exp.grid[1]+' · '+ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والمريض وحجمه. اتبع بروتوكول قسمك ومستويات الجرعة المرجعية المحلية.','Values are approximate and vary with the equipment and patient size. Follow your department protocol and local reference dose levels.')+'</p>'))
+ +sec(['الاستطباب','Indications'],'<p>'+b(ex.ind[0],ex.ind[1])+'</p>')+sec(['وضعية المريض','Patient position'],'<p>'+b(ex.pos[0],ex.pos[1])+'</p>')+sec(mr?['التمركز','Centring']:['الشعاع المركزي','Central ray'],'<p>'+b(ex.crt[0],ex.crt[1])+'</p>')+sec(['التنفس','Breathing'],'<p>'+b(ex.br[0],ex.br[1])+'</p>')
  +sec(['معايير قبول الصورة','Image acceptance criteria'],ul(ex.crit))+sec(['الأخطاء الشائعة','Common errors'],ul(ex.err))+sec(['نصائح','Tips'],'<p>'+b(ex.tips[0],ex.tips[1])+(ex.hideArms?' '+b('(الذراعان مخفيتان لوضوح المسار، وعادةً ترفعان عن مجال الشعاع.)','(Arms are hidden for clarity; they are normally raised out of the beam.)'):'')+'</p>')}
 document.getElementById('detail').addEventListener('click',e=>{const bt=e.target.closest('.sidesw button');if(bt&&cur&&cur.limb){limbSide=bt.dataset.s;chooseExam(cur.id)}});
 async function chooseExam(id){const ex=EXAMS.find(x=>x.id==id);if(!ex)return;cur=ex;renderList();renderDetail(ex);await showExam(ex)}
@@ -197,7 +213,7 @@ function frame(t){requestAnimationFrame(frame);
  updCT(t);const mv=ctl.update(),cont=mv||dirty||ctState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;labels.forEach(l=>{const p=l.pos.clone().project(cam);const vis=p.z<1&&Math.abs(p.x)<1.1&&Math.abs(p.y)<1.1;l.el.style.display=vis?'block':'none';l.el.style.left=((p.x+1)/2*w)+'px';l.el.style.top=((1-p.y)/2*h)+'px'})}
 requestAnimationFrame(frame);
-Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=8').then(r=>r.json()),fetch('catalog.json?v=8').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
+Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=9').then(r=>r.json()),fetch('catalog.json?v=9').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
 new MutationObserver(()=>{renderList()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 const touchy=matchMedia('(pointer:coarse)').matches,lk=document.getElementById('lock');
