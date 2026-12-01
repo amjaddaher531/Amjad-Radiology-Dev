@@ -1,0 +1,143 @@
+{
+ "id": "us-my-new-exam",
+ "mod": "us",
+ "type": "us",
+ "name": [
+  "الاسم بالعربي",
+  "Name in English"
+ ],
+ "region": [
+  "البطن",
+  "Abdomen"
+ ],
+ "pose": "supine",
+ "beam": "AP",
+ "rot": 0,
+ "tilt": 0,
+ "tiltF": 0,
+ "keepX": true,
+ "cr": {
+  "s": "^Liver$",
+  "at": "center"
+ },
+ "sid": 1.0,
+ "det": [
+  0.35,
+  0.43,
+  "portrait"
+ ],
+ "layers": [
+  "skeleton",
+  "viscera",
+  "vessels"
+ ],
+ "targets": [
+  "^Liver$"
+ ],
+ "hideArms": true,
+ "us": {
+  "type": "convex",
+  "plane": "transverse",
+  "depth": 12,
+  "roll": 0
+ },
+ "ind": [
+  "الاستطباب",
+  "Indications"
+ ],
+ "prep": [
+  "التحضير (صيام، مثانة ممتلئة...)",
+  "Preparation (fasting, full bladder...)"
+ ],
+ "pos": [
+  "وضعية المريض",
+  "Patient position"
+ ],
+ "crt": [
+  "وضع المسبار وطريقة المسح والمؤشر",
+  "Probe placement, technique and marker"
+ ],
+ "br": [
+  "التنفس",
+  "Breathing"
+ ],
+ "inout": [
+  "النافذة الصوتية ومسار الحزمة",
+  "Acoustic window and beam path"
+ ],
+ "exp": {
+  "probe": [
+   "نوع المسبار",
+   "Probe type"
+  ],
+  "mhz": [
+   "التردد",
+   "Frequency"
+  ],
+  "depth": [
+   "العمق",
+   "Depth"
+  ],
+  "preset": [
+   "البرنامج المسبق",
+   "Preset"
+  ],
+  "doppler": [
+   "الدوبلر",
+   "Doppler"
+  ]
+ },
+ "norm": [
+  [
+   "مظهر طبيعي 1",
+   "Normal finding 1"
+  ],
+  [
+   "مظهر طبيعي 2",
+   "Normal finding 2"
+  ]
+ ],
+ "crit": [
+  [
+   "معيار صورة جيدة 1",
+   "Good image criterion 1"
+  ],
+  [
+   "معيار 2",
+   "Criterion 2"
+  ],
+  [
+   "معيار 3",
+   "Criterion 3"
+  ]
+ ],
+ "err": [
+  [
+   "خطأ أو اصطناع شائع 1",
+   "Common error or artifact 1"
+  ],
+  [
+   "خطأ 2",
+   "Error 2"
+  ]
+ ],
+ "tips": [
+  "نصيحة",
+  "Tip"
+ ],
+ "steps": [
+  [
+   "الخطوة 1",
+   "Step 1"
+  ],
+  [
+   "الخطوة 2",
+   "Step 2"
+  ],
+  [
+   "الخطوة 3",
+   "Step 3"
+  ]
+ ],
+ "_notes": "us.type: convex | linear | phased | endo. us.plane: transverse | sagittal | coronal (يحدد اتجاه عرض المروحة). beam/rot/tilt تحدد من أين يدخل المسبار. rot موجب = الشعاع نحو يسار المريض. us.roll تدوير المسبار بالدرجات. keepX=true يبقي موضع العضو الجانبي الحقيقي."
+}

@@ -36,8 +36,8 @@ function poseQ(p){const up=V(0,1,0);
  if(p=='lat-L')return qFrom(V(0,0,-1),V(sL,0,0));return qFrom(V(0,0,-1),V(-sL,0,0))}
 function structBox(rx,layer,sd){const re=new RegExp(rx),b=new THREE.Box3();let n=0;meshes.forEach(m=>{if(!m.userData.skip&&m.userData.layer!='skin'&&re.test(eng(m.userData.nm))&&(!sd||sideOK(m.userData.nm,sd))){b.union(m.geometry.boundingBox);n++}});return n?b:null}
 // equipment
-let eq=null,eqMats=[],labels=[],t0=0,ctState=null;
-function clearEq(){if(eq){world.remove(eq);eq.traverse(o=>{if(o.geometry)o.geometry.dispose()})}eq=null;eqMats=[];labels.forEach(l=>l.el.remove());labels=[];ctState=null}
+let eq=null,eqMats=[],labels=[],t0=0,ctState=null,usState=null;
+function clearEq(){if(eq){world.remove(eq);eq.traverse(o=>{if(o.geometry)o.geometry.dispose()})}eq=null;eqMats=[];labels.forEach(l=>l.el.remove());labels=[];ctState=null;usState=null}
 function track(m,op){m.transparent=true;m.userData.op=op;m.opacity=0;eqMats.push(m);return m}
 function addLabel(pos,txt,col){const el=document.createElement('div');el.className='lb';el.style.borderColor=col||'';el.innerHTML='<span data-l="ar">'+txt[0]+'</span><span data-l="en">'+txt[1]+'</span>';lbBox.appendChild(el);labels.push({el,pos})}
 function orient(o,dir){o.quaternion.setFromUnitVectors(V(0,-1,0),dir)}
@@ -57,10 +57,10 @@ async function showExam(ex){cur=ex;clearEq();document.getElementById('pick').cla
  const q=poseQ(ex.pose);const from={q:patient.quaternion.clone(),p:patient.position.clone()};
  patient.quaternion.copy(q);patient.position.set(0,0,0);patient.updateMatrixWorld(true);
  const sk=new THREE.Box3();meshes.filter(m=>m.userData.layer=='skin'&&!m.userData.skip&&m.visible).forEach(m=>sk.union(new THREE.Box3().setFromObject(m)));
- const cb=structBox(ex.cr.s,0,sd)||structBox('Vertebra',0);const cl=cb.getCenter(V(0,0,0));if(ex.cr.at=='top')cl.y=cb.max.y+(ex.cr.dy||0);else if(ex.cr.at=='bottom')cl.y=cb.min.y+(ex.cr.dy||0);else cl.y+=(ex.cr.dy||0);if(!ex.limb)cl.x=0;
+ const cb=structBox(ex.cr.s,0,sd)||structBox('Vertebra',0);const cl=cb.getCenter(V(0,0,0));if(ex.cr.at=='top')cl.y=cb.max.y+(ex.cr.dy||0);else if(ex.cr.at=='bottom')cl.y=cb.min.y+(ex.cr.dy||0);else cl.y+=(ex.cr.dy||0);if(!ex.limb&&!ex.keepX)cl.x=0;
  let pos=V(0,0,0);const crW0=cl.clone().applyQuaternion(q);
  const erect=ex.pose=='erect';let tableTop=0;if(!erect){tableTop=.9;pos.y=tableTop-sk.min.y}
- pos.x=-crW0.x;pos.z=-crW0.z;const crW=crW0.clone().add(pos);
+ pos.x=(ex.keepX&&!ex.limb)?0:-crW0.x;pos.z=-crW0.z;const crW=crW0.clone().add(pos);
  state={q,pos,crW,tableTop,erect,sk:sk.clone().translate(pos),from};patient.quaternion.copy(from.q);patient.position.copy(from.p);
  anim={t0:performance.now(),dur:1100,from,to:{q,p:pos},done:false,ex};
 }
@@ -81,6 +81,7 @@ function build(ex){clearEq();eq=new THREE.Group();world.add(eq);const q=state.q,
  table0(ex);
  if(ex.type=='ct'){buildCT(ex,q,pos,crW,headW);return}
  if(ex.type=='mri'){buildMRI(ex,q,pos,crW,headW);return}
+ if(ex.type=='us'){buildUS(ex,q,pos,crW,headW);return}
  // entry/exit
  const rc=new THREE.Raycaster(crW.clone().sub(dirW.clone().multiplyScalar(2)),dirW,0,5);
  const hits=rc.intersectObjects(meshes.filter(m=>m.userData.layer=='skin'&&!m.userData.skip&&m.visible&&(!ex.limb||sideOK(m.userData.nm,limbSide))),false);let entry,exit,approx=false;
@@ -146,6 +147,59 @@ function buildMRI(ex,q,pos,crW,headW){const bot=structBox(ex.range[0],0),top=str
  addLabel(mid.clone().add(headW.clone().multiplyScalar(.65)).add(uA.clone().multiplyScalar(-br-.05)),['فتحة المغناطيس (Bore)','Magnet bore']);
  state.entry=null;state.exit=null;fade=performance.now();fdone=false;camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:mid.clone().add(V(1.5,.65,-1.7)),tt:mid.clone()}}
 let fade=0,fdone=true;
+function buildUS(ex,q,pos,crW,headW){
+ const u=ex.us||{},TY={convex:{w:6,ang:60,R:6,ar:'محدّب',en:'Convex'},linear:{w:4.5,ang:0,R:0,ar:'خطي',en:'Linear'},phased:{w:2,ang:90,R:0,ar:'قطاعي (Phased)',en:'Phased-array'},endo:{w:1.5,ang:120,R:0,ar:'داخلي (Endocavity)',en:'Endocavity'}};
+ const cfg=Object.assign({},TY[u.type||'convex'],u),dep=(cfg.depth||12)/100,R=(cfg.R||0)/100,half=cfg.ang*Math.PI/360,N=28;
+ const dirW=beamDirBody(ex).applyQuaternion(q).normalize();
+ const rc=new THREE.Raycaster(crW.clone().sub(dirW.clone().multiplyScalar(2)),dirW,0,5);
+ const hits=rc.intersectObjects(meshes.filter(m=>m.userData.layer=='skin'&&!m.userData.skip&&m.visible&&(!ex.limb||sideOK(m.userData.nm,limbSide))),false);
+ let entry,approx=false;if(hits.length)entry=hits[0].point.clone();else{entry=crW.clone().sub(dirW.clone().multiplyScalar(.12));approx=true}
+ const Lw=V(sL,0,0).applyQuaternion(q),Uw=V(0,1,0).applyQuaternion(q),Fw=V(0,0,1).applyQuaternion(q);
+ const cands=(u.plane=='sagittal'||u.plane=='coronal')?[[Uw,'U'],[Lw,'L'],[Fw,'F']]:[[Lw,'L'],[Fw,'F'],[Uw,'U']];
+ let a=null,an='L';for(const [c,nm] of cands){if(Math.abs(c.dot(dirW))<.8){a=c.clone().sub(dirW.clone().multiplyScalar(c.dot(dirW))).normalize();an=nm;break}}
+ if(!a){a=V(1,0,0);an='L'}
+ if(cfg.roll)a.applyAxisAngle(dirW,cfg.roll*Math.PI/180);
+ const nrm=V(0,0,0).crossVectors(a,dirW).normalize();
+ // scan fan: convex/phased = sector, linear = rectangle
+ const r0=half>0?R:0,r1=r0+dep,apex=entry.clone().sub(dirW.clone().multiplyScalar(half>0?R:0));
+ const pt=(f,r)=>half>0?apex.clone().add(dirW.clone().multiplyScalar(Math.cos(-half+2*half*f)*r)).add(a.clone().multiplyScalar(Math.sin(-half+2*half*f)*r)):entry.clone().add(a.clone().multiplyScalar((f-.5)*cfg.w/100)).add(dirW.clone().multiplyScalar(r));
+ const tv=[];for(let i=0;i<N;i++){const f0=i/N,f1=(i+1)/N,I0=pt(f0,r0),O0=pt(f0,r1),I1=pt(f1,r0),O1=pt(f1,r1);tv.push(...I0.toArray(),...O0.toArray(),...I1.toArray(),...I1.toArray(),...O0.toArray(),...O1.toArray())}
+ const fg=new THREE.BufferGeometry();fg.setAttribute('position',new THREE.Float32BufferAttribute(tv,3));
+ eq.add(new THREE.Mesh(fg,track(new THREE.MeshBasicMaterial({color:0x7fe0ff,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}),.2)));
+ const op=[];for(let i=0;i<=N;i++)op.push(pt(i/N,r0));for(let i=N;i>=0;i--)op.push(pt(i/N,r1));
+ eq.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(op),track(new THREE.LineBasicMaterial({color:0xbfeaff}),.8)));
+ // moving scan line
+ const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(new Array(6).fill(0),3));
+ const sl=new THREE.Line(sg,track(new THREE.LineBasicMaterial({color:0xffffff}),.95));sl.frustumCulled=false;eq.add(sl);
+ usState={pt,r0,r1,pa:sg.attributes.position};
+ // central line and depth ticks (every 2 cm)
+ const e2=entry.clone().add(dirW.clone().multiplyScalar(dep));
+ eq.add(cyl(entry,e2,.0018,track(new THREE.MeshBasicMaterial({color:0xffffff}),.5)));
+ for(let c=2;c<=cfg.depth;c+=2){const s=new THREE.Mesh(new THREE.SphereGeometry(.004,8,8),track(new THREE.MeshBasicMaterial({color:0xffffff}),.9));s.position.copy(entry.clone().add(dirW.clone().multiplyScalar(c/100)));eq.add(s)}
+ // probe
+ const g=new THREE.Group(),pw=cfg.w/100+.008,pth=cfg.type=='linear'?.02:cfg.type=='phased'?.018:.03;
+ const pm=track(new THREE.MeshStandardMaterial({color:0x3a4f7a,roughness:.4,metalness:.4}),1),fm=track(new THREE.MeshStandardMaterial({color:0xcfe7ff,roughness:.3}),1);
+ const part=(w,h,d,y,m)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.y=y;g.add(o)};
+ part(pw,.006,pth,.003,fm);part(pw,.05,pth,.031,pm);part(pw*.7,.07,pth*.8,.091,pm);
+ const cb=new THREE.Mesh(new THREE.CylinderGeometry(.006,.006,.25,10),pm);cb.position.y=.25;g.add(cb);
+ const gel=new THREE.Mesh(new THREE.SphereGeometry(Math.max(pw,pth)/2+.012,14,10),track(new THREE.MeshBasicMaterial({color:0x9fe7ff}),.35));gel.scale.set(1,.25,1);g.add(gel);
+ const mkS=an=='L'?-1:1,mk=new THREE.Mesh(new THREE.SphereGeometry(.007,10,10),track(new THREE.MeshBasicMaterial({color:0xff9d3c}),1));mk.position.set(mkS*pw/2,.05,pth/2);g.add(mk);
+ const upP=dirW.clone().negate();g.quaternion.setFromUnitVectors(V(0,1,0),upP);
+ const xc=V(1,0,0).applyQuaternion(g.quaternion),ang=Math.atan2(V(0,0,0).crossVectors(xc,a).dot(upP),xc.dot(a));
+ g.quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(upP,ang));g.position.copy(entry);eq.add(g);g.updateMatrixWorld(true);
+ const mkW=V(0,0,0);mk.getWorldPosition(mkW);
+ const ring=new THREE.Mesh(new THREE.TorusGeometry(.03,.005,10,40),track(new THREE.MeshBasicMaterial({color:0x35e08a}),1));ring.position.copy(entry);ring.quaternion.setFromUnitVectors(V(0,0,1),dirW);eq.add(ring);
+ // labels
+ addLabel(entry.clone().sub(dirW.clone().multiplyScalar(.2)),['المسبار '+cfg.ar,cfg.en+' probe']);
+ addLabel(entry.clone().add(a.clone().multiplyScalar(.1)).sub(dirW.clone().multiplyScalar(.02)),['نقطة وضع المسبار'+(approx?' (تقريبية)':''),'Probe position'+(approx?' (approx.)':'')],'#35e08a');
+ addLabel(pt(1,r0+dep*.55).add(a.clone().multiplyScalar(.04)),['مستوى المسح (حزمة الصوت)','Scan plane (sound beam)'],'#7fe0ff');
+ addLabel(e2.clone().add(dirW.clone().multiplyScalar(.03)),['العمق '+cfg.depth+' سم','Depth '+cfg.depth+' cm']);
+ addLabel(mkW.clone().add(upP.clone().multiplyScalar(.03)),['مؤشر المسبار','Probe marker'],'#ff9d3c');
+ const mid=entry.clone().add(dirW.clone().multiplyScalar(dep*.5));let cn=nrm.clone();if(cn.dot(V(.7,.3,.65))<0)cn.negate();
+ state.entry=entry;state.exit=null;fade=performance.now();fdone=false;
+ camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:mid.clone().add(cn.multiplyScalar(1.25)).add(V(0,.3,0)),tt:mid.clone()}}
+function updUS(t){const s=usState;if(!s)return;const f=(Math.sin(t/600)+1)/2,A=s.pt(f,s.r0),B=s.pt(f,s.r1);s.pa.setXYZ(0,A.x,A.y,A.z);s.pa.setXYZ(1,B.x,B.y,B.z);s.pa.needsUpdate=true}
+
 function updCT(t){const s=ctState;if(!s)return;const p=(Math.sin(t/2600)+1)/2,y=s.yb+(s.yt-s.yb)*p;const c=V(s.c0.x,y,s.c0.z).applyQuaternion(s.q).add(s.pos);
  s.gantry.position.copy(c);s.disc.position.copy(c);const a=t/450,pt=(an,r)=>c.clone().add(s.uA.clone().multiplyScalar(Math.cos(an)*r)).add(s.vA.clone().multiplyScalar(Math.sin(an)*r));
  const S=pt(a,.34),P1=pt(a+Math.PI-.3,.34),P2=pt(a+Math.PI+.3,.34),pa=s.fan.geometry.attributes.position;pa.setXYZ(0,S.x,S.y,S.z);pa.setXYZ(1,P1.x,P1.y,P1.z);pa.setXYZ(2,P2.x,P2.y,P2.z);pa.needsUpdate=true;
@@ -178,11 +232,11 @@ function renderList(){if(!CAT)return;const n=nd(path);
  if(kids.length&&kids.every(k=>k.p)){h=kids.map((k,i)=>'<button class="ex'+(cur&&k.ex==cur.id?' on':'')+'" data-a="p" data-i="'+i+'"><small>'+(k.ex?'':b('قيد الإضافة','Coming'))+'</small>'+b(k.name[0],k.name[1])+(k.d?'<em>'+b(k.d[0],k.d[1])+'</em>':'')+'</button>').join('')}
  else{h=kids.map((k,i)=>{const s=stat(k);return '<button class="ex" data-a="g" data-i="'+i+'"><small>'+(k.coming?b('قريباً','Coming soon'):(s[0]?s[0]+' '+bi(['وضعيات','views']):''))+'</small>'+b(k.name[0],k.name[1])+(k.d&&!path.length?'<em>'+b(k.d[0],k.d[1])+'</em>':'')+'</button>'}).join('')}
  if(n.coming){h+='<p class="note" style="margin-top:12px">'+b('هذا الجهاز قيد التجهيز. نبدأ بالأشعة السينية العادية ثم نضيف الباقي.','This modality is being prepared. We start with plain X-ray, then add the rest.')+'</p>';if(n.plan)h+='<ul class="plan">'+n.plan.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ul>'}
- L.innerHTML=h;L.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const k=kids[+bt.dataset.i];if(bt.dataset.a=='p'){goProj(k)}else{path=path.concat(k.id);renderList();if(path.length==2&&path[0]=='x-ray')showRegion(path[1])}})}
+ L.innerHTML=h;L.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const k=kids[+bt.dataset.i];if(bt.dataset.a=='p'){goProj(k)}else{path=path.concat(k.id);renderList();if(path.length==2&&(path[0]=='x-ray'||path[0]=='ultrasound-echo'))showRegion(path[1])}})}
 const qs=document.getElementById('qs'),sr2=document.getElementById('sres2');
 qs.oninput=()=>{const v=qs.value.trim().toLowerCase();sr2.innerHTML='';if(v.length<2)return;const R=IDX.filter(x=>x.t.includes(v)).slice(0,14);
  sr2.innerHTML=R.map((x,i)=>'<button data-i="'+i+'">'+b(x.k.name[0],x.k.name[1])+'<small>'+(x.path.length?x.path.map(id=>{const nn=nd(x.path.slice(0,x.path.indexOf(id)+1));return bi(nn.name)}).join(' › '):'')+'</small></button>').join('');
- sr2.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const x=R[+bt.dataset.i];qs.value='';sr2.innerHTML='';if(x.k.p){path=x.path;renderList();goProj(x.k)}else{path=x.path.concat(x.k.id);renderList();if(path.length==2&&path[0]=='x-ray')showRegion(path[1])}})};
+ sr2.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const x=R[+bt.dataset.i];qs.value='';sr2.innerHTML='';if(x.k.p){path=x.path;renderList();goProj(x.k)}else{path=x.path.concat(x.k.id);renderList();if(path.length==2&&(path[0]=='x-ray'||path[0]=='ultrasound-echo'))showRegion(path[1])}})};
 const BM2={SI:['من الأعلى إلى الأسفل (عمودي)','Superior to inferior (vertical)'],IS:['من الأسفل إلى الأعلى','Inferior to superior'],LM:['من الجهة الوحشية إلى الإنسية','Lateral to medial'],ML:['من الجهة الإنسية إلى الوحشية','Medial to lateral']};
 function beamTxt(ex){const base=BM[ex.beam]||BM2[ex.beam]||[ex.beam,ex.beam];let ar=base[0],en=base[1];
  if(ex.rot){ar+=' · زاوية جانبية '+ex.rot+'°';en+=' · '+ex.rot+'° side angle'}
@@ -193,13 +247,13 @@ const BM={AP:['من الأمام إلى الخلف (AP)','Anterior to posterior 
 const PS={erect:['واقف','Erect'],supine:['مستلقٍ على الظهر','Supine'],prone:['مستلقٍ على البطن','Prone'],'lat-L':['على الجانب الأيسر','Left lateral decubitus'],'lat-R':['على الجانب الأيمن','Right lateral decubitus']};
 function sec(t,body){return '<div class="sec"><h5>'+b(t[0],t[1])+'</h5>'+body+'</div>'}
 function ul(a){return '<ul>'+a.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ul>'}
-function renderDetail(ex){const d=document.getElementById('detail');const ct=ex.type=='ct',mr=ex.type=='mri';
- const rows=mr?[[['الوضعية','Position'],PS[ex.pose]],[['المبدأ','Principle'],['مجال مغناطيسي + موجات راديو (دون إشعاع)','Magnetic field + radio waves (no radiation)']],[['زمن الفحص','Scan time'],ex.exp.grid],[['الملف','Coil'],ex.exp.mas]]:[[['الوضعية','Position'],PS[ex.pose]],[['اتجاه الشعاع','Beam'],ct?['دوّار 360°','Rotating 360°']:beamTxt(ex)],[['المسافة SID','SID'],ct?['حسب الجهاز','Per scanner']:[Math.round(ex.sid*100)+' سم',Math.round(ex.sid*100)+' cm']],[['الكاسيت','Detector'],ct?['—','—']:[Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' سم',Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' cm']]];
+function renderDetail(ex){const d=document.getElementById('detail');const ct=ex.type=='ct',mr=ex.type=='mri',us=ex.type=='us';
+ const rows=us?[[['الوضعية','Position'],PS[ex.pose]],[['المسبار','Probe'],ex.exp.probe],[['التردد','Frequency'],ex.exp.mhz],[['العمق','Depth'],ex.exp.depth],[['التحضير','Preparation'],ex.prep]]:mr?[[['الوضعية','Position'],PS[ex.pose]],[['المبدأ','Principle'],['مجال مغناطيسي + موجات راديو (دون إشعاع)','Magnetic field + radio waves (no radiation)']],[['زمن الفحص','Scan time'],ex.exp.grid],[['الملف','Coil'],ex.exp.mas]]:[[['الوضعية','Position'],PS[ex.pose]],[['اتجاه الشعاع','Beam'],ct?['دوّار 360°','Rotating 360°']:beamTxt(ex)],[['المسافة SID','SID'],ct?['حسب الجهاز','Per scanner']:[Math.round(ex.sid*100)+' سم',Math.round(ex.sid*100)+' cm']],[['الكاسيت','Detector'],ct?['—','—']:[Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' سم',Math.round(ex.det[0]*100)+'×'+Math.round(ex.det[1]*100)+' cm']]];
  d.innerHTML=(ex.limb?'<div class="sidesw"><span>'+b('الجهة','Side')+':</span><button data-s="R" class="'+(limbSide=='R'?'on':'')+'">'+b('يمين','Right')+'</button><button data-s="L" class="'+(limbSide=='L'?'on':'')+'">'+b('يسار','Left')+'</button></div>':'')+'<h4>'+b(ex.name[0],ex.name[1])+'</h4><table class="kv">'+rows.map(r=>'<tr><th>'+b(r[0][0],r[0][1])+'</th><td>'+b(r[1][0],r[1][1])+'</td></tr>').join('')+'</table>'
- +sec(['خطوات التصوير','Imaging steps'],'<ol>'+ex.steps.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ol>')+sec(mr?['المجال والتعرض','Field and exposure']:['مسار الشعاع: الدخول والخروج','Beam path: entry and exit'],'<p>'+b(ex.inout[0],ex.inout[1])+'</p>')
- +(mr?sec(['معايير البروتوكول (إرشادية)','Protocol parameters (indicative)'],'<table class="kv"><tr><th>'+b('شدة المجال','Field strength')+'</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>'+b('التسلسلات','Sequences')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الصبغة','Contrast')+'</th><td>'+b(ex.exp.aec[0],ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والشركة المصنّعة. اتبع بروتوكول قسمك.','Values are approximate and vary with scanner and vendor. Follow your department protocol.')+'</p>'):sec(['معايير التعريض (إرشادية)','Exposure factors (indicative)'],'<table class="kv"><tr><th>kVp</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>mAs / mA</th><td>'+b(ex.exp.mas[0],ex.exp.mas[1])+'</td></tr><tr><th>'+b('مثال','Example')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الشبكة / AEC','Grid / AEC')+'</th><td>'+b(ex.exp.grid[0]+' · '+ex.exp.aec[0],ex.exp.grid[1]+' · '+ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والمريض وحجمه. اتبع بروتوكول قسمك ومستويات الجرعة المرجعية المحلية.','Values are approximate and vary with the equipment and patient size. Follow your department protocol and local reference dose levels.')+'</p>'))
- +sec(['الاستطباب','Indications'],'<p>'+b(ex.ind[0],ex.ind[1])+'</p>')+sec(['وضعية المريض','Patient position'],'<p>'+b(ex.pos[0],ex.pos[1])+'</p>')+sec(mr?['التمركز','Centring']:['الشعاع المركزي','Central ray'],'<p>'+b(ex.crt[0],ex.crt[1])+'</p>')+sec(['التنفس','Breathing'],'<p>'+b(ex.br[0],ex.br[1])+'</p>')
- +sec(['معايير قبول الصورة','Image acceptance criteria'],ul(ex.crit))+sec(['الأخطاء الشائعة','Common errors'],ul(ex.err))+sec(['نصائح','Tips'],'<p>'+b(ex.tips[0],ex.tips[1])+(ex.hideArms?' '+b('(الذراعان مخفيتان لوضوح المسار، وعادةً ترفعان عن مجال الشعاع.)','(Arms are hidden for clarity; they are normally raised out of the beam.)'):'')+'</p>')}
+ +sec(['خطوات التصوير','Imaging steps'],'<ol>'+ex.steps.map(x=>'<li>'+b(x[0],x[1])+'</li>').join('')+'</ol>')+sec(us?['النافذة الصوتية ومسار الحزمة','Acoustic window and beam path']:mr?['المجال والتعرض','Field and exposure']:['مسار الشعاع: الدخول والخروج','Beam path: entry and exit'],'<p>'+b(ex.inout[0],ex.inout[1])+'</p>')
+ +(us?sec(['إعدادات الجهاز (إرشادية)','Machine settings (indicative)'],'<table class="kv"><tr><th>'+b('البرنامج المسبق','Preset')+'</th><td>'+b(ex.exp.preset[0],ex.exp.preset[1])+'</td></tr><tr><th>'+b('الدوبلر','Doppler')+'</th><td>'+b(ex.exp.doppler[0],ex.exp.doppler[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والمسبار وحجم المريض. اتبع بروتوكول قسمك.','Values are approximate and vary with the machine, probe and patient size. Follow your department protocol.')+'</p>'):mr?sec(['معايير البروتوكول (إرشادية)','Protocol parameters (indicative)'],'<table class="kv"><tr><th>'+b('شدة المجال','Field strength')+'</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>'+b('التسلسلات','Sequences')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الصبغة','Contrast')+'</th><td>'+b(ex.exp.aec[0],ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والشركة المصنّعة. اتبع بروتوكول قسمك.','Values are approximate and vary with scanner and vendor. Follow your department protocol.')+'</p>'):sec(['معايير التعريض (إرشادية)','Exposure factors (indicative)'],'<table class="kv"><tr><th>kVp</th><td>'+b(ex.exp.kv[0],ex.exp.kv[1])+'</td></tr><tr><th>mAs / mA</th><td>'+b(ex.exp.mas[0],ex.exp.mas[1])+'</td></tr><tr><th>'+b('مثال','Example')+'</th><td>'+b(ex.exp.ex[0],ex.exp.ex[1])+'</td></tr><tr><th>'+b('الشبكة / AEC','Grid / AEC')+'</th><td>'+b(ex.exp.grid[0]+' · '+ex.exp.aec[0],ex.exp.grid[1]+' · '+ex.exp.aec[1])+'</td></tr></table><p>'+b('القيم تقريبية وتختلف حسب الجهاز والمريض وحجمه. اتبع بروتوكول قسمك ومستويات الجرعة المرجعية المحلية.','Values are approximate and vary with the equipment and patient size. Follow your department protocol and local reference dose levels.')+'</p>'))
+ +sec(['الاستطباب','Indications'],'<p>'+b(ex.ind[0],ex.ind[1])+'</p>')+sec(['وضعية المريض','Patient position'],'<p>'+b(ex.pos[0],ex.pos[1])+'</p>')+sec(us?['وضع المسبار وطريقة المسح','Probe placement and technique']:mr?['التمركز','Centring']:['الشعاع المركزي','Central ray'],'<p>'+b(ex.crt[0],ex.crt[1])+'</p>')+sec(['التنفس','Breathing'],'<p>'+b(ex.br[0],ex.br[1])+'</p>')
+ +(us&&ex.norm?sec(['المظهر الطبيعي والقياسات','Normal appearance and measurements'],ul(ex.norm)):'')+sec(us?['معايير الصورة الجيدة','Good image criteria']:['معايير قبول الصورة','Image acceptance criteria'],ul(ex.crit))+sec(us?['الأخطاء والمظاهر الكاذبة (Artifacts)','Common errors and artifacts']:['الأخطاء الشائعة','Common errors'],ul(ex.err))+sec(['نصائح','Tips'],'<p>'+b(ex.tips[0],ex.tips[1])+(ex.hideArms?' '+b('(الذراعان مخفيتان لوضوح المسار، وعادةً ترفعان عن مجال الشعاع.)','(Arms are hidden for clarity; they are normally raised out of the beam.)'):'')+'</p>')}
 document.getElementById('detail').addEventListener('click',e=>{const bt=e.target.closest('.sidesw button');if(bt&&cur&&cur.limb){limbSide=bt.dataset.s;chooseExam(cur.id)}});
 async function chooseExam(id){const ex=EXAMS.find(x=>x.id==id);if(!ex)return;cur=ex;renderList();renderDetail(ex);await showExam(ex)}
 function resetScene(){clearEq();cur=null;meshes.forEach(m=>{if(!m.userData.skip)m.visible=true});renderList();document.getElementById('detail').innerHTML='';bodyMeshes().forEach(m=>{m.material=m.userData.base;m.visible=true});anim={t0:performance.now(),dur:900,from:{q:patient.quaternion.clone(),p:patient.position.clone()},to:{q:new THREE.Quaternion(),p:V(0,0,0)},done:false,ex:null};camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:V(2.6,1.2,2.4),tt:V(0,.9,0)}}
@@ -210,10 +264,10 @@ function frame(t){requestAnimationFrame(frame);
  if(anim&&!anim.done){dirty=true;const k=Math.min(1,(t-anim.t0)/anim.dur),e=ease(k);patient.quaternion.slerpQuaternions(anim.from.q,anim.to.q,e);patient.position.lerpVectors(anim.from.p,anim.to.p,e);if(k>=1){anim.done=true;patient.quaternion.copy(anim.to.q);patient.position.copy(anim.to.p);patient.updateMatrixWorld(true);if(anim.ex)build(anim.ex)}}
  if(camAnim){dirty=true;const k=Math.min(1,(t-camAnim.t0)/1300),e=ease(k);cam.position.lerpVectors(camAnim.from,camAnim.to,e);ctl.target.lerpVectors(camAnim.ft,camAnim.tt,e);if(k>=1)camAnim=null}
  let fd=false;if(eqMats.length&&!fdone){const f=Math.min(1,(t-fade)/600);eqMats.forEach(m=>m.opacity=m.userData.op*f);fd=true;if(f>=1)fdone=true}
- updCT(t);const mv=ctl.update(),cont=mv||dirty||ctState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
+ updCT(t);updUS(t);const mv=ctl.update(),cont=mv||dirty||ctState||usState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;labels.forEach(l=>{const p=l.pos.clone().project(cam);const vis=p.z<1&&Math.abs(p.x)<1.1&&Math.abs(p.y)<1.1;l.el.style.display=vis?'block':'none';l.el.style.left=((p.x+1)/2*w)+'px';l.el.style.top=((1-p.y)/2*h)+'px'})}
 requestAnimationFrame(frame);
-Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=9').then(r=>r.json()),fetch('catalog.json?v=9').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
+Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=10').then(r=>r.json()),fetch('catalog.json?v=10').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
 new MutationObserver(()=>{renderList()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 const touchy=matchMedia('(pointer:coarse)').matches,lk=document.getElementById('lock');
