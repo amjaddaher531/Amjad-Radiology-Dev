@@ -7372,35 +7372,318 @@
     "تصوير الثدي",
     "Mammography"
    ],
-   "kids": [],
-   "coming": true,
-   "plan": [
-    [
-     "CC وMLO",
-     "CC and MLO"
-    ],
-    [
-     "ML/LM",
-     "ML/LM"
-    ],
-    [
-     "XCCL",
-     "XCCL"
-    ],
-    [
-     "إيكلوند للزرعات",
-     "Eklund for implants"
-    ],
-    [
-     "ضغط موضعي وتكبير",
-     "Spot compression and magnification"
-    ],
-    [
-     "ذيل الإبط",
-     "Axillary tail"
-    ]
+   "kids": [
+    {
+     "name": [
+      "الوضعيات الأساسية",
+      "Standard views"
+     ],
+     "id": "mammo-standard",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "الثدي CC (علوي سفلي)",
+        "Breast CC (craniocaudal)"
+       ],
+       "d": [
+        "الوضعية الأساسية مع MLO",
+        "Core view, paired with the MLO"
+       ],
+       "ex": "mammo-cc",
+       "id": "mammo-cc"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الثدي MLO (إنسي وحشي مائل)",
+        "Breast MLO (mediolateral oblique)"
+       ],
+       "d": [
+        "الوضعية الأساسية الثانية",
+        "Second core view"
+       ],
+       "ex": "mammo-mlo",
+       "id": "mammo-mlo"
+      }
+     ]
+    },
+    {
+     "name": [
+      "الجانبية والمائلة",
+      "Lateral and oblique views"
+     ],
+     "id": "mammo-lateral",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "الثدي ML (إنسي وحشي 90°)",
+        "Breast ML (mediolateral 90°)"
+       ],
+       "d": [
+        "جانبية حقيقية، أفضل للآفات الوحشية",
+        "True lateral, best for lateral lesions"
+       ],
+       "ex": "mammo-ml",
+       "id": "mammo-ml"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الثدي LM (وحشي إنسي 90°)",
+        "Breast LM (lateromedial 90°)"
+       ],
+       "d": [
+        "جانبية حقيقية، أفضل للآفات الإنسية",
+        "True lateral, best for medial lesions"
+       ],
+       "ex": "mammo-lm",
+       "id": "mammo-lm"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الثدي LMO (وحشي إنسي مائل)",
+        "Breast LMO (lateromedial oblique)"
+       ],
+       "d": [
+        "بديل عن MLO في بعض الحالات",
+        "Alternative to the MLO in some cases"
+       ],
+       "ex": "mammo-lmo",
+       "id": "mammo-lmo"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الثدي SIO (علوي وحشي سفلي إنسي مائل)",
+        "Breast SIO (superolateral–inferomedial oblique)"
+       ],
+       "d": [
+        "مائلة لتثليث الآفات وفصل التراكب",
+        "Oblique to triangulate and separate overlap"
+       ],
+       "ex": "mammo-sio",
+       "id": "mammo-sio"
+      }
+     ]
+    },
+    {
+     "name": [
+      "وضعيات مكمّلة لحل المشاكل",
+      "Supplemental problem-solving views"
+     ],
+     "id": "mammo-supplemental",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "الثدي XCCL (CC مبالغ وحشي)",
+        "Breast XCCL (exaggerated CC lateral)"
+       ],
+       "d": [
+        "للنسيج الوحشي العميق وذيل الإبط",
+        "Deep lateral tissue and axillary tail"
+       ],
+       "ex": "mammo-xccl",
+       "id": "mammo-xccl"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الثدي XCCM (CC مبالغ إنسي)",
+        "Breast XCCM (exaggerated CC medial)"
+       ],
+       "d": [
+        "للنسيج الإنسي العميق",
+        "Deep medial tissue"
+       ],
+       "ex": "mammo-xccm",
+       "id": "mammo-xccm"
+      },
+      {
+       "p": 1,
+       "name": [
+        "وضعية الشق (Cleavage)",
+        "Cleavage view (valley view)"
+       ],
+       "d": [
+        "الثديان معاً لإظهار الشق",
+        "Both breasts together to show the cleft"
+       ],
+       "ex": "mammo-cleavage",
+       "id": "mammo-cleavage"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الوضعيات المدحرجة (RL / RM)",
+        "Rolled views (RL / RM)"
+       ],
+       "d": [
+        "CC مع تدوير الثدي لتحديد الموقع",
+        "CC with the breast rolled to localise"
+       ],
+       "ex": "mammo-rolled",
+       "id": "mammo-rolled"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الوضعية المماسّة (TAN)",
+        "Tangential view (TAN)"
+       ],
+       "d": [
+        "الآفات الجلدية والكتل السطحية",
+        "Skin lesions and superficial lumps"
+       ],
+       "ex": "mammo-tangential",
+       "id": "mammo-tangential"
+      },
+      {
+       "p": 1,
+       "name": [
+        "وضعية ذيل الإبط (AT)",
+        "Axillary tail view (AT)"
+       ],
+       "d": [
+        "الربع العلوي الوحشي وذيل الإبط",
+        "Upper outer quadrant and axillary tail"
+       ],
+       "ex": "mammo-axillary-tail",
+       "id": "mammo-axillary-tail"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الضغط الموضعي (Spot compression)",
+        "Spot compression"
+       ],
+       "d": [
+        "لوح صغير على منطقة الشك",
+        "Small paddle over the area of concern"
+       ],
+       "ex": "mammo-spot",
+       "id": "mammo-spot"
+      },
+      {
+       "p": 1,
+       "name": [
+        "التكبير (Magnification)",
+        "Magnification view"
+       ],
+       "d": [
+        "تفاصيل التكلسات وحدود الكتل",
+        "Calcification detail and mass margins"
+       ],
+       "ex": "mammo-mag",
+       "id": "mammo-mag"
+      }
+     ]
+    },
+    {
+     "name": [
+      "الزرعات",
+      "Implants"
+     ],
+     "id": "mammo-implants",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "الثدي مع زرعة: وضعيات عادية",
+        "Breast with implant: standard views"
+       ],
+       "d": [
+        "CC وMLO مع بقاء الزرعة",
+        "CC and MLO with the implant in place"
+       ],
+       "ex": "mammo-implant-std",
+       "id": "mammo-implant-std"
+      },
+      {
+       "p": 1,
+       "name": [
+        "إيكلوند CC (الزرعة مزاحة)",
+        "Eklund CC (implant displaced)"
+       ],
+       "d": [
+        "CC مع إزاحة الزرعة للخلف",
+        "CC with the implant displaced"
+       ],
+       "ex": "mammo-eklund-cc",
+       "id": "mammo-eklund-cc"
+      },
+      {
+       "p": 1,
+       "name": [
+        "إيكلوند MLO (الزرعة مزاحة)",
+        "Eklund MLO (implant displaced)"
+       ],
+       "d": [
+        "MLO مع إزاحة الزرعة للخلف",
+        "MLO with the implant displaced"
+       ],
+       "ex": "mammo-eklund-mlo",
+       "id": "mammo-eklund-mlo"
+      }
+     ]
+    },
+    {
+     "name": [
+      "حالات خاصة",
+      "Special patients"
+     ],
+     "id": "mammo-special",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "ثدي الرجل (MLO وCC)",
+        "Male breast (MLO and CC)"
+       ],
+       "d": [
+        "نفس التقنية بكاسيت أصغر",
+        "Same technique, smaller detector"
+       ],
+       "ex": "mammo-male",
+       "id": "mammo-male"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الثدي الكبير (صور مقسّمة)",
+        "Large breast (split / tiled views)"
+       ],
+       "d": [
+        "الثدي أكبر من الكاسيت",
+        "Breast larger than the detector"
+       ],
+       "ex": "mammo-large",
+       "id": "mammo-large"
+      },
+      {
+       "p": 1,
+       "name": [
+        "المريضة الجالسة (كرسي متحرك أو حدب)",
+        "Seated patient (wheelchair or kyphosis)"
+       ],
+       "d": [
+        "تعديل التموضع لمن لا تستطيع الوقوف",
+        "Adapted positioning for patients who cannot stand"
+       ],
+       "ex": "mammo-seated",
+       "id": "mammo-seated"
+      }
+     ]
+    }
    ],
-   "id": "mammography"
+   "id": "mammography",
+   "d": [
+    "تصوير الثدي بالأشعة: كل الوضعيات الأساسية والمكمّلة والزرعات والحالات الخاصة.",
+    "Mammography: all standard, supplemental, implant and special-patient views."
+   ]
   },
   {
    "name": [

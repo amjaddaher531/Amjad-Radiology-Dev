@@ -58380,5 +58380,3478 @@
     "Repeat on the contralateral neck, wipe gel, and disinfect the probe."
    ]
   ]
+ },
+ {
+  "id": "mammo-cc",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي CC (علوي سفلي)",
+   "Breast CC (craniocaudal)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (عمودي)",
+   "Superior to inferior (vertical)"
+  ],
+  "ind": [
+   "الوضعية الأساسية للكشف والتشخيص. تُظهر الثدي من الحلمة حتى الجدار الصدري وتعطي الموقع الإنسي الوحشي للآفة مع MLO.",
+   "Core view for screening and diagnosis. Shows the breast from nipple to chest wall and, with the MLO, gives the medial–lateral position of a lesion."
+  ],
+  "pos": [
+   "المريضة واقفة أو جالسة قبالة الجهاز. يرفع الفني الثدي بيده ويضع الطيّة تحت الثدي (IMF) على حافة الكاسيت بعد رفع الكاسيت لمستوى الطيّة. الحلمة بوضع المقطع الجانبي أي متجهة للأمام. الذراع المصوَّرة مرتخية والكتف للأسفل، ورأس المريضة مدار قليلاً بعيداً عن الثدي المصوَّر. يُسحب النسيج الإنسي والوحشي للأمام ثم يُنزل لوح الضغط من الأعلى مع إبقاء الجلد مفروداً.",
+   "Patient standing or seated facing the unit. The technologist lifts the breast, places the inframammary fold (IMF) at the edge of the detector and raises the detector to the fold level. Nipple in profile, pointing forward. Imaged arm relaxed with the shoulder down; head turned slightly away from the imaged breast. Medial and lateral tissue is drawn forward, then the paddle comes down from above while the skin is smoothed out."
+  ],
+  "crt": [
+   "الشعاع عمودي (زاوية الذراع 0°) على منتصف الكاسيت عند الثدي المضغوط، وSID ≈ 65 سم. الحلمة قرب الخط الناصف للصورة.",
+   "Vertical central ray (C-arm 0°) to the centre of the compressed breast on the detector, SID ≈ 65 cm. Nipple near the midline of the image."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة لتقليل الحركة.",
+   "Hold the breath after compression and just before exposure to reduce motion."
+  ],
+  "crit": [
+   [
+    "الحلمة بوضع المقطع الجانبي وغير مغطاة بالنسيج.",
+    "Nipple in profile, not superimposed on tissue."
+   ],
+   [
+    "كل النسيج الإنسي ظاهر وأكبر قدر ممكن من الوحشي.",
+    "All medial tissue shown and as much lateral tissue as possible."
+   ],
+   [
+    "الدهن خلف الغدة ظاهر، والعضلة الصدرية على الحافة الخلفية حين يمكن.",
+    "Retroglandular fat visible; pectoral muscle at the posterior edge when possible."
+   ],
+   [
+    "طول خط الحلمة الخلفي (PNL) في CC ضمن حوالي 1 سم من طوله في MLO.",
+    "Posterior nipple line (PNL) length within about 1 cm of the PNL on the MLO."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "الحلمة ليست بالمقطع الجانبي: الثدي مدوَّر أو لم تُوجَّه الحلمة للأمام.",
+    "Nipple not in profile: breast rotated or nipple not pointed forward."
+   ],
+   [
+    "فقدان النسيج الإنسي: المريضة بعيدة عن الجهاز أو الثدي مسحوب كثيراً نحو الوحشي.",
+    "Medial tissue missing: patient too far from the unit or breast pulled too far laterally."
+   ],
+   [
+    "فقدان النسيج الخلفي: الكاسيت منخفض أو لم يُسحب الثدي للأمام بما يكفي.",
+    "Posterior tissue missing: detector too low or breast not pulled forward enough."
+   ],
+   [
+    "ضبابية: حركة أو ضغط غير كافٍ. طيّات جلدية: الجلد غير مفرود تحت اللوح.",
+    "Blur: motion or insufficient compression. Skin folds: skin not smoothed under the paddle."
+   ]
+  ],
+  "tips": [
+   "صوّر الأيمن ثم الأيسر لكل وضعية لتتم المقارنة المتناظرة. في التوموسنتيز (DBT) التموضع نفسه والأنبوب يمسح بزاوية 15–50° حسب الجهاز.",
+   "Image right then left for each view to allow symmetric comparison. In tomosynthesis (DBT) the positioning is identical and the tube sweeps through 15–50° depending on the system."
+  ],
+  "inout": [
+   "يدخل الشعاع من جلد الثدي العلوي ويخرج من سطحه السفلي إلى الكاسيت تحت الثدي المضغوط، ولا يمر عبر الجسم كله. سماكة الثدي المضغوط ≈ 4–6 سم.",
+   "The beam enters the upper skin of the breast and exits its lower surface onto the detector under the compressed breast; it does not cross the body. Compressed thickness ≈ 4–6 cm."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0°",
+    "0°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "ارفع الكاسيت إلى مستوى الطيّة تحت الثدي وسِرْ بالمريضة نحو الجهاز حتى يلامس الصدر الحافة.",
+    "Raise the detector to the IMF and bring the patient in until the chest wall touches the edge."
+   ],
+   [
+    "اسحب الثدي للأمام والأعلى ووجّه الحلمة، وضع الثدي الآخر جانباً بعيداً عن الكاسيت.",
+    "Lift and pull the breast forward, point the nipple, and keep the other breast out of the detector area."
+   ],
+   [
+    "اضغط ببطء مع إبقاء اليد تفرد الجلد، ثم أبعد اليد قبل التعريض.",
+    "Compress slowly while smoothing the skin, then remove your hand before the exposure."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-mlo",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي MLO (إنسي وحشي مائل)",
+   "Breast MLO (mediolateral oblique)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى والإنسي إلى الأسفل والوحشي (45°)",
+   "Superomedial to inferolateral (45°)"
+  ],
+  "ind": [
+   "الوضعية الأساسية الثانية. تُظهر أكبر كمية من النسيج، ولا سيما الربع العلوي الوحشي وذيل الإبط والعقد الإبطية، وتُقيَّم مع CC.",
+   "Second core view. Shows the largest amount of tissue, especially the upper outer quadrant, axillary tail and axillary nodes, and is read together with the CC."
+  ],
+  "pos": [
+   "المريضة واقفة أو جالسة مع ميل بسيط للأمام. يُدار الجسم قليلاً حتى يوازي الكاسيت العضلة الصدرية الكبرى (زاوية الذراع 45° ضمن مدى 30–60°). الذراع المصوَّرة مرفوعة والمرفق مثني على الحافة العلوية للكاسيت، والكتف مرتخٍ. تقع الزاوية العلوية للكاسيت خلف الإبط تحت الترقوة. يُرفع الثدي للأمام والأعلى والخارج بعيداً عن الجدار الصدري ثم يُضغط، ويبقى غير متدلٍّ والطيّة تحت الثدي مفتوحة.",
+   "Patient standing or seated, leaning slightly forward. The body is turned slightly until the detector is parallel to the pectoralis major (C-arm 45°, range 30–60°). Imaged arm raised, elbow flexed over the top edge of the detector, shoulder relaxed. The upper corner of the detector sits behind the axilla, below the clavicle. The breast is lifted up, forward and outward away from the chest wall and then compressed; it must not sag and the IMF stays open."
+  ],
+  "crt": [
+   "الشعاع بزاوية 45° من الأعلى والإنسي نحو الأسفل والوحشي، عمودياً على الكاسيت الموازي للعضلة الصدرية، ومركزه عند الثدي المضغوط.",
+   "Central ray at 45° from superomedial to inferolateral, perpendicular to the detector which lies parallel to the pectoralis major, centred on the compressed breast."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "العضلة الصدرية الكبرى ظاهرة حتى مستوى الحلمة أو أسفل منه.",
+    "Pectoralis major visible down to the level of the nipple or below."
+   ],
+   [
+    "الطيّة تحت الثدي ظاهرة ومفتوحة، والثدي غير متدلٍّ.",
+    "Inframammary fold visible and open; breast not sagging."
+   ],
+   [
+    "الحلمة بوضع المقطع الجانبي.",
+    "Nipple in profile."
+   ],
+   [
+    "نسيج الإبط وذيل الثدي مشمولان دون تراكب الثدي الآخر أو البطن.",
+    "Axillary tissue and tail included without overlap from the other breast or abdomen."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "عضلة صدرية قصيرة أو غائبة: زاوية الذراع غير مناسبة أو الكاسيت منخفض أو المريضة غير مدارة بما يكفي.",
+    "Pectoral muscle short or absent: wrong C-arm angle, detector too low or patient not turned enough."
+   ],
+   [
+    "طيّة تحت الثدي مغلقة: لم يُرفع الثدي بما يكفي إلى الأعلى والأمام.",
+    "IMF closed: breast not lifted up and forward enough."
+   ],
+   [
+    "ثدي متدلٍّ (حلمة تشير للأسفل): ضغط قبل الرفع الكافي.",
+    "Sagging breast (nipple pointing down): compressed before adequate lifting."
+   ],
+   [
+    "طيّات جلدية في الإبط أو تحت الثدي أو تراكب البطن على الصورة.",
+    "Skin folds in the axilla or under the breast, or abdomen overlapping the image."
+   ]
+  ],
+  "tips": [
+   "إذا ظهرت آفة في MLO فقط فاستعمل ML أو LM لتحديد موقعها: الآفات الإنسية تبدو صاعدة والوحشية هابطة عند الانتقال من MLO إلى ML (قاعدة Muffins rise, lead sinks).",
+   "If a lesion appears on the MLO only, add an ML or LM to localise it: medial lesions rise and lateral lesions fall when moving from MLO to ML (rule: muffins rise, lead sinks)."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي الإنسي للثدي ويخرج من السطح السفلي الوحشي إلى الكاسيت، مروراً بالثدي المضغوط فقط وجزء من العضلة الصدرية.",
+   "The beam enters the superomedial skin of the breast and exits the inferolateral surface onto the detector, crossing only the compressed breast and part of the pectoral muscle."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "45° (30–60°)",
+    "45° (30–60°)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اضبط زاوية الذراع على 45° (30–60°) بحسب شكل الصدر، وضع حافة الكاسيت خلف الإبط.",
+    "Set the C-arm to 45° (30–60°) to match the chest wall and put the detector edge behind the axilla."
+   ],
+   [
+    "ارفع الذراع وأدِر الكتف للأمام قليلاً، واسحب الثدي للأمام والأعلى قبل الضغط.",
+    "Raise the arm, roll the shoulder slightly forward and pull the breast forward and up before compressing."
+   ],
+   [
+    "اضغط وأبعد البطن عن اللوح السفلي، وتأكد من فتح الطيّة تحت الثدي.",
+    "Compress, keep the abdomen off the lower plate and check that the IMF is open."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": -45
+ },
+ {
+  "id": "mammo-ml",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي ML (إنسي وحشي 90°)",
+   "Breast ML (mediolateral 90°)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "ML",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الجهة الإنسية إلى الوحشية (أفقي)",
+   "Medial to lateral (horizontal)"
+  ],
+  "ind": [
+   "وضعية جانبية حقيقية 90° مع CC لتحديد الموقع العلوي السفلي، وللتثليث بعد MLO. تُظهر علامة الفنجان (teacup) في «حليب الكالسيوم». الكاسيت من الجهة الوحشية فتكون الآفات الوحشية أقرب إليه.",
+   "True 90° lateral used with the CC to give the superior–inferior position and to triangulate after an MLO. Shows the teacup sign of milk of calcium. The detector lies on the lateral side, so lateral lesions are closer to it."
+  ],
+  "pos": [
+   "المريضة جانبياً للجهاز مع تدوير الجسم قليلاً نحوه. تُرفع الذراع المصوَّرة للأمام وتُسند فوق الحافة العلوية للكاسيت، ويوضع الكاسيت على الجهة الوحشية للثدي. يُرفع الثدي للأمام والأعلى وتُسحب الأنسجة الوحشية بعيداً عن الجدار الصدري، ثم يُضغط اللوح من الجهة الإنسية (جهة القص).",
+   "Patient side-on to the unit with the body turned slightly toward it. The imaged arm is raised forward and rests over the top edge of the detector, which is placed on the lateral side of the breast. The breast is lifted up and forward, lateral tissue is drawn away from the chest wall, then the paddle compresses from the medial (sternal) side."
+  ],
+  "crt": [
+   "الشعاع أفقي (زاوية الذراع 90°) من الإنسي إلى الوحشي، عمودياً على الكاسيت، ومركزه عند الثدي المضغوط.",
+   "Horizontal central ray (C-arm 90°) from medial to lateral, perpendicular to the detector, centred on the compressed breast."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الحلمة بوضع المقطع الجانبي.",
+    "Nipple in profile."
+   ],
+   [
+    "العضلة الصدرية ظاهرة والنسيج الخلفي مشمول.",
+    "Pectoral muscle visible and posterior tissue included."
+   ],
+   [
+    "الطيّة تحت الثدي ظاهرة، والثدي غير متدلٍّ.",
+    "IMF visible; breast not sagging."
+   ],
+   [
+    "تراكب مناسب مع MLO بحيث يمكن مقارنة الموقع العلوي السفلي.",
+    "Coverage matches the MLO so the superior–inferior position can be compared."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "ثدي متدلٍّ أو غير مرفوع: فقدان الجزء السفلي أو العلوي.",
+    "Breast not lifted or sagging: lower or upper tissue lost."
+   ],
+   [
+    "دوران المريضة: الحلمة ليست بالمقطع الجانبي.",
+    "Patient rotation: nipple not in profile."
+   ],
+   [
+    "الكتف أو الذراع تغطي الجزء العلوي من الثدي.",
+    "Shoulder or arm overlaps the upper breast."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "إذا كانت الآفة إنسية وقريبة من القص فالأفضل LM لأنها تكون أقرب للكاسيت. صوّر الجهتين بالطريقة نفسها للمقارنة.",
+   "If the lesion is medial and near the sternum, an LM is better because it brings the lesion closer to the detector. Image both sides the same way for comparison."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد الإنسي ويخرج من الجلد الوحشي إلى الكاسيت المجاور للثدي من الجهة الوحشية، عبر الثدي المضغوط فقط.",
+   "The beam enters the medial skin and exits the lateral skin onto the detector beside the breast on the lateral side, crossing only the compressed breast."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "90°",
+    "90°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "أدِر الجسم قليلاً وارفع الذراع على حافة الكاسيت، وضع الكاسيت من الجهة الوحشية.",
+    "Turn the body slightly, rest the arm over the detector edge and place the detector laterally."
+   ],
+   [
+    "ارفع الثدي للأمام والأعلى مع سحب النسيج الوحشي بعيداً عن الجدار الصدري.",
+    "Lift the breast forward and up while pulling lateral tissue away from the chest wall."
+   ],
+   [
+    "اضغط من الجهة الإنسية بإبقاء الثدي الآخر بعيداً عن مجال اللوح.",
+    "Compress from the medial side keeping the other breast away from the paddle."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-lm",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي LM (وحشي إنسي 90°)",
+   "Breast LM (lateromedial 90°)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "LM",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الجهة الوحشية إلى الإنسية (أفقي)",
+   "Lateral to medial (horizontal)"
+  ],
+  "ind": [
+   "بديل عن ML بزاوية 90°. الكاسيت من الجهة الإنسية فتكون الآفات الإنسية أقرب إليه وأقل تكبيراً، وهو مفيد حين تكون الآفة قريبة من القص أو الحافة الداخلية. تُستعمل أيضاً حين يصعب وضع الكاسيت على الجهة الوحشية.",
+   "An alternative to the ML at 90°. The detector lies on the medial side, so medial lesions are closer to it and less magnified; useful when the lesion is near the sternum or inner edge, or when a lateral detector placement is difficult."
+  ],
+  "pos": [
+   "المريضة جانبياً للجهاز ويوضع الكاسيت على الجهة الإنسية بين الثديين، ويكون اللوح من الجهة الوحشية. تُرفع الذراع المصوَّرة جانباً بعيداً عن المجال. يُرفع الثدي للأمام والأعلى مع سحب النسيج بعيداً عن الصدر، ويُبعد الثدي المقابل للخلف بيد المريضة أو الفني.",
+   "Patient side-on to the unit with the detector on the medial side between the breasts and the paddle on the lateral side. The imaged arm is moved out to the side. The breast is lifted forward and up away from the chest, and the opposite breast is held back by the patient or technologist."
+  ],
+  "crt": [
+   "الشعاع أفقي (زاوية الذراع 90°) من الوحشي إلى الإنسي، عمودياً على الكاسيت، ومركزه عند الثدي المضغوط.",
+   "Horizontal central ray (C-arm 90°) from lateral to medial, perpendicular to the detector, centred on the compressed breast."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الحلمة بوضع المقطع الجانبي.",
+    "Nipple in profile."
+   ],
+   [
+    "النسيج الإنسي الخلفي ظاهر، والعضلة الصدرية ظاهرة.",
+    "Posterior medial tissue and the pectoral muscle visible."
+   ],
+   [
+    "الطيّة تحت الثدي ظاهرة، والثدي غير متدلٍّ.",
+    "IMF visible; breast not sagging."
+   ],
+   [
+    "الثدي الآخر لا يتراكب على الصورة.",
+    "The opposite breast does not overlap the image."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "تراكب الثدي المقابل على الصورة.",
+    "Opposite breast overlapping the image."
+   ],
+   [
+    "فقدان النسيج الخلفي: الكاسيت غير ملاصق للقص.",
+    "Posterior tissue lost: detector not close to the sternum."
+   ],
+   [
+    "دوران المريضة وفقدان المقطع الجانبي للحلمة.",
+    "Patient rotation with the nipple out of profile."
+   ],
+   [
+    "ثدي متدلٍّ أو حركة.",
+    "Sagging breast or motion."
+   ]
+  ],
+  "tips": [
+   "قد تنعكس إزاحة الآفة بين MLO وLM مقارنة بما يحدث مع ML، لذا تحقق دائماً من نوع الوضعية المسجّل على الصورة قبل التثليث.",
+   "The shift of a lesion between the MLO and LM can be reversed compared with the ML, so always confirm which lateral view was recorded on the image before triangulating."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد الوحشي ويخرج من الجلد الإنسي إلى الكاسيت بين الثديين، عبر الثدي المضغوط فقط.",
+   "The beam enters the lateral skin and exits the medial skin onto the detector between the breasts, crossing only the compressed breast."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "90°",
+    "90°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "ضع الكاسيت على الجهة الإنسية ملاصقاً للقص وأدِر الجسم قليلاً نحو الجهاز.",
+    "Place the detector on the medial side against the sternum and turn the body slightly toward the unit."
+   ],
+   [
+    "ارفع الثدي للأمام والأعلى وأبعد الثدي المقابل للخلف.",
+    "Lift the breast forward and up and hold the opposite breast back."
+   ],
+   [
+    "اضغط من الجهة الوحشية مع إبقاء الجلد مفروداً.",
+    "Compress from the lateral side keeping the skin smooth."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-lmo",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي LMO (وحشي إنسي مائل)",
+   "Breast LMO (lateromedial oblique)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "IS",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأسفل والوحشي إلى الأعلى والإنسي (45°)",
+   "Inferolateral to superomedial (45°)"
+  ],
+  "ind": [
+   "بديل عن MLO حين يتعذر الحصول عليه كما ينبغي، مثل تشوّه جدار الصدر أو قصر الصدر أو محدودية حركة الكتف، فيُصوَّر الثدي بالاتجاه المعاكس لتغطية النسيج الخلفي.",
+   "An alternative to the MLO when it cannot be obtained properly, for example with chest-wall deformity or limited shoulder mobility; the opposite beam direction helps cover the posterior tissue."
+  ],
+  "pos": [
+   "المريضة جانبياً للجهاز ويوضع الكاسيت من الجهة الإنسية العليا بزاوية موازية للعضلة الصدرية، واللوح من الجهة الوحشية السفلية. تُرفع الذراع المصوَّرة ويُسحب الثدي للأمام والأعلى ثم يُضغط.",
+   "Patient side-on to the unit with the detector on the superomedial side, angled parallel to the pectoral muscle, and the paddle on the inferolateral side. The imaged arm is raised and the breast pulled forward and up, then compressed."
+  ],
+  "crt": [
+   "الشعاع بزاوية 45° من الأسفل والوحشي إلى الأعلى والإنسي، عمودياً على الكاسيت، ومركزه عند الثدي المضغوط.",
+   "Central ray at 45° from inferolateral to superomedial, perpendicular to the detector, centred on the compressed breast."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "العضلة الصدرية ظاهرة والنسيج الخلفي مشمول.",
+    "Pectoral muscle visible and posterior tissue included."
+   ],
+   [
+    "الحلمة بوضع المقطع الجانبي.",
+    "Nipple in profile."
+   ],
+   [
+    "الطيّة تحت الثدي ظاهرة والثدي غير متدلٍّ.",
+    "IMF visible; breast not sagging."
+   ],
+   [
+    "لا تراكب للثدي المقابل.",
+    "No overlap of the opposite breast."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "الثدي المقابل أو الكتف يتراكب على الصورة.",
+    "Opposite breast or shoulder overlapping the image."
+   ],
+   [
+    "فقدان النسيج العلوي أو الخلفي.",
+    "Upper or posterior tissue lost."
+   ],
+   [
+    "طيّات جلدية في الإبط.",
+    "Skin folds in the axilla."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "هذه وضعية بديلة فقط. اتبع بروتوكول القسم واذكر دائماً اسم الوضعية على الصورة لأن الفرق في اتجاه الشعاع يؤثر على التثليث.",
+   "This is an alternative view only. Follow your department protocol and always record the view name on the image, since the beam direction affects triangulation."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد السفلي الوحشي ويخرج من الجلد العلوي الإنسي إلى الكاسيت، عبر الثدي المضغوط فقط.",
+   "The beam enters the inferolateral skin and exits the superomedial skin onto the detector, crossing only the compressed breast."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "≈ 45°",
+    "≈ 45°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اضبط زاوية الذراع على نحو 45° بالاتجاه المعاكس لـ MLO وضع الكاسيت موازياً للعضلة الصدرية.",
+    "Set the C-arm to about 45° in the direction opposite to the MLO with the detector parallel to the pectoral muscle."
+   ],
+   [
+    "ارفع الذراع وارفع الثدي للأمام والأعلى قبل الضغط.",
+    "Raise the arm and lift the breast forward and up before compressing."
+   ],
+   [
+    "تحقق من تغطية العضلة الصدرية والنسيج الخلفي ثم عرّض.",
+    "Check coverage of the pectoral muscle and posterior tissue, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": 45
+ },
+ {
+  "id": "mammo-sio",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي SIO (علوي وحشي سفلي إنسي مائل)",
+   "Breast SIO (superolateral–inferomedial oblique)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى والوحشي إلى الأسفل والإنسي (45°)",
+   "Superolateral to inferomedial (45°)"
+  ],
+  "ind": [
+   "وضعية مائلة مكمّلة تُستعمل لتحديد موقع آفة ظهرت في وضعية واحدة، ولفصل النسيج المتراكب، وكبديل عن الجانبية 90° حين يصعب إجراؤها.",
+   "A supplemental oblique view used to localise a lesion seen on a single view, to separate overlapping tissue, and as an alternative to the 90° lateral when that is hard to obtain."
+  ],
+  "pos": [
+   "المريضة جانبياً للجهاز ويوضع الكاسيت من الجهة الإنسية السفلية بزاوية نحو 45°. تُرفع الذراع المصوَّرة جانباً، ويُرفع الثدي للأمام والأعلى مع سحب النسيج بعيداً عن الصدر ثم يُضغط من الجهة الوحشية العليا.",
+   "Patient side-on to the unit with the detector on the inferomedial side at about 45°. The imaged arm is moved aside, the breast is lifted forward and up away from the chest, then compressed from the superolateral side."
+  ],
+  "crt": [
+   "الشعاع بزاوية 45° من الأعلى والوحشي إلى الأسفل والإنسي، عمودياً على الكاسيت، ومركزه عند الثدي المضغوط.",
+   "Central ray at 45° from superolateral to inferomedial, perpendicular to the detector, centred on the compressed breast."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الحلمة بوضع المقطع الجانبي.",
+    "Nipple in profile."
+   ],
+   [
+    "الآفة المطلوبة ظاهرة وبعيدة عن التراكب.",
+    "The target lesion is shown clear of overlap."
+   ],
+   [
+    "النسيج الخلفي والعضلة الصدرية مشمولان.",
+    "Posterior tissue and pectoral muscle included."
+   ],
+   [
+    "لا تراكب للثدي المقابل أو الكتف.",
+    "No overlap of the opposite breast or shoulder."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "الثدي المقابل أو الكتف يتراكب على الصورة.",
+    "Opposite breast or shoulder overlapping the image."
+   ],
+   [
+    "الثدي غير مرفوع بما يكفي: فقدان الجزء العلوي.",
+    "Breast not lifted enough: upper tissue lost."
+   ],
+   [
+    "طيّات جلدية أو حركة.",
+    "Skin folds or motion."
+   ],
+   [
+    "الآفة خارج المجال بسبب زاوية غير مناسبة.",
+    "Lesion out of the field because of an unsuitable angle."
+   ]
+  ],
+  "tips": [
+   "سجّل زاوية الذراع واتجاهه على الصورة. الوضعيات المائلة تختلف بين الأقسام، فاتبع بروتوكولك.",
+   "Record the C-arm angle and direction on the image. Oblique views vary between departments, so follow your own protocol."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي الوحشي ويخرج من الجلد السفلي الإنسي إلى الكاسيت، عبر الثدي المضغوط فقط.",
+   "The beam enters the superolateral skin and exits the inferomedial skin onto the detector, crossing only the compressed breast."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "≈ 45°",
+    "≈ 45°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اضبط زاوية الذراع على 45° ووجّه الكاسيت إلى الجهة الإنسية السفلية.",
+    "Set the C-arm to 45° and bring the detector to the inferomedial side."
+   ],
+   [
+    "ارفع الثدي للأمام والأعلى وأبعد الثدي المقابل والكتف عن المجال.",
+    "Lift the breast forward and up and keep the opposite breast and shoulder out of the field."
+   ],
+   [
+    "اضغط وتحقق من إظهار الآفة قبل التعريض.",
+    "Compress and check that the lesion is included before exposing."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": 45
+ },
+ {
+  "id": "mammo-xccl",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي XCCL (CC مبالغ وحشي)",
+   "Breast XCCL (exaggerated CC lateral)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (عمودي)",
+   "Superior to inferior (vertical)"
+  ],
+  "ind": [
+   "لإظهار الربع العلوي الوحشي العميق وذيل الإبط حين لا يظهران كاملين في CC، وللآفات الوحشية الخلفية التي ظهرت في MLO فقط.",
+   "To show the deep upper outer quadrant and axillary tail when they are not fully seen on the CC, and for posterior lateral lesions seen only on the MLO."
+  ],
+  "pos": [
+   "كما في CC لكن تُدار المريضة نحو الداخل (باتجاه الثدي المقابل) بحيث يصبح النسيج الوحشي على الكاسيت، وتُسحب الذراع المصوَّرة خلف الكاسيت. يُرفع الثدي مع نسيجه الوحشي ويُضغط، وقد يظهر رأس العضد على الصورة.",
+   "As for the CC, but the patient is rotated medially (toward the opposite breast) so the lateral tissue lies on the detector, and the imaged arm is drawn behind the detector. The breast with its lateral tissue is lifted and compressed; the humeral head may appear on the image."
+  ],
+  "crt": [
+   "الشعاع عمودي (زاوية الذراع 0°) على الثدي المضغوط، مع انزياح مركز الكاسيت نحو الجهة الوحشية.",
+   "Vertical central ray (C-arm 0°) on the compressed breast with the detector centre shifted toward the lateral side."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "النسيج الوحشي العميق وذيل الإبط ظاهران.",
+    "Deep lateral tissue and axillary tail shown."
+   ],
+   [
+    "الحلمة ليست بالضرورة بالمقطع الجانبي (قد تكون جانبية).",
+    "The nipple is not necessarily in profile (it may point laterally)."
+   ],
+   [
+    "العضلة الصدرية غالباً ظاهرة على الحافة الخلفية.",
+    "Pectoral muscle often visible at the posterior edge."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "تدوير غير كافٍ فلا يظهر النسيج الوحشي العميق.",
+    "Insufficient rotation: deep lateral tissue not shown."
+   ],
+   [
+    "تدوير زائد يفقد النسيج الإنسي.",
+    "Over-rotation losing the medial tissue."
+   ],
+   [
+    "طيّات جلدية في الإبط.",
+    "Skin folds in the axilla."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "تُصوَّر بعد CC وMLO عند الشك في آفة وحشية خلفية. اذكر XCCL على الصورة لأن الحلمة قد لا تظهر بالمقطع الجانبي.",
+   "Taken after the CC and MLO when a posterior lateral lesion is suspected. Label it XCCL on the image because the nipple may not be in profile."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي ويخرج من السطح السفلي إلى الكاسيت، عبر الثدي المضغوط ونسيجه الوحشي العميق.",
+   "The beam enters the upper skin and exits the lower surface onto the detector, crossing the compressed breast and its deep lateral tissue."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0°",
+    "0°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "أدِر المريضة نحو الداخل وضع الكاسيت بحيث يحمل النسيج الوحشي.",
+    "Rotate the patient inward and set the detector to carry the lateral tissue."
+   ],
+   [
+    "اسحب الذراع المصوَّرة خلف الكاسيت وارفع الثدي مع النسيج الوحشي.",
+    "Draw the imaged arm behind the detector and lift the breast with its lateral tissue."
+   ],
+   [
+    "اضغط وتحقق من ظهور ذيل الإبط ثم عرّض.",
+    "Compress and check the axillary tail is included, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-xccm",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي XCCM (CC مبالغ إنسي)",
+   "Breast XCCM (exaggerated CC medial)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (عمودي)",
+   "Superior to inferior (vertical)"
+  ],
+  "ind": [
+   "لإظهار النسيج الإنسي العميق القريب من الجدار الصدري حين لا يظهر كاملاً في CC، وللآفات الإنسية الخلفية.",
+   "To show deep medial tissue close to the chest wall when it is not fully seen on the CC, and for posterior medial lesions."
+  ],
+  "pos": [
+   "كما في CC لكن تُدار المريضة نحو الخارج (بعيداً عن الثدي المقابل) بحيث يصبح النسيج الإنسي على الكاسيت. يُسحب الثدي مع نسيجه الإنسي إلى الأمام ويُضغط.",
+   "As for the CC, but the patient is rotated laterally (away from the opposite breast) so the medial tissue lies on the detector. The breast with its medial tissue is drawn forward and compressed."
+  ],
+  "crt": [
+   "الشعاع عمودي (زاوية الذراع 0°) على الثدي المضغوط مع انزياح مركز الكاسيت نحو الجهة الإنسية.",
+   "Vertical central ray (C-arm 0°) on the compressed breast with the detector centre shifted toward the medial side."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "النسيج الإنسي العميق ظاهر.",
+    "Deep medial tissue shown."
+   ],
+   [
+    "العضلة الصدرية ظاهرة على الحافة الخلفية حين يمكن.",
+    "Pectoral muscle at the posterior edge when possible."
+   ],
+   [
+    "الثدي المقابل غير متراكب.",
+    "The opposite breast is not overlapping."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "تدوير غير كافٍ فلا يظهر النسيج الإنسي العميق.",
+    "Insufficient rotation: deep medial tissue not shown."
+   ],
+   [
+    "فقدان النسيج الوحشي بسبب الإفراط في التدوير.",
+    "Lateral tissue lost through over-rotation."
+   ],
+   [
+    "تراكب الثدي الآخر على الصورة.",
+    "The other breast overlapping the image."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "إذا بقي النسيج الإنسي العميق غير ظاهر فجرّب وضعية الشق (Cleavage).",
+   "If the deep medial tissue is still not shown, try the cleavage view."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي ويخرج من السطح السفلي إلى الكاسيت، عبر الثدي المضغوط ونسيجه الإنسي العميق.",
+   "The beam enters the upper skin and exits the lower surface onto the detector, crossing the compressed breast and its deep medial tissue."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0°",
+    "0°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "أدِر المريضة نحو الخارج واسحب النسيج الإنسي إلى الأمام.",
+    "Rotate the patient outward and draw the medial tissue forward."
+   ],
+   [
+    "ضع الثدي الآخر جانباً وارفع الكاسيت إلى مستوى الطيّة.",
+    "Move the opposite breast aside and raise the detector to the IMF."
+   ],
+   [
+    "اضغط وتحقق من ظهور النسيج الإنسي ثم عرّض.",
+    "Compress and check the medial tissue is included, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-cleavage",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "وضعية الشق (Cleavage)",
+   "Cleavage view (valley view)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": false,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^Body of sternum$",
+   "at": "center",
+   "dy": -0.03
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (عمودي)",
+   "Superior to inferior (vertical)"
+  ],
+  "ind": [
+   "لإظهار النسيج الإنسي الخلفي العميق في منطقة الشق بين الثديين، وللآفات الإنسية القريبة من القص التي لا تظهر في CC.",
+   "To show the deep posteromedial tissue in the cleft between the breasts and medial lesions near the sternum that are not shown on the CC."
+  ],
+  "pos": [
+   "تقف المريضة أمام الجهاز وتُوضع الثديان معاً على الكاسيت بحيث يكون الشق في منتصفه. يُرفع الثديان ويُسحبان للأمام، والقص ملاصق للحافة، ثم يُضغطان معاً. تُستعمل المريضة كلتا يديها للإمساك بمقبضي الجهاز، ويُحتاج غالباً كاسيت 24×30.",
+   "The patient stands in front of the unit and both breasts are placed on the detector with the cleft in the middle. The breasts are lifted and drawn forward, the sternum touches the edge, and both are compressed together. The patient holds the unit handles and a 24×30 cm detector is usually needed."
+  ],
+  "crt": [
+   "الشعاع عمودي (زاوية الذراع 0°) على منتصف الشق، SID ≈ 65 سم.",
+   "Vertical central ray (C-arm 0°) on the midpoint of the cleft, SID ≈ 65 cm."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الشق في منتصف الصورة والنسيج الإنسي العميق لكل ثدي ظاهر.",
+    "Cleft in the centre of the image with the deep medial tissue of each breast shown."
+   ],
+   [
+    "الحلمتان خارجتان عن بعضهما ولا تتراكبان على النسيج.",
+    "Both nipples directed outward and not superimposed on tissue."
+   ],
+   [
+    "لا طيّات جلدية في الشق.",
+    "No skin folds in the cleft."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "الشق خارج المنتصف: المريضة غير مركّزة.",
+    "Cleft off-centre: patient not centred."
+   ],
+   [
+    "فقدان النسيج الخلفي: القص غير ملاصق للحافة.",
+    "Posterior tissue lost: sternum not against the edge."
+   ],
+   [
+    "طيّات جلدية في الشق.",
+    "Skin folds in the cleft."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "كل جانب يُحلَّل على حدة لكن الصورة واحدة. اذكر Cleavage على الصورة، وعلّم الجهة المقصودة.",
+   "Each side is read separately although there is one image. Label it Cleavage and mark the side of interest."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي للثديين معاً ويخرج من سطحيهما السفليين إلى الكاسيت تحت الثديين المضغوطين.",
+   "The beam enters the upper skin of both breasts and exits their lower surfaces onto the detector under the compressed breasts."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0°",
+    "0°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "ضع الثديين معاً مع القص ملاصقاً لحافة الكاسيت ووسّط الشق.",
+    "Place both breasts together with the sternum against the detector edge and centre the cleft."
+   ],
+   [
+    "ارفع الثديين وسحبهما للأمام ثم اضغط معاً ببطء.",
+    "Lift and draw both breasts forward then compress together slowly."
+   ],
+   [
+    "تأكد من فرد الجلد وعدم وجود طيّات ثم عرّض.",
+    "Smooth the skin and check there are no folds, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-rolled",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الوضعيات المدحرجة (RL / RM)",
+   "Rolled views (RL / RM)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (عمودي)",
+   "Superior to inferior (vertical)"
+  ],
+  "ind": [
+   "لفصل تراكب النسيج ولتحديد ما إذا كانت الآفة علوية أو سفلية عندما تظهر في MLO فقط أو في CC فقط، وللتحقق من آفة قد تكون مجرد تراكب.",
+   "To separate overlapping tissue and to tell whether a lesion is upper or lower when it is seen on only one view, and to check whether a finding is merely summation."
+  ],
+  "pos": [
+   "تُصوَّر CC عادية ثم تُكرَّر مع تدوير الثدي: يمسك الفني الجزء العلوي من الثدي ويدحرجه نحو الوحشي (RL) أو نحو الإنسي (RM) بينما يثبّت الجزء السفلي على الكاسيت، ثم يُضغط الثدي في هذا الوضع.",
+   "A standard CC is repeated with the breast rolled: the technologist holds the upper part of the breast and rolls it toward the lateral side (RL) or the medial side (RM) while the lower part stays on the detector, then compresses in this position."
+  ],
+  "crt": [
+   "الشعاع عمودي (زاوية الذراع 0°) على الثدي المضغوط والمدحرج، SID ≈ 65 سم.",
+   "Vertical central ray (C-arm 0°) on the compressed, rolled breast, SID ≈ 65 cm."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الآفة المطلوبة مشمولة في الصورة.",
+    "The target lesion is included on the image."
+   ],
+   [
+    "الاتجاه RL أو RM مسجّل على الصورة.",
+    "The roll direction (RL or RM) is recorded on the image."
+   ],
+   [
+    "الحلمة بوضع مقبول والنسيج الخلفي مشمول.",
+    "Acceptable nipple position and posterior tissue included."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "تدحرج غير كافٍ فلا يتغير موقع الآفة نسبياً.",
+    "Insufficient roll so the relative position of the lesion does not change."
+   ],
+   [
+    "فقدان النسيج الإنسي أو الوحشي بسبب الإفراط في التدوير.",
+    "Medial or lateral tissue lost through over-rolling."
+   ],
+   [
+    "طيّات جلدية.",
+    "Skin folds."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "قاعدة عامة: إن تحركت الآفة في اتجاه تدحرج الجزء العلوي فهي في الجزء العلوي من الثدي، وإن تحركت عكسه فهي سفلية. قيّمها مع الصور الأخرى.",
+   "General rule: if the lesion moves in the same direction as the top of the breast is rolled it lies in the upper breast; if it moves the opposite way it lies in the lower breast. Interpret together with the other views."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي ويخرج من السطح السفلي إلى الكاسيت تحت الثدي المضغوط، ويبقى الاتجاه رأسياً.",
+   "The beam enters the upper skin and exits the lower surface onto the detector under the compressed breast, remaining vertical."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0°",
+    "0°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "صوّر CC عادية أولاً ثم اتفق مع المريضة على الإجراء.",
+    "Take a standard CC first, then explain the repeat to the patient."
+   ],
+   [
+    "دحرج الجزء العلوي نحو الوحشي ثم صوّر، وكرّر نحو الإنسي إن لزم.",
+    "Roll the top laterally and image; repeat medially if needed."
+   ],
+   [
+    "اذكر RL أو RM على الصورة ثم قارن مع CC الأصلية.",
+    "Mark RL or RM on the image and compare with the original CC."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-tangential",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الوضعية المماسّة (TAN)",
+   "Tangential view (TAN)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "LM",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "مماسّ للجلد (يتغير حسب موضع الآفة)",
+   "Tangential to the skin (varies with lesion site)"
+  ],
+  "ind": [
+   "لإثبات أن التكلسات أو الآفة في الجلد وليس في نسيج الثدي، ولتصوير كتلة مجسوسة سطحية لم تظهر في الوضعيات المعتادة.",
+   "To prove that calcifications or a lesion lie in the skin rather than in the breast tissue, and to image a superficial palpable lump not shown on standard views."
+  ],
+  "pos": [
+   "تُحدَّد الآفة على الجلد بعلامة BB. يُدار الثدي والمريضة بحيث يصبح الشعاع مماساً لسطح الجلد عند العلامة، وتكون الآفة على حافة الثدي. يُضغط الثدي بما يكفي لتثبيت هذا الوضع مع إبقاء الجلد المقصود فوق الكاسيت.",
+   "The lesion is marked on the skin with a BB. The breast and patient are turned so that the beam is tangential to the skin at the marker with the lesion at the edge of the breast. The breast is compressed enough to hold this position with the skin of interest over the detector."
+  ],
+  "crt": [
+   "الشعاع مماسّ للجلد عند العلامة. اتجاهه وزاوية الذراع يختلفان حسب موقع الآفة (مثلاً الآفة العلوية يكون الشعاع شبه أفقي).",
+   "The central ray is tangential to the skin at the marker. Its direction and the C-arm angle depend on the lesion site (for an upper lesion the beam is nearly horizontal)."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "علامة BB ظاهرة على حافة الجلد عند الآفة.",
+    "The BB is shown at the skin edge at the lesion."
+   ],
+   [
+    "الجلد يظهر بخط واضح وتكلسات الجلد داخل خط الجلد.",
+    "The skin appears as a clear line with skin calcifications inside it."
+   ],
+   [
+    "الآفة مشمولة ولا تتراكب على النسيج.",
+    "The lesion is included and not superimposed on tissue."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "الشعاع غير مماسّ: الآفة تتراكب على نسيج الثدي.",
+    "Beam not tangential: the lesion overlaps breast tissue."
+   ],
+   [
+    "العلامة BB بعيدة عن الآفة.",
+    "The BB is away from the lesion."
+   ],
+   [
+    "فقدان الآفة بسبب خروجها من المجال.",
+    "Lesion lost out of the field."
+   ],
+   [
+    "حركة أو طيّات جلدية.",
+    "Motion or skin folds."
+   ]
+  ],
+  "tips": [
+   "ضع BB على الآفة المجسوسة قبل التصوير، وصوّر بوضعية ثانية إن لزم. اتفق مع الطبيب على اتجاه التماس.",
+   "Place a BB on a palpable lesion before imaging and add a second view if needed. Agree the tangent direction with the radiologist."
+  ],
+  "inout": [
+   "يمرّ الشعاع مماساً لسطح الجلد عند الآفة فيخترق سماكة قليلة من النسيج ويخرج من حافة الثدي إلى الكاسيت.",
+   "The beam grazes the skin surface at the lesion, crossing only a thin layer of tissue and exiting the edge of the breast onto the detector."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "حسب موضع الآفة",
+    "Depends on the lesion site"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "ضع علامة BB على الآفة وحدد اتجاه التماس بمساعدة الصور السابقة.",
+    "Place a BB on the lesion and decide the tangent direction from the previous images."
+   ],
+   [
+    "أدِر الثدي والمريضة حتى تصبح الآفة على حافة الثدي ويصبح الشعاع مماساً.",
+    "Turn the breast and patient so the lesion is at the edge and the beam is tangential."
+   ],
+   [
+    "اضغط بالقدر الكافي وتحقق من ظهور BB والآفة ثم عرّض.",
+    "Compress enough and check the BB and lesion are shown, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-axillary-tail",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "وضعية ذيل الإبط (AT)",
+   "Axillary tail view (AT)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى والإنسي إلى الأسفل والوحشي (45°)",
+   "Superomedial to inferolateral (45°)"
+  ],
+  "ind": [
+   "لإظهار ذيل الثدي في الإبط والنسيج الوحشي العلوي العميق حين لا يظهران كاملين في MLO أو CC، ولتقييم العقد الإبطية القريبة.",
+   "To show the axillary tail of the breast and deep upper lateral tissue when they are not fully shown on the MLO or CC, and to assess nearby axillary nodes."
+  ],
+  "pos": [
+   "هندسة مشابهة لـ MLO لكن يُدار جسم المريضة أكثر نحو الجهاز ويُرفع الكاسيت قليلاً ليشمل الإبط. تُرفع الذراع المصوَّرة وتُسحب الأنسجة الوحشية والإبطية بلطف إلى الأمام والأعلى بحيث يقع ذيل الثدي على الكاسيت، ثم يُضغط بلطف.",
+   "A geometry similar to the MLO, but the patient’s body is turned more toward the unit and the detector is raised slightly to include the axilla. The imaged arm is raised and the lateral and axillary tissue is gently drawn forward and up so the tail lies on the detector, then lightly compressed."
+  ],
+  "crt": [
+   "الشعاع بزاوية نحو 45° من الأعلى والإنسي إلى الأسفل والوحشي، ومركزه نحو الربع العلوي الوحشي وذيل الإبط.",
+   "Central ray at about 45° from superomedial to inferolateral, centred toward the upper outer quadrant and axillary tail."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "ذيل الإبط ظاهر بوضوح والنسيج الوحشي العلوي مشمول.",
+    "The axillary tail and upper lateral tissue are clearly shown."
+   ],
+   [
+    "العضلة الصدرية ظاهرة.",
+    "Pectoral muscle visible."
+   ],
+   [
+    "الحلمة ليست بالضرورة بالمقطع الجانبي.",
+    "The nipple is not necessarily in profile."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "فقدان الذيل بسبب تدوير غير كافٍ أو كاسيت منخفض.",
+    "Tail lost through insufficient rotation or a low detector."
+   ],
+   [
+    "تراكب الكتف أو الذراع على النسيج.",
+    "Shoulder or arm overlapping tissue."
+   ],
+   [
+    "طيّات جلدية في الإبط.",
+    "Skin folds in the axilla."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ.",
+    "Motion or insufficient compression."
+   ]
+  ],
+  "tips": [
+   "تختلف تسمية هذه الوضعية وتقنيتها بين الأقسام (مثل Cleopatra). اتبع بروتوكول قسمك واسأل الطبيب عن المقصود.",
+   "The name and technique of this view differ between departments (for example Cleopatra). Follow your department protocol and ask the radiologist what is required."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي الإنسي ويخرج من الجلد السفلي الوحشي عبر الثدي المضغوط وذيله الإبطي إلى الكاسيت.",
+   "The beam enters the superomedial skin and exits the inferolateral skin through the compressed breast and its axillary tail onto the detector."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "≈ 45°",
+    "≈ 45°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اضبط زاوية الذراع نحو 45° وأدِر المريضة أكثر من MLO العادية.",
+    "Set the C-arm to about 45° and turn the patient more than for a standard MLO."
+   ],
+   [
+    "ارفع الذراع واسحب النسيج الوحشي والإبطي للأمام والأعلى.",
+    "Raise the arm and draw lateral and axillary tissue forward and up."
+   ],
+   [
+    "اضغط بلطف وتأكد من ظهور الذيل ثم عرّض.",
+    "Compress gently and check the tail is included, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": -45
+ },
+ {
+  "id": "mammo-spot",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الضغط الموضعي (Spot compression)",
+   "Spot compression"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 3,
+   "spot": true
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (CC) أو أفقي (ML)",
+   "Vertical (CC) or horizontal (ML)"
+  ],
+  "ind": [
+   "لتقليل سماكة النسيج في منطقة محددة وفصل التراكب وتحسين الوضوح الهندسي، عند عدم التناظر أو التشوّه البنيوي أو الكتلة الغامضة الحدود.",
+   "To reduce the tissue thickness over a defined area, separate overlap and improve geometric sharpness, for an asymmetry, architectural distortion or a mass with unclear margins."
+  ],
+  "pos": [
+   "تُحدَّد الآفة على الصور السابقة ثم يُوضع الثدي بالوضعية التي تُظهر الآفة بأقرب مسافة للكاسيت (CC أو ML). يُستبدل لوح الضغط بلوح صغير (≈ 5–7.5 سم) ويوضع مباشرة فوق الآفة، ثم يُضغط الثدي موضعياً مع إبقاء الحلمة بوضعها المناسب.",
+   "The lesion is identified on the previous images and the breast is positioned in the view that puts the lesion closest to the detector (CC or ML). The standard paddle is replaced by a small paddle (≈ 5–7.5 cm) placed directly over the lesion and the breast is compressed locally."
+  ],
+  "crt": [
+   "الشعاع عمودي (CC) أو أفقي (ML) على الآفة تحت اللوح الصغير، SID ≈ 65 سم.",
+   "Vertical (CC) or horizontal (ML) central ray over the lesion under the small paddle, SID ≈ 65 cm."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الآفة تقع في وسط اللوح الصغير ومنطقة الضغط.",
+    "The lesion lies at the centre of the small paddle and the compressed area."
+   ],
+   [
+    "النسيج المحيط ينتشر والتراكب يقل.",
+    "Surrounding tissue is spread and overlap is reduced."
+   ],
+   [
+    "الحلمة والنسيج الخلفي بشكل مقبول حول الآفة.",
+    "Acceptable nipple position and tissue around the lesion."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "اللوح الصغير ليس فوق الآفة تماماً.",
+    "The small paddle is not exactly over the lesion."
+   ],
+   [
+    "ضغط غير كافٍ فلا يتغير شكل الآفة.",
+    "Insufficient compression so the lesion does not change."
+   ],
+   [
+    "اختيار AEC غير مناسب لأن الحساس خارج منطقة الاهتمام.",
+    "Unsuitable AEC because the sensor lies outside the area of interest."
+   ],
+   [
+    "حركة أو طيّات جلدية.",
+    "Motion or skin folds."
+   ]
+  ],
+  "tips": [
+   "غالباً يُدمج مع التكبير (Spot-mag). قد يحتاج التعريض إلى تعديل يدوي أو تحريك حساس AEC.",
+   "Often combined with magnification (spot-mag). The exposure may need manual adjustment or repositioning of the AEC sensor."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد فوق الآفة ويخرج من الجهة المقابلة إلى الكاسيت عبر جزء مضغوط موضعياً من الثدي.",
+   "The beam enters the skin over the lesion and exits the opposite side onto the detector through a locally compressed part of the breast."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC مع نقل الحساس تحت الآفة أو تعريض يدوي",
+    "AEC with the sensor moved under the lesion or a manual exposure"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0° (CC) أو 90° (ML)",
+    "0° (CC) or 90° (ML)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "حدد الآفة على الصور السابقة واختر الوضعية الأقرب للكاسيت.",
+    "Locate the lesion on the previous images and choose the view closest to the detector."
+   ],
+   [
+    "ركّب لوح الضغط الصغير وضعه فوق الآفة مباشرة.",
+    "Fit the small paddle and place it directly over the lesion."
+   ],
+   [
+    "اضغط موضعياً مع مراقبة الراحة، ثم عدّل الـAEC وعرّض.",
+    "Compress locally while watching comfort, then adjust the AEC and expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-mag",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "التكبير (Magnification)",
+   "Magnification view"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (CC) أو أفقي (ML)",
+   "Vertical (CC) or horizontal (ML)"
+  ],
+  "ind": [
+   "لإظهار شكل التكلسات الدقيقة وتوزيعها وحدود الكتل بتفصيل أكبر، وتقييم آفة مشبوهة بعد الصور العادية.",
+   "To show the morphology and distribution of microcalcifications and the margins of masses in greater detail, and to assess a suspicious finding after standard views."
+  ],
+  "pos": [
+   "يُستعمل منصّة تكبير (1.5× إلى 2×) تُبعد الثدي عن الكاسيت، فتُترك فجوة هوائية بدل الشبكة. يوضع الثدي بنفس وضعية CC أو ML التي تُظهر الآفة، وتُركّز الآفة فوق المنصّة ثم يُضغط. تُستعمل بقعة بؤرية دقيقة (≈ 0.1 مم).",
+   "A magnification platform (1.5× to 2×) lifts the breast away from the detector so an air gap replaces the grid. The breast is positioned in the CC or ML that shows the lesion, the lesion is centred over the platform and compressed. A fine focal spot (≈ 0.1 mm) is used."
+  ],
+  "crt": [
+   "الشعاع عمودي (CC) أو أفقي (ML) على الآفة فوق المنصّة، وتُعدَّل المسافات حسب معامل التكبير.",
+   "Vertical (CC) or horizontal (ML) central ray over the lesion on the platform, with distances adjusted for the magnification factor."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الآفة في منتصف المجال وبتكبير ظاهر.",
+    "The lesion is at the centre of the field and clearly magnified."
+   ],
+   [
+    "حدّة عالية دون ضبابية حركة.",
+    "High sharpness with no motion blur."
+   ],
+   [
+    "لا شبكة (فجوة هوائية) والتباين مقبول.",
+    "No grid (air gap) with acceptable contrast."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "حركة المريضة تُضاعَف مع التكبير فتفقد الحدّة.",
+    "Patient motion is amplified by magnification and sharpness is lost."
+   ],
+   [
+    "الآفة خارج مركز المجال.",
+    "Lesion off-centre in the field."
+   ],
+   [
+    "بقعة بؤرية كبيرة تقلل الدقة.",
+    "A large focal spot reduces detail."
+   ],
+   [
+    "ضغط غير كافٍ على الثدي فوق المنصّة.",
+    "Insufficient compression of the breast on the platform."
+   ]
+  ],
+  "tips": [
+   "الجرعة أعلى من الوضعية العادية، لذا تُستعمل عند الحاجة فقط. يمكن دمجها مع الضغط الموضعي (Spot-mag).",
+   "The dose is higher than for a standard view, so use it only when needed. It can be combined with spot compression (spot-mag)."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد فوق الآفة ويخرج من الجهة المقابلة، وتفصل فجوة هوائية بين الثدي والكاسيت.",
+   "The beam enters the skin over the lesion and exits the opposite side, with an air gap between the breast and the detector."
+  ],
+  "exp": {
+   "kv": [
+    "24–28 (تُختار حسب السماكة)",
+    "24–28 (chosen by thickness)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "بدون شبكة (فجوة هوائية)",
+    "No grid (air gap)"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "بقعة بؤرية دقيقة ≈ 0.1 مم",
+    "Fine focal spot ≈ 0.1 mm"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0° (CC) أو 90° (ML)",
+    "0° (CC) or 90° (ML)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "ركّب منصّة التكبير واختر البقعة البؤرية الدقيقة.",
+    "Fit the magnification platform and select the fine focal spot."
+   ],
+   [
+    "ضع الثدي بالوضعية التي تُظهر الآفة ووسّطها فوق المنصّة.",
+    "Position the breast in the view that shows the lesion and centre it over the platform."
+   ],
+   [
+    "اضغط بلطف وأوقف الحركة ثم عرّض يدوياً أو بالـAEC.",
+    "Compress gently, keep still, then expose manually or with the AEC."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-implant-std",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي مع زرعة: وضعيات عادية",
+   "Breast with implant: standard views"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 6
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (CC) والمائل 45° (MLO)",
+   "Vertical (CC) and 45° oblique (MLO)"
+  ],
+  "ind": [
+   "الفحص الأولي لمريضة لديها زرعة، لإظهار الزرعة وموقعها (أمام العضلة أو خلفها) وبيان ما يظهر من نسيج الثدي. لا يُعتمد عليه لتقييم تمزق الزرعة، والأفضل لذلك الرنين المغناطيسي.",
+   "The first examination in a patient with an implant, showing the implant and its position (in front of or behind the muscle) and the visible breast tissue. It is not reliable for implant rupture; MRI is preferred for that."
+  ],
+  "pos": [
+   "الوضعيات كما في CC وMLO العاديتين لكن الضغط لطيف جداً ولا يُطبَّق على الزرعة بقوة. يُسأل عن نوع الزرعة وموقعها وتاريخ التركيب والألم. الثدي مع الزرعة يُرفع بحذر ويُضغط ما يكفي لتثبيته.",
+   "The positions follow the standard CC and MLO but compression is very gentle and not forced on the implant. Ask about the implant type, position, date of placement and pain. The breast with its implant is lifted carefully and compressed only enough to hold it."
+  ],
+  "crt": [
+   "الشعاع كما في CC (0°) وMLO (45°) على الثدي مع الزرعة، SID ≈ 65 سم.",
+   "Central ray as for the CC (0°) and MLO (45°) on the breast with the implant, SID ≈ 65 cm."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الزرعة كاملة ظاهرة مع حدودها وخطوط غلافها.",
+    "The whole implant is shown with its edges and shell."
+   ],
+   [
+    "أكبر قدر ممكن من نسيج الثدي الأمامي ظاهر.",
+    "As much anterior breast tissue as possible is shown."
+   ],
+   [
+    "الحلمة وطيّة الثدي مقبولتان والعضلة الصدرية ظاهرة في MLO.",
+    "Acceptable nipple and fold; pectoral muscle seen on the MLO."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "ضغط شديد يؤذي المريضة أو يضرّ بالزرعة.",
+    "Excessive compression that hurts the patient or risks the implant."
+   ],
+   [
+    "حساس AEC فوق الزرعة فيفرط تعريض النسيج.",
+    "AEC sensor over the implant, overexposing the tissue."
+   ],
+   [
+    "فقدان نسيج الثدي لأن الزرعة تغطيه.",
+    "Breast tissue lost because the implant hides it."
+   ],
+   [
+    "حركة أو طيّات جلدية.",
+    "Motion or skin folds."
+   ]
+  ],
+  "tips": [
+   "إن شعرت المريضة بألم شديد أو شككت بتمزق الزرعة فتوقف وأبلغ الطبيب. اتبع تعليمات الشركة المصنّعة وبروتوكول القسم.",
+   "If she has severe pain or you suspect implant rupture, stop and inform the radiologist. Follow the manufacturer’s instructions and the department protocol."
+  ],
+  "inout": [
+   "يدخل الشعاع من جلد الثدي ويمر عبر الزرعة ونسيج الثدي الأمامي ثم يخرج إلى الكاسيت، ولا يمر بالجسم كله.",
+   "The beam enters the breast skin, passes through the implant and the anterior breast tissue, and exits onto the detector without crossing the whole body."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC مع الحساس في النسيج، أو تعريض يدوي",
+    "AEC with the sensor over tissue, or a manual exposure"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0° (CC) و45° (MLO)",
+    "0° (CC) and 45° (MLO)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اسأل عن الزرعة (النوع، الموضع، الألم، التاريخ) قبل التصوير.",
+    "Ask about the implant (type, position, pain, date) before imaging."
+   ],
+   [
+    "ضع الثدي كما في CC وMLO مع ضغط لطيف.",
+    "Position as for CC and MLO with gentle compression."
+   ],
+   [
+    "اختر AEC أو تعريضاً يدوياً بحيث يكون الحساس في نسيج الثدي لا في الزرعة.",
+    "Use AEC or a manual exposure with the sensor over breast tissue, not the implant."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-eklund-cc",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "إيكلوند CC (الزرعة مزاحة)",
+   "Eklund CC (implant displaced)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 4
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (عمودي)",
+   "Superior to inferior (vertical)"
+  ],
+  "ind": [
+   "لإظهار نسيج الثدي الأمامي أمام الزرعة بعد إزاحتها للخلف نحو الجدار الصدري، مما يوضح نسيجاً أكثر مما تُظهره الوضعيات العادية. يُصوَّر بعد الوضعيات مع الزرعة.",
+   "To show the breast tissue in front of the implant after the implant is pushed back against the chest wall, showing more tissue than standard views. Taken after the standard views with the implant."
+  ],
+  "pos": [
+   "يُدفع الثدي الحاوي للزرعة للأمام أولاً، ثم تُدفع الزرعة نحو الجدار الصدري بالإبهامين بينما يُسحب نسيج الثدي الأمامي فوقها إلى الأمام والأعلى. يُوضع الكاسيت عند الطيّة تحت الثدي، ويُضغط النسيج المسحوب فقط أمام الزرعة دون ضغط عليها.",
+   "The breast containing the implant is first pulled forward, then the implant is pushed back toward the chest wall with the thumbs while the anterior breast tissue is drawn forward and up over it. The detector sits at the IMF and only the pulled tissue in front of the implant is compressed, not the implant."
+  ],
+  "crt": [
+   "الشعاع عمودي (زاوية الذراع 0°) على النسيج المسحوب والمضغوط أمام الزرعة، SID ≈ 65 سم.",
+   "Vertical central ray (C-arm 0°) on the pulled and compressed tissue in front of the implant, SID ≈ 65 cm."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الزرعة مزاحة للخلف ونسيج الثدي الأمامي ظاهر أمامها.",
+    "Implant displaced posteriorly with the anterior tissue shown in front of it."
+   ],
+   [
+    "الحلمة بوضع المقطع الجانبي قدر الإمكان.",
+    "Nipple in profile as far as possible."
+   ],
+   [
+    "لا طيّات جلدية، والمنطقة الأمامية مضغوطة.",
+    "No skin folds, the anterior area compressed."
+   ],
+   [
+    "علامة الجهة على الجهة الوحشية.",
+    "Laterality marker on the lateral side."
+   ]
+  ],
+  "err": [
+   [
+    "الزرعة غير مزاحة بما يكفي: النسيج الأمامي ما زال يتراكب معها.",
+    "Implant not displaced enough: anterior tissue still overlaps it."
+   ],
+   [
+    "ضغط على الزرعة نفسها.",
+    "Compression applied over the implant itself."
+   ],
+   [
+    "فقدان النسيج الإنسي أو الوحشي.",
+    "Medial or lateral tissue lost."
+   ],
+   [
+    "حركة أو ضغط غير كافٍ على النسيج الأمامي.",
+    "Motion or insufficient compression of the anterior tissue."
+   ]
+  ],
+  "tips": [
+   "قد يصعب إجراؤها عند تليّف الغلاف (capsular contracture) أو الألم الشديد، وعند الشك بتمزق الزرعة فالأفضل MRI. اتبع تعليمات الطبيب.",
+   "It may be difficult with capsular contracture or severe pain, and MRI is preferred if rupture is suspected. Follow the radiologist’s instructions."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي ويمر بالنسيج الأمامي المسحوب أمام الزرعة ثم يخرج إلى الكاسيت، بينما تبقى الزرعة خلف مجال الضغط.",
+   "The beam enters the upper skin, crosses the pulled anterior tissue in front of the implant and exits onto the detector, while the implant stays behind the compressed field."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC مع الحساس في النسيج الأمامي أو تعريض يدوي",
+    "AEC with the sensor over the anterior tissue, or a manual exposure"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0°",
+    "0°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "ادفع الزرعة للخلف نحو الجدار الصدري بالإبهامين وأبقِ الأصابع تسحب النسيج الأمامي.",
+    "Push the implant back toward the chest wall with the thumbs while the fingers draw the anterior tissue forward."
+   ],
+   [
+    "ضع الكاسيت عند الطيّة وأنزل اللوح على النسيج المسحوب فقط.",
+    "Set the detector at the fold and lower the paddle on the pulled tissue only."
+   ],
+   [
+    "اضغط بلطف وأبعد يديك ثم عرّض.",
+    "Compress gently, remove your hands, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-eklund-mlo",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "إيكلوند MLO (الزرعة مزاحة)",
+   "Eklund MLO (implant displaced)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 4
+  },
+  "bt": [
+   "من الأعلى والإنسي إلى الأسفل والوحشي (45°)",
+   "Superomedial to inferolateral (45°)"
+  ],
+  "ind": [
+   "الوضعية الثانية لإظهار نسيج الثدي الأمامي أمام الزرعة بعد إزاحتها، وتُقيَّم مع إيكلوند CC.",
+   "The second view to show the anterior breast tissue in front of the implant after displacement, read together with the Eklund CC."
+  ],
+  "pos": [
+   "كما في MLO مع رفع الذراع، ثم تُدفع الزرعة للخلف نحو الجدار الصدري بالإبهامين ويُسحب نسيج الثدي الأمامي للأمام والأعلى. يُضغط النسيج المسحوب فقط أمام الزرعة دون الضغط عليها.",
+   "As for the MLO with the arm raised, then the implant is pushed back toward the chest wall with the thumbs and the anterior breast tissue is drawn forward and up. Only the pulled tissue in front of the implant is compressed, not the implant."
+  ],
+  "crt": [
+   "الشعاع بزاوية 45° من الأعلى والإنسي إلى الأسفل والوحشي على النسيج المسحوب أمام الزرعة.",
+   "Central ray at 45° from superomedial to inferolateral on the pulled tissue in front of the implant."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الزرعة مزاحة للخلف ونسيج الثدي الأمامي ظاهر أمامها.",
+    "Implant displaced posteriorly with the anterior tissue shown in front of it."
+   ],
+   [
+    "العضلة الصدرية ظاهرة قدر الإمكان.",
+    "Pectoral muscle seen as far as possible."
+   ],
+   [
+    "الحلمة بوضع المقطع الجانبي والطيّة تحت الثدي ظاهرة.",
+    "Nipple in profile and the inframammary fold shown."
+   ],
+   [
+    "علامة الجهة قرب الإبط.",
+    "Laterality marker near the axilla."
+   ]
+  ],
+  "err": [
+   [
+    "الزرعة غير مزاحة بما يكفي فيتراكب عليها النسيج الأمامي.",
+    "Implant not displaced enough, so the anterior tissue overlaps it."
+   ],
+   [
+    "ضغط شديد على الزرعة.",
+    "Heavy compression on the implant."
+   ],
+   [
+    "عضلة صدرية غير ظاهرة بسبب زاوية أو تدوير غير مناسبين.",
+    "Pectoral muscle not shown because of unsuitable angle or rotation."
+   ],
+   [
+    "طيّات جلدية في الإبط أو تحت الثدي.",
+    "Skin folds in the axilla or under the breast."
+   ]
+  ],
+  "tips": [
+   "لا تُجرَ هذه الوضعية بقوة. إن شعرت المريضة بألم شديد فتوقف وأبلغ الطبيب.",
+   "Do not force this view. If the patient has severe pain, stop and inform the radiologist."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي الإنسي ويمر بالنسيج الأمامي المسحوب أمام الزرعة ثم يخرج من الجلد السفلي الوحشي إلى الكاسيت.",
+   "The beam enters the superomedial skin, crosses the pulled anterior tissue in front of the implant and exits the inferolateral skin onto the detector."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC مع الحساس في النسيج الأمامي أو تعريض يدوي",
+    "AEC with the sensor over the anterior tissue, or a manual exposure"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "45°",
+    "45°"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اضبط زاوية الذراع على 45° وارفع الذراع كما في MLO.",
+    "Set the C-arm to 45° and raise the arm as for the MLO."
+   ],
+   [
+    "ادفع الزرعة للخلف واسحب النسيج الأمامي للأمام والأعلى.",
+    "Push the implant back and draw the anterior tissue forward and up."
+   ],
+   [
+    "اضغط النسيج المسحوب فقط بلطف ثم عرّض.",
+    "Gently compress only the pulled tissue, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": -45
+ },
+ {
+  "id": "mammo-male",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "ثدي الرجل (MLO وCC)",
+   "Male breast (MLO and CC)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.18,
+   0.24,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 3
+  },
+  "bt": [
+   "من الأعلى والإنسي إلى الأسفل والوحشي (MLO 45°)",
+   "Superomedial to inferolateral (MLO 45°)"
+  ],
+  "ind": [
+   "تقييم كتلة مجسوسة أو ألم أو إفراز أو تضخم الثدي عند الرجل (gynecomastia)، ولتمييز تضخم الثدي من الآفات الأخرى.",
+   "Assessment of a palpable lump, pain, discharge or gynecomastia in a man, and to distinguish gynecomastia from other lesions."
+  ],
+  "pos": [
+   "الوضعية نفسها كما في MLO ثم CC لكن بنسيج أقل. يقف المريض أو يجلس ويُرفع نسيج الصدر ويُسحب للأمام ويوضع على الكاسيت الصغير (18×24 سم). تُستعمل الأجزاء نفسها مع ضغط لطيف حسب التحمل، وقد يلزم لوح صغير.",
+   "The same positions as the MLO and then the CC but with less tissue. The patient stands or sits, the chest tissue is lifted and drawn forward onto the small detector (18×24 cm). The same steps apply with gentle compression as tolerated; a small paddle may be needed."
+  ],
+  "crt": [
+   "MLO: شعاع بزاوية 45° من الأعلى والإنسي إلى الأسفل والوحشي. CC: عمودي 0°. SID ≈ 65 سم.",
+   "MLO: central ray at 45° from superomedial to inferolateral. CC: vertical 0°. SID ≈ 65 cm."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الحلمة والنسيج خلفها ظاهران بالكامل.",
+    "The nipple and retroareolar tissue are fully shown."
+   ],
+   [
+    "العضلة الصدرية ظاهرة في MLO.",
+    "Pectoral muscle visible on the MLO."
+   ],
+   [
+    "الجلد مفرود دون طيّات.",
+    "Skin smoothed without folds."
+   ],
+   [
+    "الكتلة أو المنطقة المشتبه بها داخل الصورة.",
+    "The lump or suspicious area is included in the image."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "فقدان النسيج بسبب صغر الثدي وعدم سحبه للأمام.",
+    "Tissue lost because the breast is small and not drawn forward."
+   ],
+   [
+    "الكتف أو الذراع يتراكبان على الصورة.",
+    "Shoulder or arm overlapping the image."
+   ],
+   [
+    "ضغط غير كافٍ أو ضغط مؤلم.",
+    "Insufficient or painful compression."
+   ],
+   [
+    "حركة المريض.",
+    "Patient motion."
+   ]
+  ],
+  "tips": [
+   "يُستعمل كاسيت 18×24 سم عادة، والتعريض أقل لأن النسيج أقل سماكة. يُعلَّم موضع الكتلة المجسوسة بعلامة BB.",
+   "An 18×24 cm detector is usually used and the exposure is lower because the tissue is thinner. Mark a palpable lump with a BB."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي الإنسي ويخرج من الجلد السفلي الوحشي إلى الكاسيت، عبر نسيج الصدر المضغوط (وجزء من العضلة الصدرية).",
+   "The beam enters the superomedial skin and exits the inferolateral skin onto the detector, crossing the compressed chest tissue (and part of the pectoral muscle)."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "45° (MLO) و0° (CC)",
+    "45° (MLO) and 0° (CC)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اشرح الفحص للمريض وأزل القلادات والملابس العلوية.",
+    "Explain the examination to the patient and remove necklaces and upper clothing."
+   ],
+   [
+    "ضع نسيج الصدر على الكاسيت الصغير وارفع الذراع كما في MLO.",
+    "Place the chest tissue on the small detector and raise the arm as for the MLO."
+   ],
+   [
+    "اضغط بلطف ثم كرّر بـ CC إن لزم.",
+    "Compress gently, then repeat with a CC if required."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": -45
+ },
+ {
+  "id": "mammo-large",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "الثدي الكبير (صور مقسّمة)",
+   "Large breast (split / tiled views)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 7
+  },
+  "bt": [
+   "من الأعلى إلى الأسفل (CC) والمائل 45° (MLO)",
+   "Vertical (CC) and 45° oblique (MLO)"
+  ],
+  "ind": [
+   "حين يكون الثدي أكبر من الكاسيت فلا يمكن تصويره كاملاً في صورة واحدة، فيُقسَّم إلى أجزاء متراكبة لتغطية كل النسيج.",
+   "When the breast is larger than the detector it cannot be imaged in one exposure, so it is divided into overlapping parts to cover all the tissue."
+  ],
+  "pos": [
+   "يُستعمل الكاسيت الأكبر (24×30 سم) واللوح الكبير. تُصوَّر كل منطقة على حدة: في CC الجزء الإنسي ثم الوحشي، وفي MLO الجزء العلوي ثم السفلي، مع تراكب نحو 2–3 سم بين الصور. تُحرَّك اليدان لتثبيت الجزء المراد وسحب الباقي بعيداً.",
+   "The larger detector (24×30 cm) and larger paddle are used. Each area is imaged separately: in the CC the medial part then the lateral part, and in the MLO the upper then the lower part, with about 2–3 cm of overlap between images. The hands hold the part being imaged and draw the rest away."
+  ],
+  "crt": [
+   "الشعاع كما في الوضعية الأصلية (CC 0° أو MLO 45°) مع تحريك المركز لكل جزء.",
+   "Central ray as for the original view (CC 0° or MLO 45°) with the centre moved for each part."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "كل أجزاء الثدي مشمولة بالصور دون فجوات.",
+    "All parts of the breast are covered by the images without gaps."
+   ],
+   [
+    "تراكب 2–3 سم بين الأجزاء.",
+    "About 2–3 cm overlap between the parts."
+   ],
+   [
+    "الحلمة ومنطقة الشك مشمولتان بوضوح.",
+    "The nipple and the area of concern are clearly included."
+   ],
+   [
+    "كل صورة مسمّاة بجزئها (إنسي، وحشي، علوي، سفلي).",
+    "Each image is labelled with its part (medial, lateral, upper, lower)."
+   ],
+   [
+    "لا طيّات جلدية ولا حركة، وضغط كافٍ.",
+    "No skin folds or motion, adequate compression."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "فجوات بين الصور فيُفقد جزء من النسيج.",
+    "Gaps between the images so some tissue is missed."
+   ],
+   [
+    "عدم تسمية الجزء المصوَّر على كل صورة.",
+    "Failing to label the imaged part on each image."
+   ],
+   [
+    "ضغط غير كافٍ على الأجزاء الكبيرة.",
+    "Insufficient compression on large parts."
+   ],
+   [
+    "حركة المريضة أو طيّات جلدية.",
+    "Patient motion or skin folds."
+   ]
+  ],
+  "tips": [
+   "تحتاج هذه الوضعية إلى وقت أكثر وجرعة أعلى، فاتفق مع الطبيب على عدد الصور اللازم. قد تُستعمل أيضاً وضعيات مدحرجة.",
+   "This approach takes more time and gives a higher dose, so agree with the radiologist how many images are needed. Rolled views may also be used."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجلد العلوي ويخرج من السطح السفلي إلى الكاسيت لكل جزء مضغوط على حدة.",
+   "The beam enters the upper skin and exits the lower surface onto the detector for each compressed part separately."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 30 kV، W/Rh، ≈ 120 mAs لثدي مضغوط 7 سم",
+    "Example: 30 kV, W/Rh, ≈ 120 mAs for a 7 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "0° (CC) و45° (MLO)",
+    "0° (CC) and 45° (MLO)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اختر الكاسيت الأكبر واللوح الأكبر وحدد الأجزاء المطلوبة.",
+    "Select the larger detector and paddle and decide the parts needed."
+   ],
+   [
+    "صوّر كل جزء مع تراكب 2–3 سم وسمِّ كل صورة.",
+    "Image each part with 2–3 cm overlap and label each image."
+   ],
+   [
+    "راجع الصور كلها للتأكد من عدم فقدان نسيج.",
+    "Review all the images to be sure no tissue is missed."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ]
+ },
+ {
+  "id": "mammo-seated",
+  "mod": "xray",
+  "type": "xray",
+  "name": [
+   "المريضة الجالسة (كرسي متحرك أو حدب)",
+   "Seated patient (wheelchair or kyphosis)"
+  ],
+  "region": [
+   "الثدي",
+   "Breast"
+  ],
+  "limb": true,
+  "pose": "erect",
+  "beam": "SI",
+  "tilt": 0,
+  "cr": {
+   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
+   "at": "center"
+  },
+  "sid": 0.65,
+  "det": [
+   0.24,
+   0.3,
+   "landscape"
+  ],
+  "dist": 1.5,
+  "layers": [
+   "skeleton"
+  ],
+  "targets": [
+   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
+   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
+   "^Body of sternum$"
+  ],
+  "hideArms": true,
+  "mammo": {
+   "t": 5
+  },
+  "bt": [
+   "من الأعلى والإنسي إلى الأسفل والوحشي (MLO 45°)",
+   "Superomedial to inferolateral (MLO 45°)"
+  ],
+  "ind": [
+   "لتصوير مريضة لا تستطيع الوقوف أو لديها حدب أو محدودية في الحركة، مع الحصول على الوضعيات المعتادة بأفضل جودة ممكنة.",
+   "To image a patient who cannot stand or who has kyphosis or limited mobility, obtaining the usual views at the best quality possible."
+  ],
+  "pos": [
+   "تجلس المريضة على كرسي ثابت أو كرسي متحرك مقفل العجلات وتقترب من الجهاز، وتُزال ذراعا الكرسي إن لزم. يُنزل الجهاز إلى مستوى الصدر، وتُثبَّت المريضة بحزام أو يساعدها شخص ثانٍ. تُصوَّر CC وMLO كالمعتاد مع تعديل زاوية الذراع (قد تكون MLO بزاوية أصغر) لتناسب الحدب.",
+   "The patient sits on a fixed chair or a wheelchair with the wheels locked and moves close to the unit; the chair arms are removed if needed. The unit is lowered to chest level and the patient is steadied with a strap or a second person. CC and MLO are taken as usual with the C-arm angle adjusted (the MLO angle may be smaller) to suit the kyphosis."
+  ],
+  "crt": [
+   "الشعاع كما في CC (0°) وMLO (45° وقد يُخفَّض)، ومركزه عند الثدي المضغوط.",
+   "Central ray as for the CC (0°) and MLO (45°, possibly reduced), centred on the compressed breast."
+  ],
+  "br": [
+   "حبس النفس بعد الضغط وقبل التعريض مباشرة.",
+   "Hold the breath after compression and just before exposure."
+  ],
+  "crit": [
+   [
+    "الثدي مشمول والحلمة بالمقطع الجانبي قدر الإمكان.",
+    "Breast included with the nipple in profile as far as possible."
+   ],
+   [
+    "العضلة الصدرية ظاهرة في MLO قدر الإمكان.",
+    "Pectoral muscle visible on the MLO as far as possible."
+   ],
+   [
+    "المريضة ثابتة بلا حركة.",
+    "The patient is stable and still."
+   ],
+   [
+    "لا طيّات جلدية.",
+    "No skin folds."
+   ],
+   [
+    "علامة R/L على الجهة الوحشية (قرب الإبط). قارن دائماً الثديين جنباً إلى جنب بشكل متناظر.",
+    "Laterality marker on the lateral (axillary) side. Always compare both breasts side by side in a mirror-image layout."
+   ]
+  ],
+  "err": [
+   [
+    "انحناء المريضة للأمام فيُفقد النسيج الخلفي.",
+    "Patient leaning forward so posterior tissue is lost."
+   ],
+   [
+    "حركة بسبب عدم الثبات.",
+    "Motion due to poor stability."
+   ],
+   [
+    "زاوية ذراع غير مناسبة فلا تظهر العضلة الصدرية.",
+    "Unsuitable C-arm angle so the pectoral muscle is not shown."
+   ],
+   [
+    "طيّات جلدية أو بطن يتراكب.",
+    "Skin folds or abdomen overlapping."
+   ]
+  ],
+  "tips": [
+   "اجعل المريضة مرتاحة وثابتة قبل الضغط، وقد تحتاج مساعداً. إن تعذر الحصول على وضعية فاذكر السبب على الصورة وأبلغ الطبيب.",
+   "Make the patient comfortable and steady before compression; you may need a helper. If a view cannot be obtained, record the reason on the image and inform the radiologist."
+  ],
+  "inout": [
+   "يدخل الشعاع من جلد الثدي العلوي الإنسي ويخرج من الجلد السفلي الوحشي إلى الكاسيت، مروراً بالثدي المضغوط فقط.",
+   "The beam enters the superomedial skin of the breast and exits the inferolateral skin onto the detector, crossing only the compressed breast."
+  ],
+  "exp": {
+   "kv": [
+    "25–32 (يختارها الـAEC حسب السماكة والكثافة)",
+    "25–32 (selected by the AEC from thickness and density)"
+   ],
+   "mas": [
+    "تلقائي (AEC) ≈ 50–120 لثدي 5 سم",
+    "Automatic (AEC) ≈ 50–120 for a 5 cm breast"
+   ],
+   "ex": [
+    "مثال: 28 kV، Rh/Rh، ≈ 80 mAs لثدي مضغوط 5 سم",
+    "Example: 28 kV, Rh/Rh, ≈ 80 mAs for a 5 cm compressed breast"
+   ],
+   "grid": [
+    "شبكة متحركة",
+    "Moving grid"
+   ],
+   "aec": [
+    "AEC: الحساس خلف أكثف نسيج غدّي",
+    "AEC: sensor behind the densest glandular tissue"
+   ],
+   "tf": [
+    "Mo/Mo أو Mo/Rh أو Rh/Rh أو W/Rh أو W/Ag حسب الجهاز",
+    "Mo/Mo, Mo/Rh, Rh/Rh, W/Rh or W/Ag depending on the system"
+   ],
+   "comp": [
+    "≈ 10–20 daN (100–200 N) حسب تحمّل المريضة",
+    "≈ 10–20 daN (100–200 N), as tolerated"
+   ],
+   "arm": [
+    "≈ 30–45° (MLO) و0° (CC)",
+    "≈ 30–45° (MLO) and 0° (CC)"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريضة، واسأل عن الأعراض والحمل والجراحات السابقة والزرعات.",
+    "Check the request and patient ID; ask about symptoms, pregnancy, previous surgery and implants."
+   ],
+   [
+    "اطلب إزالة الملابس العلوية والقلادات، وعدم وجود مزيل عرق أو بودرة أو كريم لأنها قد تشبه التكلسات.",
+    "Ask her to remove upper clothing and necklaces; no deodorant, powder or cream, which can mimic calcifications."
+   ],
+   [
+    "اشرح الإجراء والضغط (مؤقت ويحسّن الصورة ويخفض الجرعة) واتفق على إشارة لإيقاف الضغط. ضع علامة BB على الكتلة المجسوسة وعلامة خطية على الندبة.",
+    "Explain the procedure and the compression (brief, improves the image and lowers the dose) and agree a stop signal. Place a BB on a palpable lump and a linear marker on a scar."
+   ],
+   [
+    "اقفل عجلات الكرسي وقرّب المريضة من الجهاز وأنزل الجهاز لمستوى الصدر.",
+    "Lock the wheelchair wheels, bring the patient close to the unit and lower it to chest level."
+   ],
+   [
+    "عدّل زاوية الذراع لتناسب الحدب وثبّت المريضة.",
+    "Adjust the C-arm angle to the kyphosis and steady the patient."
+   ],
+   [
+    "اضغط بلطف وراقب الراحة ثم عرّض.",
+    "Compress gently, monitor comfort, then expose."
+   ],
+   [
+    "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
+    "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
+   ]
+  ],
+  "rot": -45
  }
 ]
