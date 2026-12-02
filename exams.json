@@ -58408,8 +58408,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -58421,11 +58422,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -58585,8 +58582,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -58598,11 +58596,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -58763,8 +58757,9 @@
   "beam": "ML",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -58776,11 +58771,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -58940,8 +58931,9 @@
   "beam": "LM",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -58953,11 +58945,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -59117,8 +59105,9 @@
   "beam": "IS",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -59130,11 +59119,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -59295,8 +59280,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -59308,11 +59294,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -59473,8 +59455,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -59486,11 +59469,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -59646,8 +59625,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -59659,11 +59639,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -59819,9 +59795,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^Body of sternum$",
+   "s": "^Mammary region$",
    "at": "center",
-   "dy": -0.03
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -59833,11 +59809,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -59993,8 +59965,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -60006,11 +59979,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -60166,8 +60135,9 @@
   "beam": "LM",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -60179,11 +60149,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -60339,8 +60305,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -60352,11 +60319,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -60513,8 +60476,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -60526,11 +60490,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 3,
@@ -60687,8 +60647,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -60700,11 +60661,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5
@@ -60860,8 +60817,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -60873,11 +60831,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 6
@@ -61033,8 +60987,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -61046,11 +61001,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 4
@@ -61202,8 +61153,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -61215,11 +61167,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 4
@@ -61372,8 +61320,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -61385,11 +61334,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 3
@@ -61549,8 +61494,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -61562,11 +61508,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 7
@@ -61726,8 +61668,9 @@
   "beam": "SI",
   "tilt": 0,
   "cr": {
-   "s": "^(Fourth|Fifth|Sixth) rib$|^Costal cartilage of (fourth|fifth|sixth) rib$",
-   "at": "center"
+   "s": "^Mammary region$",
+   "at": "center",
+   "skin": true
   },
   "sid": 0.65,
   "det": [
@@ -61739,11 +61682,7 @@
   "layers": [
    "skeleton"
   ],
-  "targets": [
-   "^(Third|Fourth|Fifth|Sixth|Seventh) rib$",
-   "^Costal cartilage of (third|fourth|fifth|sixth|seventh) rib$",
-   "^Body of sternum$"
-  ],
+  "targets": [],
   "hideArms": true,
   "mammo": {
    "t": 5

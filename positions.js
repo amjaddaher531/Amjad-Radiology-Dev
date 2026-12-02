@@ -38,12 +38,16 @@ function femShape(on){if(femOn===on)return;const sm=meshes.filter(m=>m.userData.
    p.array[i*3]=x*k;p.array[i*3+1]=y;p.array[i*3+2]=a[i*3+2]}
   p.needsUpdate=true;g.computeVertexNormals();g.computeBoundingBox()});femOn=on;dirty=true}
 function femBreasts(ex){if(fem){patient.remove(fem);fem.traverse(o=>{if(o.geometry)o.geometry.dispose()});fem=null}
- if(!ex||!ex.female)return;const s=BS[bSize]||1;fem=new THREE.Group();
- const bm=new THREE.MeshStandardMaterial({color:0x6aa8ff,transparent:true,opacity:.22,roughness:.7,depthWrite:false}),nm=new THREE.MeshStandardMaterial({color:0xffb3c1,transparent:true,opacity:.7,roughness:.7,depthWrite:false});
+ if(!ex||(!ex.female&&!ex.mammo))return;const s=BS[bSize]||1,mam=!!ex.mammo,selSd=ex.limb?(limbSide=='L'?'l':'r'):null;fem=new THREE.Group();
+ const bm=new THREE.MeshStandardMaterial({color:0xe8a89a,transparent:true,opacity:.5,roughness:.6,depthWrite:false}),bs=new THREE.MeshStandardMaterial({color:0xffc98a,emissive:0xff9a3c,emissiveIntensity:.35,transparent:true,opacity:.75,roughness:.5,depthWrite:false}),nm=new THREE.MeshStandardMaterial({color:0xc9606f,transparent:true,opacity:.9,roughness:.6,depthWrite:false});
  ['l','r'].forEach(sd=>{const mm=meshes.find(m=>m.userData.layer=='skin'&&new RegExp('^Mammary region\\.'+sd+'$').test(m.userData.nm));if(!mm)return;
-  const bb=mm.geometry.boundingBox,c=bb.getCenter(V(0,0,0)),zs=bb.max.z;
-  const m=new THREE.Mesh(new THREE.SphereGeometry(1,40,28),bm);m.scale.set(.058*s,.06*s,.075*s);m.position.set(c.x,c.y,zs-.02);fem.add(m);
-  const n=new THREE.Mesh(new THREE.SphereGeometry(.008,16,12),nm);n.position.set(c.x,c.y,zs-.02+.075*s*.98);fem.add(n)});
+  const bb=mm.geometry.boundingBox,c=bb.getCenter(V(0,0,0)),zs=bb.max.z,sel=mam&&(!ex.limb||sd==selSd);if(!ex.female&&!sel)return;
+  const m=new THREE.Mesh(new THREE.SphereGeometry(1,40,28),sel?bs:bm);let nip;
+  if(sel){const dB=beamDirBody(ex).normalize(),a=(ex.mammo.t||5)/200;let r=Math.min(.09*s,Math.sqrt(.00026*s*s*s/a));let cx=c.x;if(!ex.limb){cx*=.75;r*=.8}
+   m.quaternion.setFromUnitVectors(V(0,0,1),dB);m.scale.set(r,r,a);m.position.set(cx,c.y,c.z);
+   const fr=V(0,0,1),nv=fr.clone().sub(dB.clone().multiplyScalar(fr.dot(dB)));if(nv.length()>.2){nv.normalize();nip=m.position.clone().add(nv.multiplyScalar(r*.96))}}
+  else{m.scale.set(.058*s,.06*s,.075*s);m.position.set(c.x,c.y,zs-.02);nip=V(c.x,c.y,zs-.02+.075*s*.98)}
+  fem.add(m);if(nip){const n=new THREE.Mesh(new THREE.SphereGeometry(.009,16,12),nm);n.position.copy(nip);fem.add(n)}});
  patient.add(fem);dirty=true}
 function bodyMeshes(){return meshes.filter(m=>m.userData.layer!='skin'&&!m.userData.skip)}
 // poses
@@ -51,7 +55,7 @@ function qFrom(h,f){const x=h.clone().cross(f).normalize(),m=new THREE.Matrix4()
 function poseQ(p){const up=V(0,1,0);
  if(p=='erect')return qFrom(up,V(0,0,1));if(p=='supine')return qFrom(V(0,0,-1),V(0,1,0));if(p=='prone')return qFrom(V(0,0,-1),V(0,-1,0));
  if(p=='lat-L')return qFrom(V(0,0,-1),V(sL,0,0));return qFrom(V(0,0,-1),V(-sL,0,0))}
-function structBox(rx,layer,sd){const re=new RegExp(rx),b=new THREE.Box3();let n=0;meshes.forEach(m=>{if(!m.userData.skip&&m.userData.layer!='skin'&&re.test(eng(m.userData.nm))&&(!sd||sideOK(m.userData.nm,sd))){b.union(m.geometry.boundingBox);n++}});return n?b:null}
+function structBox(rx,layer,sd,sk){const re=new RegExp(rx),b=new THREE.Box3();let n=0;meshes.forEach(m=>{if(!m.userData.skip&&(sk||m.userData.layer!='skin')&&re.test(eng(m.userData.nm))&&(!sd||sideOK(m.userData.nm,sd))){b.union(m.geometry.boundingBox);n++}});return n?b:null}
 // equipment
 let eq=null,eqMats=[],labels=[],t0=0,ctState=null,usState=null;
 function clearEq(){if(eq){world.remove(eq);eq.traverse(o=>{if(o.geometry)o.geometry.dispose()})}eq=null;eqMats=[];labels.forEach(l=>l.el.remove());labels=[];ctState=null;usState=null}
@@ -74,7 +78,7 @@ async function showExam(ex){cur=ex;clearEq();document.getElementById('pick').cla
  const q=poseQ(ex.pose);const from={q:patient.quaternion.clone(),p:patient.position.clone()};
  patient.quaternion.copy(q);patient.position.set(0,0,0);patient.updateMatrixWorld(true);
  const sk=new THREE.Box3();meshes.filter(m=>m.userData.layer=='skin'&&!m.userData.skip&&m.visible).forEach(m=>sk.union(new THREE.Box3().setFromObject(m)));
- const cb=structBox(ex.cr.s,0,sd)||structBox('Vertebra',0);const cl=cb.getCenter(V(0,0,0));if(ex.cr.at=='top')cl.y=cb.max.y+(ex.cr.dy||0);else if(ex.cr.at=='bottom')cl.y=cb.min.y+(ex.cr.dy||0);else cl.y+=(ex.cr.dy||0);if(!ex.limb&&!ex.keepX)cl.x=0;
+ const cb=structBox(ex.cr.s,0,sd,ex.cr.skin)||structBox('Vertebra',0);const cl=cb.getCenter(V(0,0,0));if(ex.cr.at=='top')cl.y=cb.max.y+(ex.cr.dy||0);else if(ex.cr.at=='bottom')cl.y=cb.min.y+(ex.cr.dy||0);else cl.y+=(ex.cr.dy||0);if(!ex.limb&&!ex.keepX)cl.x=0;
  let pos=V(0,0,0);const crW0=cl.clone().applyQuaternion(q);
  const erect=ex.pose=='erect';let tableTop=0;if(!erect){tableTop=.9;pos.y=tableTop-sk.min.y}
  pos.x=(ex.keepX&&!ex.limb)?0:-crW0.x;pos.z=-crW0.z;const crW=crW0.clone().add(pos);
@@ -288,7 +292,7 @@ function frame(t){requestAnimationFrame(frame);
  updCT(t);updUS(t);const mv=ctl.update(),cont=mv||dirty||ctState||usState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;labels.forEach(l=>{const p=l.pos.clone().project(cam);const vis=p.z<1&&Math.abs(p.x)<1.1&&Math.abs(p.y)<1.1;l.el.style.display=vis?'block':'none';l.el.style.left=((p.x+1)/2*w)+'px';l.el.style.top=((1-p.y)/2*h)+'px'})}
 requestAnimationFrame(frame);
-Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=12').then(r=>r.json()),fetch('catalog.json?v=12').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
+Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=13').then(r=>r.json()),fetch('catalog.json?v=13').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
 new MutationObserver(()=>{renderList()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 const touchy=matchMedia('(pointer:coarse)').matches,lk=document.getElementById('lock');
