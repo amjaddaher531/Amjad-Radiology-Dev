@@ -38,12 +38,12 @@ function femShape(on){if(femOn===on)return;const sm=meshes.filter(m=>m.userData.
    p.array[i*3]=x*k;p.array[i*3+1]=y;p.array[i*3+2]=a[i*3+2]}
   p.needsUpdate=true;g.computeVertexNormals();g.computeBoundingBox()});femOn=on;dirty=true}
 function femBreasts(ex){if(fem){patient.remove(fem);fem.traverse(o=>{if(o.geometry)o.geometry.dispose()});fem=null}
- if(!ex||(!ex.female&&!ex.mammo))return;const s=BS[bSize]||1,mam=!!ex.mammo,selSd=ex.limb?(limbSide=='L'?'l':'r'):null;fem=new THREE.Group();
+ if(!ex||(!ex.female&&!ex.mammo))return;const s=ex.female?(BS[bSize]||1):1,mam=!!ex.mammo,selSd=ex.limb?(limbSide=='L'?'l':'r'):null;fem=new THREE.Group();
  const bm=new THREE.MeshStandardMaterial({color:0xe8a89a,transparent:true,opacity:.5,roughness:.6,depthWrite:false}),bs=new THREE.MeshStandardMaterial({color:0xffc98a,emissive:0xff9a3c,emissiveIntensity:.35,transparent:true,opacity:.75,roughness:.5,depthWrite:false}),nm=new THREE.MeshStandardMaterial({color:0xc9606f,transparent:true,opacity:.9,roughness:.6,depthWrite:false});
  ['l','r'].forEach(sd=>{const mm=meshes.find(m=>m.userData.layer=='skin'&&new RegExp('^Mammary region\\.'+sd+'$').test(m.userData.nm));if(!mm)return;
   const bb=mm.geometry.boundingBox,c=bb.getCenter(V(0,0,0)),zs=bb.max.z,sel=mam&&(!ex.limb||sd==selSd);if(!ex.female&&!sel)return;
   const m=new THREE.Mesh(new THREE.SphereGeometry(1,40,28),sel?bs:bm);let nip;
-  if(sel){const dB=beamDirBody(ex).normalize(),a=(ex.mammo.t||5)/200;let r=Math.min(.09*s,Math.sqrt(.00026*s*s*s/a));let cx=c.x;if(!ex.limb){cx*=.75;r*=.8}
+  if(sel){const dB=beamDirBody(ex).normalize(),a=(ex.mammo.t||5)/200;let r=ex.female?Math.min(.09*s,Math.sqrt(.00026*s*s*s/a)):.045;let cx=c.x;if(!ex.limb){cx*=.75;r*=.8}
    m.quaternion.setFromUnitVectors(V(0,0,1),dB);m.scale.set(r,r,a);m.position.set(cx,c.y,c.z);
    const fr=V(0,0,1),nv=fr.clone().sub(dB.clone().multiplyScalar(fr.dot(dB)));if(nv.length()>.2){nv.normalize();nip=m.position.clone().add(nv.multiplyScalar(r*.96))}}
   else{m.scale.set(.058*s,.06*s,.075*s);m.position.set(c.x,c.y,zs-.02);nip=V(c.x,c.y,zs-.02+.075*s*.98)}
@@ -111,7 +111,7 @@ function build(ex){clearEq();eq=new THREE.Group();world.add(eq);const q=state.q,
  if(ex.mammo){const hh=(ex.mammo.t||5)/200;entry=crW.clone().sub(dirW.clone().multiplyScalar(hh));exit=crW.clone().add(dirW.clone().multiplyScalar(hh))}else if(hits.length>=2){entry=hits[0].point.clone();exit=hits[hits.length-1].point.clone()}else{const bh=rc.intersectObjects(bodyMeshes().filter(m=>m.visible),false);if(bh.length>=2){entry=bh[0].point.clone().sub(dirW.clone().multiplyScalar(.04));exit=bh[bh.length-1].point.clone().add(dirW.clone().multiplyScalar(.04))}else{entry=crW.clone().sub(dirW.clone().multiplyScalar(.12));exit=crW.clone().add(dirW.clone().multiplyScalar(.12))}approx=true}
  const horiz=Math.abs(dirW.y)<.5;const D=exit.clone().add(dirW.clone().multiplyScalar(ex.mammo?.012:(horiz?.03:.065))),T=D.clone().sub(dirW.clone().multiplyScalar(ex.sid));
  state.entry=entry;state.exit=exit;state.D=D;state.T=T;state.approx=approx;
- {const mid=T.clone().lerp(D,.5);let s2=V(0,0,0).crossVectors(dirW,headW);if(s2.length()<.2)s2=V(1,0,0);s2.normalize();let cd;if(Math.abs(s2.y)>.7){if(s2.y<0)s2.negate();cd=s2.clone().add(dirW.clone().multiplyScalar(-.35)).add(headW.clone().multiplyScalar(.5)).normalize()}else{cd=s2.clone().add(V(0,.2,0)).normalize()}const dist=ex.dist||Math.max(2,(ex.sid+.3)*1.85);camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:mid.clone().add(cd.multiplyScalar(dist)),tt:mid.clone()}}
+ {if(ex.mammo){const sg=ex.limb?(limbSide=='L'?1:-1):0;camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:crW.clone().add(V(sL*sg*.4,.4,.8)),tt:crW.clone().add(V(0,-.02,0))}}else{const mid=T.clone().lerp(D,.5);let s2=V(0,0,0).crossVectors(dirW,headW);if(s2.length()<.2)s2=V(1,0,0);s2.normalize();let cd;if(Math.abs(s2.y)>.7){if(s2.y<0)s2.negate();cd=s2.clone().add(dirW.clone().multiplyScalar(-.35)).add(headW.clone().multiplyScalar(.5)).normalize()}else{cd=s2.clone().add(V(0,.2,0)).normalize()}const dist=ex.dist||Math.max(2,(ex.sid+.3)*1.85);camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:mid.clone().add(cd.multiplyScalar(dist)),tt:mid.clone()}}}
  let up=headW.clone().sub(dirW.clone().multiplyScalar(headW.dot(dirW)));if(up.length()<.1)up=V(1,0,0);up.normalize();const right=V(0,0,0).crossVectors(up,dirW).normalize();
  const [dw,dh,or]=ex.det;const w=or=='portrait'?dw:dh,h=or=='portrait'?dh:dw;
  // detector
@@ -292,7 +292,7 @@ function frame(t){requestAnimationFrame(frame);
  updCT(t);updUS(t);const mv=ctl.update(),cont=mv||dirty||ctState||usState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;labels.forEach(l=>{const p=l.pos.clone().project(cam);const vis=p.z<1&&Math.abs(p.x)<1.1&&Math.abs(p.y)<1.1;l.el.style.display=vis?'block':'none';l.el.style.left=((p.x+1)/2*w)+'px';l.el.style.top=((1-p.y)/2*h)+'px'})}
 requestAnimationFrame(frame);
-Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=13').then(r=>r.json()),fetch('catalog.json?v=13').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
+Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=14').then(r=>r.json()),fetch('catalog.json?v=14').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
 new MutationObserver(()=>{renderList()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 const touchy=matchMedia('(pointer:coarse)').matches,lk=document.getElementById('lock');
