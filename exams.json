@@ -21677,7 +21677,8 @@
     "راجع تدفق الصبغة من البوقين وعلامة الجهة.",
     "Verify bilateral tubal spill and side marker."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "toe-ap",
@@ -43316,7 +43317,8 @@
     "راجع الجودة (حركة، تغطية) قبل إخراج المريض؛ الصبغة تحتاج eGFR.",
     "Review image quality (motion, coverage) before releasing the patient; contrast needs eGFR."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mri-elbow",
@@ -47904,7 +47906,8 @@
     "امسح الجل، غطِّ المريضة، وعقّم المسبار.",
     "Wipe gel, cover the patient, and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-axilla",
@@ -52837,7 +52840,8 @@
     "امسحي الجل وعقّمي المسبار.",
     "Wipe gel and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-uterus-tv",
@@ -52992,7 +52996,8 @@
     "انزعي الغلاف وعقّمي المسبار بالتعقيم عالي المستوى (HLD).",
     "Discard sheath and perform high-level disinfection (HLD)."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-endometrium",
@@ -53146,7 +53151,8 @@
     "عقّمي المسبار بالتعقيم عالي المستوى (HLD).",
     "Perform high-level disinfection (HLD)."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-follicles",
@@ -54074,7 +54080,8 @@
     "امسحي الجل وعقّمي المسبار.",
     "Wipe gel and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-ob-nt",
@@ -54538,7 +54545,8 @@
     "امسحي الجل وعقّمي المسبار.",
     "Wipe gel and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-ob-afi",
@@ -54847,7 +54855,8 @@
     "عقّمي المسبار بالتعقيم عالي المستوى (HLD).",
     "Perform high-level disinfection (HLD)."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-ob-placenta",
@@ -55156,7 +55165,8 @@
     "احفظي القياسات وامسحي الجل وعقّمي المسبار.",
     "Save measurements, wipe gel, and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "us-neo-spine",
@@ -58555,7 +58565,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-mlo",
@@ -58732,7 +58743,8 @@
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
   ],
-  "rot": -45
+  "rot": -45,
+  "female": true
  },
  {
   "id": "mammo-ml",
@@ -58908,7 +58920,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-lm",
@@ -59084,7 +59097,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-lmo",
@@ -59261,7 +59275,8 @@
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
   ],
-  "rot": 45
+  "rot": 45,
+  "female": true
  },
  {
   "id": "mammo-sio",
@@ -59438,7 +59453,8 @@
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
   ],
-  "rot": 45
+  "rot": 45,
+  "female": true
  },
  {
   "id": "mammo-xccl",
@@ -59610,7 +59626,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-xccm",
@@ -59782,7 +59799,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-cleavage",
@@ -59955,7 +59973,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-rolled",
@@ -60127,7 +60146,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-tangential",
@@ -60299,7 +60319,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-axillary-tail",
@@ -60472,7 +60493,8 @@
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
   ],
-  "rot": -45
+  "rot": -45,
+  "female": true
  },
  {
   "id": "mammo-spot",
@@ -60645,7 +60667,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-mag",
@@ -60817,7 +60840,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-implant-std",
@@ -60989,7 +61013,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-eklund-cc",
@@ -61157,7 +61182,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-eklund-mlo",
@@ -61326,7 +61352,8 @@
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
   ],
-  "rot": -45
+  "rot": -45,
+  "female": true
  },
  {
   "id": "mammo-male",
@@ -61679,7 +61706,8 @@
     "حرّر الضغط فور انتهاء التعريض، وراجع الصورة (التموضع، الحركة، التغطية) قبل صرف المريضة وأعد عند الحاجة.",
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
-  ]
+  ],
+  "female": true
  },
  {
   "id": "mammo-seated",
@@ -61852,6 +61880,7 @@
     "Release compression right after the exposure and review the image (positioning, motion, coverage) before releasing her; repeat if needed."
    ]
   ],
-  "rot": -45
+  "rot": -45,
+  "female": true
  }
 ]
