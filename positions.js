@@ -83,7 +83,9 @@ async function showExam(ex){cur=ex;clearEq();document.getElementById('pick').cla
 }
 function fly(crW,ex,q,erect){let dirB=beamDirBody(ex);const dirW=dirB.clone().applyQuaternion(q);
  let s=V(0,0,0).crossVectors(dirW,V(0,1,0));if(s.length()<.2)s=V(1,0,0);s.normalize();const dist=(ex.type=='ct'||ex.type=='mri')?2.3:(ex.pose=='erect'?3.2:2.5);
- camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:crW.clone().add(s.multiplyScalar(dist)).add(V(0,dist*.28,0)),tt:crW.clone()}}
+ let to=crW.clone().add(s.multiplyScalar(dist)).add(V(0,dist*.28,0));
+ if(ex.mammo){const sg=ex.limb?(limbSide=='L'?1:-1):0,fr=V(0,0,1).applyQuaternion(q),lt=V(sL*sg,0,0).applyQuaternion(q);to=crW.clone().add(fr.multiplyScalar(.95)).add(lt.multiplyScalar(.45)).add(V(0,.5,0))}
+ camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:to,tt:crW.clone()}}
 let camAnim=null;
 let limbSide='R';
 function sideOK(nm,sd){if(/\.l$/.test(nm))return sd=='L';if(/\.r$/.test(nm))return sd=='R';return true}
@@ -109,8 +111,8 @@ function build(ex){clearEq();eq=new THREE.Group();world.add(eq);const q=state.q,
  let up=headW.clone().sub(dirW.clone().multiplyScalar(headW.dot(dirW)));if(up.length()<.1)up=V(1,0,0);up.normalize();const right=V(0,0,0).crossVectors(up,dirW).normalize();
  const [dw,dh,or]=ex.det;const w=or=='portrait'?dw:dh,h=or=='portrait'?dh:dw;
  // detector
- const dm=track(new THREE.MeshStandardMaterial({color:0x4c8dff,emissive:0x1c4bb5,emissiveIntensity:.6,roughness:.4,metalness:.2}),.95);const det=new THREE.Mesh(new THREE.BoxGeometry(w,h,.014),dm);det.position.copy(D);det.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(right,up,dirW));eq.add(det);
- if(ex.mammo){const pd=new THREE.Mesh(new THREE.BoxGeometry((ex.mammo.spot?0.07:w),(ex.mammo.spot?0.07:h),.006),track(new THREE.MeshStandardMaterial({color:0x9ad0ff,roughness:.2,metalness:.1}),.4));pd.position.copy(entry.clone().sub(dirW.clone().multiplyScalar(.004)));pd.quaternion.copy(det.quaternion);eq.add(pd);addLabel(entry.clone().add(right.clone().multiplyScalar(w/2+.04)).sub(dirW.clone().multiplyScalar(.02)),['لوح الضغط'+(ex.mammo.spot?' (صغير)':''),'Compression paddle'+(ex.mammo.spot?' (spot)':'')],'#9ad0ff');addLabel(exit.clone().sub(up.clone().multiplyScalar(h/2+.04)),['سماكة الثدي المضغوط ≈ '+(ex.mammo.t||5)+' سم','Compressed thickness ≈ '+(ex.mammo.t||5)+' cm'],'#9ad0ff')}
+ const dm=track(new THREE.MeshStandardMaterial({color:0x4c8dff,emissive:0x1c4bb5,emissiveIntensity:.6,roughness:.4,metalness:.2}),(ex.mammo?.5:.95));const det=new THREE.Mesh(new THREE.BoxGeometry(w,h,.014),dm);det.position.copy(D);det.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(right,up,dirW));eq.add(det);
+ if(ex.mammo){const pd=new THREE.Mesh(new THREE.BoxGeometry((ex.mammo.spot?0.07:w),(ex.mammo.spot?0.07:h),.006),track(new THREE.MeshStandardMaterial({color:0x9ad0ff,roughness:.2,metalness:.1}),.5));pd.position.copy(entry.clone().sub(dirW.clone().multiplyScalar(.004)));pd.quaternion.copy(det.quaternion);eq.add(pd);addLabel(entry.clone().add(right.clone().multiplyScalar(w/2+.04)).sub(dirW.clone().multiplyScalar(.02)),['لوح الضغط'+(ex.mammo.spot?' (صغير)':''),'Compression paddle'+(ex.mammo.spot?' (spot)':'')],'#9ad0ff');addLabel(entry.clone().sub(right.clone().multiplyScalar(w/2+.04)).sub(dirW.clone().multiplyScalar(.02)),['سماكة الثدي المضغوط ≈ '+(ex.mammo.t||5)+' سم','Compressed thickness ≈ '+(ex.mammo.t||5)+' cm'],'#9ad0ff')}
  if(horiz&&!ex.limb){const st=new THREE.Mesh(new THREE.BoxGeometry(w+.1,1.5,.05),track(new THREE.MeshStandardMaterial({color:0x1b3a73,roughness:.6}),.5));st.position.copy(D.clone().add(dirW.clone().multiplyScalar(.04)));st.position.y=.75+.0;st.quaternion.copy(det.quaternion);eq.add(st)}
  // tube
  const tg=new THREE.Group();tg.position.copy(T);tg.quaternion.setFromUnitVectors(V(0,-1,0),dirW);
