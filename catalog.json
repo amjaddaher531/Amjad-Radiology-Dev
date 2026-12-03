@@ -7769,7 +7769,8 @@
         "صورة جانبية للعمود الصدري والقطني",
         "Lateral thoracolumbar image"
        ],
-       "id": "dxa-vfa"
+       "id": "dxa-vfa",
+       "ex": "dxa-vfa"
       },
       {
        "p": 1,
@@ -7781,7 +7782,8 @@
         "للمرضى على البيسفوسفونات طويل الأمد",
         "For long-term bisphosphonate users"
        ],
-       "id": "dxa-aff-femur"
+       "id": "dxa-aff-femur",
+       "ex": "dxa-aff-femur"
       }
      ]
     },
@@ -7802,7 +7804,8 @@
         "كثافة العظام والدهون والكتلة الخالية من الدهون",
         "Bone density, fat and lean mass"
        ],
-       "id": "dxa-whole-body"
+       "id": "dxa-whole-body",
+       "ex": "dxa-whole-body"
       }
      ]
     },
@@ -7823,7 +7826,8 @@
         "قياس الأطفال بمعايير Z-score",
         "Paediatric scan with Z-scores"
        ],
-       "id": "dxa-peds-spine"
+       "id": "dxa-peds-spine",
+       "ex": "dxa-peds-spine"
       },
       {
        "p": 1,
@@ -7835,7 +7839,8 @@
         "الموقع المفضل للأطفال",
         "Preferred paediatric site"
        ],
-       "id": "dxa-peds-tblh"
+       "id": "dxa-peds-tblh",
+       "ex": "dxa-peds-tblh"
       },
       {
        "p": 1,
@@ -7847,7 +7852,8 @@
         "فقدان العظم حول الورك الصناعي",
         "Bone loss around a hip prosthesis"
        ],
-       "id": "dxa-periprosthetic"
+       "id": "dxa-periprosthetic",
+       "ex": "dxa-periprosthetic"
       }
      ]
     }

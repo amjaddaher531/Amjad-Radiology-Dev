@@ -62585,5 +62585,1168 @@
     "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
    ]
   ]
+ },
+ {
+  "mod": "dxa",
+  "type": "dxa",
+  "pose": "lat-L",
+  "beam": "L-R",
+  "tilt": 0,
+  "sid": 0.75,
+  "det": [
+   0.2,
+   0.3,
+   "portrait"
+  ],
+  "dist": 2.4,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": false,
+  "id": "dxa-vfa",
+  "name": [
+   "تقييم كسور الفقرات VFA (جانبي)",
+   "Vertebral fracture assessment VFA (lateral)"
+  ],
+  "region": [
+   "الكثافة العظمية",
+   "Bone densitometry"
+  ],
+  "cr": {
+   "s": "^Vertebra T(11|12)$",
+   "at": "center"
+  },
+  "targets": [
+   "^Vertebra (T([4-9]|1[0-2])|L[1-4])$"
+  ],
+  "dxa": {
+   "area": [
+    0.2,
+    0.42
+   ]
+  },
+  "bt": [
+   "من الجانب الأيسر إلى الأيمن (من تحت الطاولة نحو الكاشف)",
+   "Left to right (from under the table up to the detector)"
+  ],
+  "ind": [
+   "كشف كسور الفقرات المضغوطة غير الملحوظة (الصامتة) بصورة جانبية للعمود الصدري والقطني بجرعة قليلة، لأن وجود كسر فقري يرفع خطر الكسور القادمة ويغيّر قرار العلاج.",
+   "Detects unrecognised (silent) vertebral compression fractures with a low-dose lateral image of the thoracic and lumbar spine, since a vertebral fracture raises the risk of further fractures and changes treatment."
+  ],
+  "pos": [
+   "حسب الجهاز: إما أن يستلقي المريض على الجانب الأيسر مع انثناء الوركين والركبتين وتوضع وسادة تحت الرأس ووسادة رقيقة تحت الخصر ليبقى العمود الفقري مستقيماً وموازياً للطاولة، أو يبقى مستلقياً على ظهره في الأجهزة التي تدير الذراع (C-arm) لأخذ الصورة الجانبية. الذراعان مرفوعتان إلى الأمام بزاوية نحو 90° بعيداً عن الصدر والكتفين على استقامة واحدة دون دوران.",
+   "Depending on the system: either the patient lies on the left side with hips and knees flexed, a pillow under the head and a thin pad under the waist so the spine stays straight and parallel to the table, or stays supine on systems that rotate the C-arm to take the lateral image. Arms raised forward about 90°, clear of the chest, with the shoulders aligned and no rotation."
+  ],
+  "crt": [
+   "يُسقَط الليزر على الخط الناصف للعمود عند T11–T12 تقريباً بحيث يغطي المسح من T4 إلى L4. يظهر الصدر والبطن في الصورة الجانبية ويُتحقق من تغطية المستويات كلها.",
+   "The laser is placed on the spinal midline at about T11–T12 so the scan covers T4 to L4. The chest and abdomen appear in the lateral image and coverage of all levels is checked."
+  ],
+  "br": [
+   "تنفس هادئ منتظم والثبات التام أثناء المسح. يمكن حبس النفس القصير عند الإمكان لتقليل حركة الأضلاع والحجاب الحاجز.",
+   "Quiet regular breathing and complete stillness during the scan. A short breath-hold, if possible, reduces rib and diaphragm motion."
+  ],
+  "tips": [
+   "الفقرات الصدرية العليا (T4–T6) صعبة التقييم بسبب الكتفين والأضلاع، فلا تُعد الصورة فاشلة إن ظهرت T7–L4 بوضوح. VFA لا يغني عن الأشعة التقليدية عند الشك بكسر.",
+   "The upper thoracic vertebrae (T4–T6) are hard to assess because of the shoulders and ribs, so the image is not a failure if T7 to L4 are clear. VFA does not replace conventional radiographs when a fracture is suspected."
+  ],
+  "inout": [
+   "يدخل الشعاع من الجانب الأيسر الملامس للطاولة ويخرج من الجانب الأيمن نحو الكاشف، فيمر بالصدر والبطن والعمود الفقري جانبياً.",
+   "The beam enters the left side resting on the table and exits the right side toward the detector, crossing the chest, abdomen and spine in the lateral projection."
+  ],
+  "prep": [
+   [
+    "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+    "No calcium supplements for at least 24 hours."
+   ],
+   [
+    "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+    "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+   ],
+   [
+    "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+    "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+   ],
+   [
+    "الحمل: لا يُجرى الفحص عند وجوده أو الاشتباه به إلا بقرار الطبيب.",
+    "Pregnancy: do not scan if present or suspected unless the physician decides otherwise."
+   ],
+   [
+    "اخلع حمالة الصدر ذات الأسلاك والسلاسل لأنها تظهر في الصورة الجانبية.",
+    "Remove underwired bras and chains because they show on the lateral image."
+   ]
+  ],
+  "report": [
+   [
+    "يُقرأ كل مستوى من T4 إلى L4 بالطريقة شبه الكمية لجيننت: درجة 0 طبيعي، 1 خفيف (فقد ارتفاع ≈ 20–25%)، 2 متوسط (≈ 25–40%)، 3 شديد (> 40%).",
+    "Each level from T4 to L4 is read with Genant’s semi-quantitative method: grade 0 normal, 1 mild (≈ 20–25% height loss), 2 moderate (≈ 25–40%), 3 severe (> 40%)."
+   ],
+   [
+    "يوصى به عند وجود عوامل خطر مثل: العمر 70 سنة فأكثر للنساء بعد اليأس و80 للرجال، أو نقص الطول التاريخي أكثر من 4 سم، أو علاج طويل بالكورتيزون، أو كسر فقري سابق غير مثبت.",
+    "It is recommended with risk factors such as: age 70 or over for postmenopausal women and 80 for men, historical height loss over 4 cm, long-term glucocorticoid therapy, or a self-reported unconfirmed vertebral fracture."
+   ],
+   [
+    "تُؤكَّد النتائج المشكوك فيها بأشعة تقليدية جانبية أو بالرنين المغناطيسي قبل القرار العلاجي.",
+    "Doubtful findings are confirmed with a conventional lateral radiograph or MRI before a treatment decision."
+   ]
+  ],
+  "crit": [
+   [
+    "تظهر الفقرات من T4 إلى L4، وتكون T7–L4 على الأقل مرئية بوضوح.",
+    "The vertebrae from T4 to L4 are shown, with at least T7 to L4 clearly visible."
+   ],
+   [
+    "الصفائح الانتهائية للفقرات تبدو خطاً واحداً دون ازدواج، أي لا دوران للمريض.",
+    "The vertebral endplates appear as single lines without doubling, meaning no patient rotation."
+   ],
+   [
+    "العمود الفقري مستقيم وموازٍ للطاولة ولا يميل للأعلى أو الأسفل.",
+    "The spine is straight and parallel to the table, not tilted up or down."
+   ],
+   [
+    "لا تراكب للذراعين أو الأضلاع على الفقرات ولا حركة تنفسية.",
+    "No overlap of arms or ribs over the vertebrae and no breathing blur."
+   ]
+  ],
+  "err": [
+   [
+    "دوران المريض فتظهر الصفائح الانتهائية مزدوجة ويصعب تقدير ارتفاع الفقرة.",
+    "Patient rotation, giving doubled endplates and making vertebral height hard to judge."
+   ],
+   [
+    "انحناء العمود الفقري نحو الطاولة أو بعيداً عنها لغياب الوسادة تحت الخصر.",
+    "Spinal sagging toward or away from the table because there is no pad under the waist."
+   ],
+   [
+    "تراكب الكتفين والأذرع على الفقرات الصدرية العليا.",
+    "The shoulders and arms overlapping the upper thoracic vertebrae."
+   ],
+   [
+    "حركة تنفسية أو حركة المريض تشوّش الحواف.",
+    "Breathing or patient motion blurring the edges."
+   ]
+  ],
+  "exp": {
+   "kv": [
+    "غالباً طاقة منخفضة أحادية لصورة جانبية، وتختلف حسب الجهاز",
+    "Often a single low-energy beam for the lateral image; varies by scanner"
+   ],
+   "mas": [
+    "≈ 10 ثوانٍ إلى دقيقة حسب الجهاز",
+    "≈ 10 seconds to a minute depending on the scanner"
+   ],
+   "ex": [
+    "≈ 3–70 µSv حسب الجهاز، أي أقل بكثير من أشعة العمود الجانبية التقليدية",
+    "≈ 3–70 µSv depending on the scanner, much lower than a conventional lateral spine radiograph"
+   ],
+   "grid": [
+    "صورة جانبية كاملة للعمود (VFA) بحزمة مروحية",
+    "A full lateral image of the spine (VFA) using a fan beam"
+   ],
+   "aec": [
+    "معايرة يومية بالفانتوم قبل المرضى، ثم تحليل ROI وحساب T-score وZ-score",
+    "Daily phantom calibration before patients, then ROI analysis with T-score and Z-score"
+   ]
+  },
+  "steps": [
+   [
+    "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+    "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+    "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+   ],
+   [
+    "اشرح للمريض الوضعية وأحضر الوسائد، ثم اطلب منه الاستلقاء على الجانب الأيسر (أو على الظهر حسب الجهاز).",
+    "Explain the position and bring the pillows, then ask the patient to lie on the left side (or on the back, depending on the system)."
+   ],
+   [
+    "ثنِّ الوركين والركبتين وضع وسادة تحت الرأس وتحت الخصر ليستقيم العمود الفقري.",
+    "Flex the hips and knees and place pads under the head and the waist to straighten the spine."
+   ],
+   [
+    "ارفع الذراعين للأمام نحو 90° وتأكد من تطابق الكتفين والحوض دون دوران.",
+    "Raise both arms forward about 90° and confirm the shoulders and pelvis are aligned without rotation."
+   ],
+   [
+    "اضبط الليزر على T11–T12 وابدأ المسح ثم راجع الصورة لتغطية T4–L4.",
+    "Set the laser at T11–T12, start the scan, then review the image for T4 to L4 coverage."
+   ],
+   [
+    "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+    "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+   ]
+  ]
+ },
+ {
+  "mod": "dxa",
+  "type": "dxa",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 0.75,
+  "det": [
+   0.2,
+   0.3,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": false,
+  "id": "dxa-aff-femur",
+  "name": [
+   "كامل عظم الفخذ (كسور غير نمطية)",
+   "Full-length femur (atypical femoral fractures)"
+  ],
+  "region": [
+   "الكثافة العظمية",
+   "Bone densitometry"
+  ],
+  "cr": {
+   "s": "^Femur$",
+   "at": "center"
+  },
+  "targets": [
+   "^Femur$"
+  ],
+  "dxa": {
+   "area": [
+    0.32,
+    0.5
+   ]
+  },
+  "bt": [
+   "من الخلف إلى الأمام (من تحت الطاولة نحو الكاشف)",
+   "Posterior to anterior (from under the table up to the detector)"
+  ],
+  "ind": [
+   "البحث عن علامات الكسر الفخذي غير النمطي (AFF) لدى من يتناولون البيسفوسفونات أو الدينوسوماب منذ سنوات ولديهم ألم في الفخذ أو الأربية، ولمراقبة الفخذ الآخر عند ظهور كسر.",
+   "Looks for signs of an atypical femoral fracture (AFF) in patients on bisphosphonates or denosumab for years who have thigh or groin pain, and to monitor the other femur when one fracture is found."
+  ],
+  "pos": [
+   "المريض مستلقٍ على ظهره في منتصف الطاولة والساقان ممدودتان. تُدار القدمان للداخل نحو 15–25° وتُثبَّتان بجهاز التثبيت ليصير الفخذان بوضعين متناظرين وعظما الرضفة متجهين للأعلى. يكون الحوض مستوياً دون دوران والساقان على جانبي الخط الناصف. يُمسح الفخذان من الورك حتى الركبة معاً أو كلٌّ على حدة بحسب الجهاز.",
+   "Patient supine in the centre of the table with the legs extended. Both feet are rotated inward about 15–25° and secured so the femurs lie symmetrically with the patellae pointing up. The pelvis is level without rotation and the legs on either side of the midline. Both femurs from hip to knee are scanned together, or one at a time, depending on the system."
+  ],
+  "crt": [
+   "يُسقَط الليزر على الخط الناصف عند منتصف الفخذ تقريباً (نحو 20 سم أسفل المدور الكبير). يغطي المسح الفخذ كاملاً من رأس الفخذ حتى الركبة.",
+   "The laser is placed on the midline at about the middle of the femur (about 20 cm below the greater trochanter). The scan covers the whole femur from the femoral head to the knee."
+  ],
+  "br": [
+   "تنفس هادئ طبيعي والثبات التام لأن زمن المسح أطول من مسح الورك.",
+   "Quiet normal breathing and complete stillness, since the scan time is longer than for a hip scan."
+  ],
+  "tips": [
+   "عند ظهور علامات مشبوهة أبلغ الطبيب فوراً لتأكيدها بأشعة سينية للفخذ كاملاً أو الرنين المغناطيسي أو مسح العظام. فحص الفخذين معاً يسهّل مقارنة الجانبين.",
+   "If suspicious signs appear, inform the physician at once so they can be confirmed with a full-length femur radiograph, MRI or a bone scan. Scanning both femurs together makes side comparison easier."
+  ],
+  "inout": [
+   "يدخل الشعاع من الإليتين والفخذين الخلفيين الملامسين للطاولة ويخرج من جلد الفخذين الأماميين نحو الكاشف، فيمر بالعظم الفخذي على طوله.",
+   "The beam enters through the buttocks and posterior thighs resting on the table and exits the anterior thigh skin toward the detector, crossing the femur along its length."
+  ],
+  "prep": [
+   [
+    "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+    "No calcium supplements for at least 24 hours."
+   ],
+   [
+    "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+    "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+   ],
+   [
+    "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+    "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+   ],
+   [
+    "الحمل: لا يُجرى الفحص عند وجوده أو الاشتباه به إلا بقرار الطبيب.",
+    "Pregnancy: do not scan if present or suspected unless the physician decides otherwise."
+   ],
+   [
+    "سجّل نوع الدواء ومدته (بيسفوسفونات أو دينوسوماب) وأي ألم في الفخذ أو الأربية.",
+    "Record the drug and duration (bisphosphonate or denosumab) and any thigh or groin pain."
+   ]
+  ],
+  "report": [
+   [
+    "العلامات المطلوبة: سماكة قشرية موضعية أو منقار (Beaking) في القشرة الوحشية، وخط شفاف مستعرض يمتد من القشرة الوحشية.",
+    "Features to look for: focal lateral cortical thickening or beaking and a transverse radiolucent line starting at the lateral cortex."
+   ],
+   [
+    "تقع هذه الكسور بين أسفل المدور الصغير وأعلى المنطقة فوق اللقمتين، وتحدث بإصابة بسيطة أو دونها.",
+    "These fractures lie between just below the lesser trochanter and just above the supracondylar flare and occur with minimal or no trauma."
+   ],
+   [
+    "تصنيف الكسر (كامل أو غير كامل) وتأكيده يتم بالأشعة التقليدية أو الرنين، ولا يُكتفى بنتيجة الجهاز.",
+    "Classification as complete or incomplete and confirmation are done by conventional radiography or MRI, not by the scanner result alone."
+   ]
+  ],
+  "crit": [
+   [
+    "يظهر عظم الفخذ كاملاً من رأسه حتى الجزء الأسفل فوق اللقمتين على الجانبين.",
+    "The whole femur is shown from the head down to above the condyles on both sides."
+   ],
+   [
+    "الفخذان متناظران وبالتدوير الداخلي نفسه والرضفتان متجهتان للأعلى.",
+    "The femurs are symmetrical with the same internal rotation and the patellae pointing up."
+   ],
+   [
+    "الحافة الوحشية للقشرة (Lateral cortex) ظاهرة بوضوح على طول الجذع.",
+    "The lateral cortex is clearly visible along the whole shaft."
+   ],
+   [
+    "الصورة حادة دون حركة وبدقة كافية لرؤية سماكة القشرة.",
+    "The image is sharp without motion and with enough resolution to see cortical thickness."
+   ]
+  ],
+  "err": [
+   [
+    "تغطية غير كاملة تفقد الجزء السفلي من الفخذ أو المدور الصغير.",
+    "Incomplete coverage missing the lower femur or the lesser trochanter."
+   ],
+   [
+    "دوران الفخذين فتتغير صورة القشرة الوحشية ويصعب تقييمها.",
+    "Femoral rotation altering the appearance of the lateral cortex and making it hard to assess."
+   ],
+   [
+    "حركة المريض أثناء المسح الطويل.",
+    "Patient movement during the long scan."
+   ],
+   [
+    "الاعتماد على الفحص وحده بدل التأكد بالأشعة التقليدية أو الرنين عند الشك.",
+    "Relying on this scan alone instead of confirming with conventional radiography or MRI when suspicious."
+   ]
+  ],
+  "exp": {
+   "kv": [
+    "حسب الشركة: تبديل ≈ 100/140 kVp أو ≈ 76 kVp مع مرشّح K-edge",
+    "Vendor dependent: ≈ 100/140 kVp switching or ≈ 76 kVp with a K-edge filter"
+   ],
+   "mas": [
+    "≈ 1–4 دقائق للفخذين معاً (يختلف حسب الجهاز)",
+    "≈ 1–4 minutes for both femurs (varies with scanner)"
+   ],
+   "ex": [
+    "≈ 5–20 µSv حسب الجهاز، أقل بكثير من أشعة الفخذ التقليدية",
+    "≈ 5–20 µSv depending on the scanner, far lower than a conventional femur radiograph"
+   ],
+   "grid": [
+    "مسح عالي الدقة للفخذ كاملاً لتقييم سماكة القشرة",
+    "High-resolution scan of the whole femur to assess cortical thickness"
+   ],
+   "aec": [
+    "معايرة يومية بالفانتوم قبل المرضى، ثم تحليل ROI وحساب T-score وZ-score",
+    "Daily phantom calibration before patients, then ROI analysis with T-score and Z-score"
+   ]
+  },
+  "steps": [
+   [
+    "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+    "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+    "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+   ],
+   [
+    "اسأل المريض عن مدة العلاج الدوائي وعن أي ألم في الفخذ أو الأربية وسجّله.",
+    "Ask the patient about the duration of drug treatment and any thigh or groin pain, and record it."
+   ],
+   [
+    "ضع المريض مستلقياً في منتصف الطاولة ودوّر القدمين للداخل نحو 15–25° وثبّتهما.",
+    "Place the patient supine in the centre of the table, rotate both feet inward about 15–25° and secure them."
+   ],
+   [
+    "تأكد من تساوي الحوض ومن اتجاه الرضفتين للأعلى، ثم اضبط الليزر عند منتصف الفخذ.",
+    "Check the pelvis is level and the patellae point up, then set the laser at mid-femur."
+   ],
+   [
+    "ابدأ المسح ثم تحقق من ظهور الفخذ كاملاً والقشرة الوحشية دون حركة.",
+    "Start the scan and check the whole femur and lateral cortex are shown without motion."
+   ],
+   [
+    "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+    "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+   ]
+  ]
+ },
+ {
+  "mod": "dxa",
+  "type": "dxa",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 0.75,
+  "det": [
+   0.2,
+   0.3,
+   "portrait"
+  ],
+  "dist": 3.4,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": false,
+  "id": "dxa-whole-body",
+  "name": [
+   "الجسم كله وتركيب الجسم",
+   "Whole body and body composition"
+  ],
+  "region": [
+   "الكثافة العظمية",
+   "Bone densitometry"
+  ],
+  "cr": {
+   "s": "^Femur$",
+   "at": "top",
+   "dy": 0.0
+  },
+  "targets": [],
+  "dxa": {
+   "area": [
+    0.6,
+    1.9
+   ]
+  },
+  "bt": [
+   "من الخلف إلى الأمام (من تحت الطاولة نحو الكاشف)",
+   "Posterior to anterior (from under the table up to the detector)"
+  ],
+  "ind": [
+   "قياس كثافة العظم في الهيكل كله مع تحليل تركيب الجسم: كتلة الدهون والكتلة الخالية من الدهون ونسبة الدهون وتوزيعها. يُستعمل لتقييم السمنة وقلة العضلات (Sarcopenia) وسوء التغذية، ولمتابعة العلاج والتدريب، ولدى الأطفال بصيغة الجسم دون الرأس (TBLH).",
+   "Measures bone density of the whole skeleton together with body composition: fat mass, lean mass, fat percentage and their distribution. Used to assess obesity, low muscle mass (sarcopenia) and malnutrition, to follow treatment and training, and in children as total body less head (TBLH)."
+  ],
+  "pos": [
+   "المريض مستلقٍ على ظهره في منتصف الطاولة وجسمه مستقيم على امتداد الخط الناصف، وأعلى الرأس قريب من حافة منطقة المسح (نحو 3 سم). الذراعان إلى الجانبين وراحتا اليدين للأسفل مع فراغ نحو 2–3 سم بينهما وبين الجذع والفخذين دون ملامسة، والأصابع ممدودة. الساقان مستقيمتان ومتناظرتان، والقدمان مدارتان للداخل نحو 15–45° ومثبتتان بحزام عند الكاحلين. يُستعمل فاصل إسفنجي بين الذراعين والجذع إن لزم.",
+   "Patient supine in the centre of the table with the body straight along the midline and the top of the head close to the edge of the scan field (about 3 cm). Arms at the sides with palms down and a gap of about 2–3 cm between them and the trunk and thighs, not touching, fingers extended. Legs straight and symmetrical, feet rotated inward about 15–45° and held with a strap at the ankles. A foam spacer is used between the arms and trunk if needed."
+  ],
+  "crt": [
+   "يبدأ المسح من أعلى الرأس وينتهي بأطراف القدمين، وتتحرك ذراع الماسح على طول الطاولة. يُحدَّد المركز على الخط الناصف عند منتصف الجسم تقريباً، ويجب أن يقع الجسم كله داخل المجال عرضاً وطولاً.",
+   "The scan starts at the top of the head and ends at the toes while the scanner arm moves along the table. The centre is on the midline at about mid-body, and the whole body must lie inside the field in width and length."
+  ],
+  "br": [
+   "تنفس هادئ طبيعي والثبات التام طوال المسح لأن زمنه أطول (دقائق). لا يتكلم المريض ولا يحرك يديه أو قدميه.",
+   "Quiet normal breathing and complete stillness throughout, since the scan takes minutes. The patient must not talk or move the hands or feet."
+  ],
+  "tips": [
+   "للمتابعة أعد المسح بالجهاز نفسه وبالوضعية نفسها وبالحالة نفسها (صيام قصير، دون تمرين شاق قبله بـ 12–24 ساعة، ترطيب مماثل). إن زاد عرض المريض عن منطقة المسح اتبع طريقة الشركة، مثل مسح نصف الجسم، وراجع حدّ وزن الطاولة.",
+   "For follow-up repeat on the same scanner, in the same position and the same state (short fast, no strenuous exercise for 12–24 hours before, similar hydration). If the patient is wider than the scan area follow the manufacturer’s method, such as a half-body scan, and check the table weight limit."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر والأطراف الملامسة للطاولة ويخرج من السطح الأمامي نحو الكاشف، ويمسح المصدر والكاشف الجسم من الرأس إلى القدمين.",
+   "The beam enters through the back and limbs resting on the table and exits the anterior surface toward the detector, with source and detector scanning the body from head to toe."
+  ],
+  "prep": [
+   [
+    "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+    "No calcium supplements for at least 24 hours."
+   ],
+   [
+    "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+    "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+   ],
+   [
+    "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+    "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+   ],
+   [
+    "الحمل: لا يُجرى الفحص عند وجوده أو الاشتباه به إلا بقرار الطبيب.",
+    "Pregnancy: do not scan if present or suspected unless the physician decides otherwise."
+   ],
+   [
+    "للمتابعة: الحالة نفسها في كل مرة، صيام قصير ودون تمرين شاق قبل 12–24 ساعة وترطيب طبيعي.",
+    "For follow-up: the same state each time, a short fast, no strenuous exercise for 12–24 hours and normal hydration."
+   ]
+  ],
+  "report": [
+   [
+    "العظام: كثافة وكتلة العظم للجسم كله (TBMD, TBMC) ولدى الأطفال TBLH. لا يُشخَّص نقص كثافة البالغين بالجسم كله، بل بالعمود والورك والساعد.",
+    "Bone: total body bone density and content (TBMD, TBMC), and TBLH in children. Adult osteoporosis is not diagnosed from the whole body but from the spine, hip or forearm."
+   ],
+   [
+    "تركيب الجسم: كتلة الدهون ونسبة الدهون والكتلة الخالية من الدهون، مع توزيع إقليمي للذراعين والساقين والجذع ونسبة Android/Gynoid.",
+    "Body composition: fat mass, fat percentage and lean mass, with regional values for the arms, legs and trunk and the android/gynoid ratio."
+   ],
+   [
+    "الدهن الحشوي (VAT) تقدير تتيحه بعض الأجهزة فقط، وتختلف طرق حسابه بين الشركات.",
+    "Visceral fat (VAT) is an estimate offered only by some scanners and its calculation differs between manufacturers."
+   ],
+   [
+    "لتقييم قلة العضلات تُحسب الكتلة الخالية من الدهون للأطراف (ALM) وتُقسم على مربع الطول (ALMI)، وغالباً أقل من 7.0 كغ/م² للرجال و5.5 للنساء حسب تعريف EWGSOP2، وراجع مرجع مركزك.",
+    "For low muscle mass the appendicular lean mass (ALM) is divided by height squared (ALMI), commonly below 7.0 kg/m² in men and 5.5 in women under the EWGSOP2 definition; check your centre’s reference."
+   ]
+  ],
+  "crit": [
+   [
+    "الجسم كله داخل المجال من أعلى الرأس حتى أطراف القدمين واليدين.",
+    "The whole body lies inside the field from the top of the head to the toes and hands."
+   ],
+   [
+    "الجسم مستقيم ومتناظر، والذراعان منفصلتان عن الجذع والفخذين دون ملامسة.",
+    "The body is straight and symmetrical with the arms separated from the trunk and thighs without touching."
+   ],
+   [
+    "القدمان مدارتان ومثبتتان والرأس غير مائل.",
+    "The feet are rotated and secured and the head is not tilted."
+   ],
+   [
+    "لا أجسام معدنية أو طيات ملابس أو إكسسوارات في المجال، ولا حركة.",
+    "No metal, clothing folds or accessories in the field, and no motion."
+   ]
+  ],
+  "err": [
+   [
+    "ملامسة الذراعين للجذع فتتداخل مناطق التحليل ويضطرب حساب الذراعين والجذع.",
+    "Arms touching the trunk, so the analysis regions overlap and arm and trunk values are disturbed."
+   ],
+   [
+    "الجسم مائل أو غير متناظر أو خارج الخط الناصف.",
+    "A tilted or asymmetrical body, or off the midline."
+   ],
+   [
+    "جزء من الرأس أو القدمين خارج المجال أو الجسم أعرض من منطقة المسح.",
+    "Part of the head or feet outside the field, or a body wider than the scan area."
+   ],
+   [
+    "اختلاف حالة الترطيب أو الأكل أو التمرين بين فحصين فيتغير قياس الكتلة الخالية من الدهون.",
+    "A different hydration, eating or exercise state between scans, which changes the lean mass reading."
+   ]
+  ],
+  "exp": {
+   "kv": [
+    "حسب الشركة: تبديل ≈ 100/140 kVp أو ≈ 76 kVp مع مرشّح K-edge",
+    "Vendor dependent: ≈ 100/140 kVp switching or ≈ 76 kVp with a K-edge filter"
+   ],
+   "mas": [
+    "≈ 3–13 دقيقة حسب الجهاز ووضع المسح",
+    "≈ 3–13 minutes depending on the scanner and scan mode"
+   ],
+   "ex": [
+    "≈ 2–10 µSv حسب الجهاز، جرعة ضئيلة",
+    "≈ 2–10 µSv depending on the scanner, a very small dose"
+   ],
+   "grid": [
+    "مسح مروحي للجسم كله من الرأس إلى القدمين، بنموذج ثلاثي المكونات: عظم ودهون وكتلة خالية من الدهون",
+    "A fan-beam scan of the whole body from head to toe using a three-compartment model: bone, fat and lean mass"
+   ],
+   "aec": [
+    "معايرة يومية بالفانتوم قبل المرضى، ثم تحليل ROI وحساب T-score وZ-score",
+    "Daily phantom calibration before patients, then ROI analysis with T-score and Z-score"
+   ]
+  },
+  "steps": [
+   [
+    "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+    "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+    "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس، واطلب خلع المعادن والإكسسوارات وارتداء ثوب خفيف.",
+    "Measure height and weight accurately, enter age and sex, and ask the patient to remove metal and accessories and wear a light gown."
+   ],
+   [
+    "ضع المريض في منتصف الطاولة وأعلى رأسه عند بداية المجال، وعدّل الجسم على الخط الناصف.",
+    "Place the patient in the centre of the table with the head at the start of the field and align the body on the midline."
+   ],
+   [
+    "أبعد الذراعين عن الجذع بنحو 2–3 سم ودوّر القدمين للداخل وثبّتهما بحزام عند الكاحلين.",
+    "Separate the arms from the trunk by about 2–3 cm, rotate the feet inward and strap the ankles."
+   ],
+   [
+    "ابدأ المسح وراقب المريض، ثم راجع الصورة لتغطية الجسم كاملاً قبل التحليل.",
+    "Start the scan and watch the patient, then review the image for whole-body coverage before analysis."
+   ],
+   [
+    "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+    "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+   ]
+  ]
+ },
+ {
+  "mod": "dxa",
+  "type": "dxa",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 0.75,
+  "det": [
+   0.2,
+   0.3,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": false,
+  "id": "dxa-peds-spine",
+  "name": [
+   "الأطفال: العمود القطني",
+   "Paediatric lumbar spine"
+  ],
+  "region": [
+   "الكثافة العظمية",
+   "Bone densitometry"
+  ],
+  "cr": {
+   "s": "^Vertebra L(2|3)$",
+   "at": "center"
+  },
+  "targets": [
+   "^Vertebra L[1-4]$"
+  ],
+  "dxa": {
+   "area": [
+    0.12,
+    0.16
+   ]
+  },
+  "bt": [
+   "من الخلف إلى الأمام (من تحت الطاولة نحو الكاشف)",
+   "Posterior to anterior (from under the table up to the detector)"
+  ],
+  "ind": [
+   "تقييم كثافة العظام لدى الأطفال والمراهقين المعرّضين لانخفاضها: كسور بسيطة متكررة، أو أمراض مزمنة (التليف الكيسي، التهاب الأمعاء، الشلل الدماغي، التهاب المفاصل)، أو علاج طويل بالكورتيزون أو مضادات الصرع. العمود القطني والجسم كله دون الرأس هما الموقعان المفضلان.",
+   "Assesses bone density in children and adolescents at risk of low density: repeated low-trauma fractures, chronic diseases (cystic fibrosis, bowel disease, cerebral palsy, arthritis), or long-term glucocorticoid or anticonvulsant treatment. The lumbar spine and total body less head are the preferred sites."
+  ],
+  "pos": [
+   "كما في الكبار: يستلقي الطفل على ظهره في منتصف الطاولة وتُرفع ساقاه على كتلة صغيرة بحيث ينثني الوركان والركبتان نحو 90° لتسطيح التقعّر القطني. الذراعان إلى الجانبين أو على الصدر، والحوض والكتفان بلا دوران. يمكن لولي الأمر البقاء قرب رأس الطفل ويُلهى بمقطع فيديو أو لعبة ليبقى ساكناً.",
+   "As for adults: the child lies supine in the centre of the table with the legs on a small block so the hips and knees flex to about 90° to flatten the lumbar lordosis. Arms at the sides or on the chest, pelvis and shoulders without rotation. The guardian may stay near the head and the child is distracted with a video or toy to keep still."
+  ],
+  "crt": [
+   "يُسقَط الليزر على الخط الناصف عند مستوى L2–L3 تقريباً، ويُختار وضع الأطفال في الجهاز ومنطقة مسح أصغر. يظهر L1–L4 كاملة مع الضلع الثاني عشر والعرف الحرقفي.",
+   "The laser is placed on the midline at about L2–L3, with the paediatric mode and a smaller scan area selected on the system. L1–L4 are fully shown with the 12th rib and the iliac crest."
+  ],
+  "br": [
+   "تنفس هادئ طبيعي والثبات التام. زمن المسح قصير (ثوانٍ)، ويمكن إعادته إن تحرك الطفل لأن الجرعة ضئيلة.",
+   "Quiet normal breathing and stillness. The scan time is short (seconds) and it can be repeated if the child moves because the dose is very low."
+  ],
+  "tips": [
+   "لا يُستعمل T-score للأطفال بل Z-score. لدى الأطفال القصار أو الطوال يُصحَّح بحسب الطول (Height Z-score) أو بكثافة العظم الظاهرية (BMAD) حتى لا يُخطأ في التقدير. الورك غير مفضل في الأطفال النامين لتغيّر معالمه بسرعة.",
+   "Do not use the T-score in children; use the Z-score. In short or tall children adjust for height (height Z-score) or use bone mineral apparent density (BMAD) to avoid misjudgement. The hip is not preferred in growing children because its landmarks change quickly."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر الملامس للطاولة ويخرج من جلد البطن نحو الكاشف، فيمر بالفقرات والنسج الرخوة أمامها.",
+   "The beam enters through the back on the table and exits the abdominal skin toward the detector, crossing the vertebrae and the soft tissue in front of them."
+  ],
+  "prep": [
+   [
+    "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+    "No calcium supplements for at least 24 hours."
+   ],
+   [
+    "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+    "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+   ],
+   [
+    "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+    "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+   ],
+   [
+    "المراهقات: الحمل يُستفسر عنه حسب سياسة المركز.",
+    "Adolescent girls: ask about pregnancy according to the centre’s policy."
+   ],
+   [
+    "سجّل الطول والوزن والتاريخ المرضي والأدوية (كالكورتيزون ومضادات الصرع) ومرحلة البلوغ، ويُحضر ولي الأمر مخطط النمو إن وُجد.",
+    "Record height, weight, medical history, drugs (such as glucocorticoids and anticonvulsants) and pubertal stage; the guardian brings the growth chart if available."
+   ],
+   [
+    "اشرح الفحص للطفل بلغة بسيطة وأرِه الجهاز، ويمكن لولي الأمر البقاء قربه.",
+    "Explain the scan to the child in simple words, show the machine, and the guardian may stay beside the child."
+   ]
+  ],
+  "report": [
+   [
+    "يُقرأ كثافة العظم (BMD أو BMC) بـ Z-score مقابل أطفال بنفس العمر والجنس والعرق.",
+    "Bone density (BMD or BMC) is read as a Z-score against children of the same age, sex and ethnicity."
+   ],
+   [
+    "لا يُقال «هشاشة» بقياس الكثافة وحده: يُشخَّص عند كسر فقري انضغاطي دون سبب موضعي أو صدمة شديدة، أو Z-score ≤ −2.0 مع كسور عظام طويلة ذات دلالة سريرية.",
+    "Osteoporosis is not diagnosed from density alone: it requires a vertebral compression fracture without local disease or high-energy trauma, or a Z-score ≤ −2.0 with clinically significant long-bone fractures."
+   ],
+   [
+    "يُستعمل مصطلح «كثافة أو كتلة عظم منخفضة بالنسبة للعمر» عند Z-score ≤ −2.0 دون كسور.",
+    "The term low bone mineral density or content for chronological age is used when the Z-score is ≤ −2.0 without fractures."
+   ]
+  ],
+  "crit": [
+   [
+    "العمود في منتصف الصورة ومستقيم وL1–L4 ظاهرة بوضوح مع الفراغات بين الفقرات.",
+    "The spine is centred and straight, L1–L4 are clearly shown with the intervertebral spaces."
+   ],
+   [
+    "لا دوران ولا حركة، والفقرات بلا أجسام معدنية أو أقراص.",
+    "No rotation or motion, and the vertebrae are free of metal or tablets."
+   ],
+   [
+    "أُدخل تاريخ الميلاد والجنس والطول والوزن بدقة ليُحسب Z-score صحيح.",
+    "Date of birth, sex, height and weight were entered accurately so the Z-score is correct."
+   ],
+   [
+    "اختيار قاعدة بيانات مرجعية للأطفال تناسب الجنس والعمر.",
+    "A paediatric reference database matching sex and age was selected."
+   ]
+  ],
+  "err": [
+   [
+    "إدخال عمر أو جنس أو طول خاطئ فيتغير Z-score تغيّراً كبيراً.",
+    "Entering a wrong age, sex or height, which changes the Z-score greatly."
+   ],
+   [
+    "تسمية الفقرات خطأً بسبب تغيّر عدد الفقرات أو الأضلاع.",
+    "Mislabelling vertebrae because of variation in the number of vertebrae or ribs."
+   ],
+   [
+    "حركة الطفل أو دوران الحوض.",
+    "Child movement or pelvic rotation."
+   ],
+   [
+    "استعمال T-score للأطفال بدل Z-score.",
+    "Using the T-score for children instead of the Z-score."
+   ]
+  ],
+  "exp": {
+   "kv": [
+    "حسب الشركة: تبديل ≈ 100/140 kVp أو ≈ 76 kVp مع مرشّح K-edge",
+    "Vendor dependent: ≈ 100/140 kVp switching or ≈ 76 kVp with a K-edge filter"
+   ],
+   "mas": [
+    "≈ 5–30 ث (وضع الأطفال)",
+    "≈ 5–30 s (paediatric mode)"
+   ],
+   "ex": [
+    "≈ 1–10 µSv حسب الجهاز، أقل من الإشعاع الطبيعي ليوم واحد تقريباً",
+    "≈ 1–10 µSv depending on the scanner, roughly less than one day of natural background"
+   ],
+   "grid": [
+    "مسح خطي بحزمة مروحية (fan-beam) أو قلمية (pencil-beam) حسب الجهاز",
+    "Fan-beam or pencil-beam scanning depending on the scanner"
+   ],
+   "aec": [
+    "معايرة يومية بالفانتوم قبل المرضى، ثم تحليل ROI وحساب T-score وZ-score",
+    "Daily phantom calibration before patients, then ROI analysis with T-score and Z-score"
+   ]
+  },
+  "steps": [
+   [
+    "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+    "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+    "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+   ],
+   [
+    "اشرح للطفل الفحص وأرِه الجهاز، وقِس الطول والوزن وسجّل مرحلة البلوغ.",
+    "Explain the scan to the child and show the machine; measure height and weight and record the pubertal stage."
+   ],
+   [
+    "ضع الطفل على الطاولة وساقاه على الكتلة وعدّل الحوض دون دوران.",
+    "Place the child on the table with the legs on the block and level the pelvis without rotation."
+   ],
+   [
+    "اختر وضع الأطفال وقاعدة بيانات الأطفال وأدخل تاريخ الميلاد والجنس.",
+    "Select the paediatric mode and database and enter the date of birth and sex."
+   ],
+   [
+    "أبقِ الطفل ساكناً بمقطع فيديو وابدأ المسح، وأعد المسح إن تحرك.",
+    "Keep the child still with a video and start the scan; repeat if the child moves."
+   ],
+   [
+    "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+    "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+   ]
+  ]
+ },
+ {
+  "mod": "dxa",
+  "type": "dxa",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 0.75,
+  "det": [
+   0.2,
+   0.3,
+   "portrait"
+  ],
+  "dist": 3.0,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": false,
+  "id": "dxa-peds-tblh",
+  "name": [
+   "الأطفال: الجسم كله دون الرأس (TBLH)",
+   "Paediatric total body less head (TBLH)"
+  ],
+  "region": [
+   "الكثافة العظمية",
+   "Bone densitometry"
+  ],
+  "cr": {
+   "s": "^Femur$",
+   "at": "top",
+   "dy": 0.0
+  },
+  "targets": [],
+  "dxa": {
+   "area": [
+    0.5,
+    1.5
+   ]
+  },
+  "bt": [
+   "من الخلف إلى الأمام (من تحت الطاولة نحو الكاشف)",
+   "Posterior to anterior (from under the table up to the detector)"
+  ],
+  "ind": [
+   "الموقع المفضل لقياس كثافة العظام لدى الأطفال لأنه لا يتأثر بالجمجمة التي تشكّل جزءاً كبيراً من كتلة عظام الجسم عند الصغار، ويعطي في الوقت نفسه تركيب الجسم (دهون وكتلة خالية من الدهون). يفيد في الأمراض المزمنة والعلاج بالكورتيزون والتغذية.",
+   "The preferred site for bone density in children because it is not affected by the skull, which makes up a large part of total body bone mass in young children, and it also gives body composition (fat and lean mass). Useful in chronic disease, glucocorticoid treatment and nutritional assessment."
+  ],
+  "pos": [
+   "يستلقي الطفل على ظهره في منتصف الطاولة وجسمه مستقيم على الخط الناصف، والرأس عند بداية منطقة المسح. الذراعان إلى الجانبين وراحتا اليدين للأسفل مع فراغ نحو 2 سم عن الجذع والفخذين. الساقان مستقيمتان والقدمان مدارتان قليلاً للداخل ومثبتتان بحزام عند الكاحلين، وتُستعمل وسائد مساعدة للأطفال الصغار.",
+   "The child lies supine in the centre of the table with the body straight on the midline and the head at the start of the scan area. Arms at the sides, palms down, with about a 2 cm gap from the trunk and thighs. Legs straight and the feet rotated slightly inward and strapped at the ankles; supporting pads are used for small children."
+  ],
+  "crt": [
+   "يمسح الجهاز الجسم من الرأس إلى القدمين، ثم يُستثنى الرأس في التحليل (TBLH). يجب أن يقع الجسم كله داخل المجال، ويُختار وضع الأطفال بحجم الجسم.",
+   "The scanner covers the body from head to toe and the head is then excluded in the analysis (TBLH). The whole body must lie inside the field and the paediatric mode matching body size is chosen."
+  ],
+  "br": [
+   "تنفس هادئ طبيعي والثبات التام لمدة دقائق. يُلهى الطفل بفيديو أو موسيقى، ويمكن لولي الأمر البقاء قربه. لا يُستعمل التخدير عادةً.",
+   "Quiet normal breathing and stillness for a few minutes. The child is distracted with a video or music and the guardian may stay close. Sedation is not normally used."
+  ],
+  "tips": [
+   "يُصحَّح كتلة عظم TBLH بحسب الطول (Height Z-score). للرضّع والأطفال الصغار جداً برنامج وتقنية خاصان، فاتبع تعليمات الشركة. إن تحرك الطفل أعد المسح لأن الجرعة ضئيلة. يعرض المجسم هنا جسم بالغ للتوضيح فقط.",
+   "TBLH bone mass is adjusted for height (height Z-score). Infants and very young children need a dedicated programme and technique, so follow the manufacturer’s instructions. If the child moves, repeat the scan because the dose is very small. The model here shows an adult body for illustration only."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر والأطراف الملامسة للطاولة ويخرج من السطح الأمامي نحو الكاشف، ويمسح المصدر والكاشف الجسم من الرأس إلى القدمين.",
+   "The beam enters through the back and limbs on the table and exits the anterior surface toward the detector, with source and detector scanning the body from head to toe."
+  ],
+  "prep": [
+   [
+    "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+    "No calcium supplements for at least 24 hours."
+   ],
+   [
+    "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+    "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+   ],
+   [
+    "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+    "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+   ],
+   [
+    "المراهقات: الحمل يُستفسر عنه حسب سياسة المركز.",
+    "Adolescent girls: ask about pregnancy according to the centre’s policy."
+   ],
+   [
+    "سجّل الطول والوزن والتاريخ المرضي والأدوية (كالكورتيزون ومضادات الصرع) ومرحلة البلوغ، ويُحضر ولي الأمر مخطط النمو إن وُجد.",
+    "Record height, weight, medical history, drugs (such as glucocorticoids and anticonvulsants) and pubertal stage; the guardian brings the growth chart if available."
+   ],
+   [
+    "اشرح الفحص للطفل بلغة بسيطة وأرِه الجهاز، ويمكن لولي الأمر البقاء قربه.",
+    "Explain the scan to the child in simple words, show the machine, and the guardian may stay beside the child."
+   ]
+  ],
+  "report": [
+   [
+    "الكثافة والكتلة العظمية للجسم دون الرأس (TBLH BMD وBMC) بـ Z-score مقابل أطفال بنفس العمر والجنس والعرق مع تصحيح الطول.",
+    "TBLH bone density and content as Z-scores against children of the same age, sex and ethnicity with height adjustment."
+   ],
+   [
+    "تركيب الجسم: مؤشر كتلة الدهون ومؤشر الكتلة الخالية من الدهون بالنسبة للطول، لتقييم النمو والتغذية.",
+    "Body composition: fat mass index and lean mass index relative to height, to assess growth and nutrition."
+   ],
+   [
+    "يُفسَّر مع الكسور السابقة والنمو والبلوغ، ولا يُكتفى بالرقم وحده.",
+    "Interpreted together with previous fractures, growth and puberty, not from the number alone."
+   ]
+  ],
+  "crit": [
+   [
+    "الجسم كله داخل المجال والرأس ظاهر ليُستثنى في التحليل.",
+    "The whole body is inside the field and the head is shown so it can be excluded in the analysis."
+   ],
+   [
+    "الجسم متناظر والذراعان منفصلتان عن الجذع دون ملامسة.",
+    "The body is symmetrical and the arms separate from the trunk without touching."
+   ],
+   [
+    "لا حركة ولا أجسام معدنية أو ملابس بها معدن.",
+    "No motion and no metal objects or clothing with metal."
+   ],
+   [
+    "أُدخل العمر والجنس والطول والوزن بدقة.",
+    "Age, sex, height and weight were entered accurately."
+   ]
+  ],
+  "err": [
+   [
+    "حركة الطفل أثناء المسح فتتشوش الصورة وتتغير القياسات.",
+    "Child movement during the scan blurring the image and changing the measurements."
+   ],
+   [
+    "ملامسة الذراعين للجذع أو الساقين لبعضهما.",
+    "Arms touching the trunk or the legs touching each other."
+   ],
+   [
+    "جزء من الجسم خارج المجال أو اختيار وضع مسح لا يناسب حجم الطفل.",
+    "Part of the body outside the field or a scan mode that does not suit the child’s size."
+   ],
+   [
+    "استعمال T-score أو مرجع للبالغين.",
+    "Using a T-score or an adult reference."
+   ]
+  ],
+  "exp": {
+   "kv": [
+    "حسب الشركة: تبديل ≈ 100/140 kVp أو ≈ 76 kVp مع مرشّح K-edge",
+    "Vendor dependent: ≈ 100/140 kVp switching or ≈ 76 kVp with a K-edge filter"
+   ],
+   "mas": [
+    "≈ 1–4 دقائق (وضع الأطفال السريع)",
+    "≈ 1–4 minutes (fast paediatric mode)"
+   ],
+   "ex": [
+    "≈ 1–10 µSv حسب الجهاز، جرعة ضئيلة",
+    "≈ 1–10 µSv depending on the scanner, a very small dose"
+   ],
+   "grid": [
+    "مسح مروحي للجسم كله ثم استثناء الرأس في التحليل (TBLH)",
+    "A fan-beam scan of the whole body, then the head is excluded in the analysis (TBLH)"
+   ],
+   "aec": [
+    "معايرة يومية بالفانتوم قبل المرضى، ثم تحليل ROI وحساب T-score وZ-score",
+    "Daily phantom calibration before patients, then ROI analysis with T-score and Z-score"
+   ]
+  },
+  "steps": [
+   [
+    "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+    "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+    "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+   ],
+   [
+    "اشرح الفحص للطفل بلغة بسيطة وأرِه الجهاز، وقِس الطول والوزن بدقة.",
+    "Explain the scan to the child in simple words, show the machine and measure height and weight accurately."
+   ],
+   [
+    "اطلب خلع المعادن وإبقاء ملابس خفيفة، ثم ضع الطفل في منتصف الطاولة والرأس عند بداية المجال.",
+    "Remove metal and keep light clothing, then place the child in the centre of the table with the head at the start of the field."
+   ],
+   [
+    "أبعد الذراعين عن الجذع وثبّت القدمين بحزام وألهِ الطفل بفيديو.",
+    "Separate the arms from the trunk, strap the feet and distract the child with a video."
+   ],
+   [
+    "ابدأ المسح وراقب حركة الطفل، وبعد انتهائه تحقق من تغطية الجسم قبل التحليل.",
+    "Start the scan and watch for movement, then check body coverage before analysis."
+   ],
+   [
+    "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+    "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+   ]
+  ]
+ },
+ {
+  "mod": "dxa",
+  "type": "dxa",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 0.75,
+  "det": [
+   0.2,
+   0.3,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": true,
+  "id": "dxa-periprosthetic",
+  "name": [
+   "حول المفصل الصناعي (Gruen)",
+   "Periprosthetic hip (Gruen zones)"
+  ],
+  "region": [
+   "الكثافة العظمية",
+   "Bone densitometry"
+  ],
+  "cr": {
+   "s": "^Femur$",
+   "at": "top",
+   "dy": -0.1
+  },
+  "targets": [
+   "^Femur$"
+  ],
+  "dxa": {
+   "area": [
+    0.16,
+    0.28
+   ]
+  },
+  "bt": [
+   "من الخلف إلى الأمام (من تحت الطاولة نحو الكاشف)",
+   "Posterior to anterior (from under the table up to the detector)"
+  ],
+  "ind": [
+   "متابعة فقدان العظم حول ساق مفصل الورك الصناعي (Stress shielding) وثبات المفصل، وتقييم تأثير العلاج أو نوع التصميم. يُقارن كل فحص بفحص أساسي يُجرى بعد الجراحة بأسابيع قليلة.",
+   "Monitors bone loss around the stem of a hip prosthesis (stress shielding) and implant stability, and assesses the effect of treatment or implant design. Each scan is compared with a baseline scan done a few weeks after surgery."
+  ],
+  "pos": [
+   "يستلقي المريض على ظهره في منتصف الطاولة والساقان ممدودتان. تُوضع الساق المفحوصة بدوران محايد (الرضفة للأعلى) أو بتدوير داخلي خفيف نحو 15° وتُثبَّت بجهاز التثبيت، ويجب تطبيق الوضعية نفسها تماماً في كل متابعة. الحوض مستوٍ دون دوران، والساق الأخرى مبتعدة قليلاً.",
+   "The patient lies supine in the centre of the table with the legs extended. The scanned leg is placed in neutral rotation (patella up) or about 15° of slight internal rotation and held with the positioning device; the exact same position must be used at every follow-up. The pelvis is level without rotation and the other leg slightly apart."
+  ],
+  "crt": [
+   "يُسقَط الليزر على محور الفخذ عند مستوى الساق الصناعية. يغطي المسح الساق كلها مع نحو 2–3 سم تحت طرفها السفلي، ويُختار برنامج المفاصل الصناعية في الجهاز (Orthopaedic Hip).",
+   "The laser is placed on the femoral axis at the level of the stem. The scan covers the whole stem with about 2–3 cm beyond its tip, using the orthopaedic hip software on the system."
+  ],
+  "br": [
+   "تنفس هادئ طبيعي والثبات التام، ويُثبَّت القدم بالجهاز حتى لا يتغير الدوران أثناء المسح.",
+   "Quiet normal breathing and complete stillness; the foot is held by the device so the rotation does not change during the scan."
+  ],
+  "tips": [
+   "الدقة أقل من فحوص الورك العادية بسبب المعدن، لذلك يُعتمد على الاتجاه والنسبة المئوية للتغير مقارنة بالفحص الأساسي. لتشخيص الهشاشة استعمل العمود القطني أو الورك المقابل أو الساعد، لا الورك المصاب بالمفصل.",
+   "Precision is lower than for routine hip scans because of the metal, so the trend and percentage change against the baseline scan are used. To diagnose osteoporosis use the lumbar spine, the opposite hip or the forearm, not the operated hip."
+  ],
+  "inout": [
+   "يدخل الشعاع من الألية والفخذ الخلفي الملامس للطاولة ويخرج من الفخذ الأمامي نحو الكاشف، فيمر بالمعدن الصناعي والعظم المحيط به.",
+   "The beam enters through the buttock and posterior thigh on the table and exits the anterior thigh toward the detector, crossing the metal implant and the surrounding bone."
+  ],
+  "prep": [
+   [
+    "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+    "No calcium supplements for at least 24 hours."
+   ],
+   [
+    "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+    "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+   ],
+   [
+    "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+    "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+   ],
+   [
+    "الحمل: لا يُجرى الفحص عند وجوده أو الاشتباه به إلا بقرار الطبيب.",
+    "Pregnancy: do not scan if present or suspected unless the physician decides otherwise."
+   ],
+   [
+    "أحضر تقرير الجراحة ونوع المفصل وتاريخه والفحص الأساسي السابق.",
+    "Bring the operation note, implant type and date, and the previous baseline scan."
+   ]
+  ],
+  "report": [
+   [
+    "مناطق Gruen السبع: 1 جانبية علوية (المدور الكبير)، 2 جانبية وسطى، 3 جانبية سفلية، 4 أسفل طرف الساق، 5 إنسية سفلية، 6 إنسية وسطى، 7 إنسية علوية (المدور الصغير).",
+    "The seven Gruen zones: 1 upper lateral (greater trochanter), 2 mid lateral, 3 lower lateral, 4 below the stem tip, 5 lower medial, 6 mid medial, 7 upper medial (lesser trochanter)."
+   ],
+   [
+    "يُحسب التغير النسبي لكل منطقة مقارنة بالفحص الأساسي (بعد أسابيع من الجراحة)، وغالباً يكون الفقد أكبر في المنطقتين 1 و7 خلال السنة الأولى.",
+    "The percentage change of each zone is calculated against the baseline scan (taken weeks after surgery); loss is often greatest in zones 1 and 7 during the first year."
+   ],
+   [
+    "يُراعى أن الدقة محدودة، وتُفسَّر النتائج مع الجرّاح والصور الشعاعية العادية.",
+    "Precision is limited, and the results are interpreted with the surgeon and conventional radiographs."
+   ]
+  ],
+  "crit": [
+   [
+    "ساق الورك الصناعي كاملة داخل الصورة مع نحو 2–3 سم أسفل طرفها.",
+    "The whole stem is in the image with about 2–3 cm below its tip."
+   ],
+   [
+    "عظم الفخذ مستقيم وموازٍ لحافة الصورة وبالدوران نفسه في كل فحص.",
+    "The femur is straight and parallel to the image edge with the same rotation at every scan."
+   ],
+   [
+    "مناطق Gruen السبع في أماكنها نفسها المسجلة في الفحص الأساسي.",
+    "The seven Gruen zones sit in the same places recorded at the baseline scan."
+   ],
+   [
+    "لا أجسام معدنية أخرى فوق المنطقة سوى المفصل الصناعي.",
+    "No metal other than the prosthesis over the region."
+   ]
+  ],
+  "err": [
+   [
+    "اختلاف الدوران بين الفحوص فتتغير صورة العظم حول الساق ويظهر فرق كاذب.",
+    "A different rotation between scans, changing the bone image around the stem and giving a false difference."
+   ],
+   [
+    "وضع مناطق Gruen بشكل مختلف عن الفحص الأساسي.",
+    "Placing the Gruen zones differently from the baseline scan."
+   ],
+   [
+    "عدم استعمال برنامج المفاصل الصناعية فيتأثر الحساب بالمعدن.",
+    "Not using the orthopaedic software, so the calculation is distorted by the metal."
+   ],
+   [
+    "الاعتماد على هذا الفحص لتشخيص الهشاشة وهو غير صالح لذلك.",
+    "Using this scan to diagnose osteoporosis, for which it is not valid."
+   ]
+  ],
+  "exp": {
+   "kv": [
+    "حسب الشركة: تبديل ≈ 100/140 kVp أو ≈ 76 kVp مع مرشّح K-edge",
+    "Vendor dependent: ≈ 100/140 kVp switching or ≈ 76 kVp with a K-edge filter"
+   ],
+   "mas": [
+    "≈ 20–60 ث (برنامج المفاصل الصناعية)",
+    "≈ 20–60 s (orthopaedic software)"
+   ],
+   "ex": [
+    "≈ 1–40 µSv حسب الجهاز ووضع المسح، أي أقل من بضعة أيام من الإشعاع الطبيعي",
+    "≈ 1–40 µSv depending on scanner and mode, i.e. less than a few days of natural background"
+   ],
+   "grid": [
+    "مسح خطي بحزمة مروحية (fan-beam) أو قلمية (pencil-beam) حسب الجهاز",
+    "Fan-beam or pencil-beam scanning depending on the scanner"
+   ],
+   "aec": [
+    "معايرة يومية بالفانتوم، وبرنامج المفاصل الصناعية لتعويض المعدن ثم تحليل مناطق Gruen",
+    "Daily phantom calibration, orthopaedic software to compensate for the metal, then Gruen zone analysis"
+   ]
+  },
+  "steps": [
+   [
+    "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+    "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+   ],
+   [
+    "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+    "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+   ],
+   [
+    "تحقق من تاريخ الجراحة ونوع المفصل ووجود فحص أساسي سابق للمقارنة.",
+    "Check the date of surgery, implant type and whether a baseline scan exists for comparison."
+   ],
+   [
+    "ضع المريض في منتصف الطاولة ودوّر الساق المفحوصة بالدوران نفسه المسجل في الفحص الأساسي وثبّتها.",
+    "Place the patient in the centre of the table and rotate the scanned leg to the same rotation recorded at baseline, then secure it."
+   ],
+   [
+    "اختر برنامج المفاصل الصناعية واضبط الليزر على الساق مع تغطية 2–3 سم تحت طرفها.",
+    "Select the orthopaedic software and set the laser on the stem, covering 2–3 cm below its tip."
+   ],
+   [
+    "ابدأ المسح وراجع استقامة العظم ثم ضع مناطق Gruen كما في الفحص الأساسي.",
+    "Start the scan, check bone alignment, then place the Gruen zones as at baseline."
+   ],
+   [
+    "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+    "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+   ]
+  ]
  }
 ]
