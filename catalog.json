@@ -7690,27 +7690,169 @@
     "الكثافة العظمية (DEXA)",
     "Bone densitometry (DEXA)"
    ],
-   "kids": [],
-   "coming": true,
-   "plan": [
-    [
-     "العمود القطني AP",
-     "Lumbar spine AP"
-    ],
-    [
-     "عنق الفخذ",
-     "Proximal femur"
-    ],
-    [
-     "الساعد",
-     "Forearm"
-    ],
-    [
-     "تقييم كسور الفقرات (VFA)",
-     "Vertebral fracture assessment"
-    ]
+   "kids": [
+    {
+     "name": [
+      "المواقع الأساسية",
+      "Core sites"
+     ],
+     "id": "dxa-core",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "العمود القطني AP (L1–L4)",
+        "Lumbar spine AP (L1–L4)"
+       ],
+       "d": [
+        "الموقع الأساسي لقياس الكثافة",
+        "Primary measurement site"
+       ],
+       "id": "dxa-lumbar-ap"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الورك (الفخذ القريب)",
+        "Proximal femur (hip)"
+       ],
+       "d": [
+        "عنق الفخذ والورك الكلي",
+        "Femoral neck and total hip"
+       ],
+       "id": "dxa-hip"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الفخذان معاً (Dual femur)",
+        "Dual femur (both hips)"
+       ],
+       "d": [
+        "مسح الوركين في المسحة نفسها",
+        "Both hips in one session"
+       ],
+       "id": "dxa-dual-femur"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الساعد (ثلث الكعبرة 33%)",
+        "Forearm (33% radius)"
+       ],
+       "d": [
+        "عند تعذر قياس الورك أو العمود",
+        "When hip or spine cannot be measured"
+       ],
+       "id": "dxa-forearm"
+      }
+     ]
+    },
+    {
+     "name": [
+      "تقييم الكسور",
+      "Fracture assessment"
+     ],
+     "id": "dxa-fracture",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "تقييم كسور الفقرات VFA (جانبي)",
+        "Vertebral fracture assessment (lateral)"
+       ],
+       "d": [
+        "صورة جانبية للعمود الصدري والقطني",
+        "Lateral thoracolumbar image"
+       ],
+       "id": "dxa-vfa"
+      },
+      {
+       "p": 1,
+       "name": [
+        "كامل عظم الفخذ (كسور غير نمطية)",
+        "Full-length femur (atypical fractures)"
+       ],
+       "d": [
+        "للمرضى على البيسفوسفونات طويل الأمد",
+        "For long-term bisphosphonate users"
+       ],
+       "id": "dxa-aff-femur"
+      }
+     ]
+    },
+    {
+     "name": [
+      "الجسم كله",
+      "Whole body"
+     ],
+     "id": "dxa-whole",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "الجسم كله وتركيب الجسم",
+        "Whole body and body composition"
+       ],
+       "d": [
+        "كثافة العظام والدهون والكتلة الخالية من الدهون",
+        "Bone density, fat and lean mass"
+       ],
+       "id": "dxa-whole-body"
+      }
+     ]
+    },
+    {
+     "name": [
+      "الأطفال والحالات الخاصة",
+      "Paediatric and special cases"
+     ],
+     "id": "dxa-special",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "الأطفال: العمود القطني",
+        "Paediatric lumbar spine"
+       ],
+       "d": [
+        "قياس الأطفال بمعايير Z-score",
+        "Paediatric scan with Z-scores"
+       ],
+       "id": "dxa-peds-spine"
+      },
+      {
+       "p": 1,
+       "name": [
+        "الأطفال: الجسم كله دون الرأس (TBLH)",
+        "Paediatric total body less head"
+       ],
+       "d": [
+        "الموقع المفضل للأطفال",
+        "Preferred paediatric site"
+       ],
+       "id": "dxa-peds-tblh"
+      },
+      {
+       "p": 1,
+       "name": [
+        "حول المفصل الصناعي (Gruen)",
+        "Periprosthetic (Gruen zones)"
+       ],
+       "d": [
+        "فقدان العظم حول الورك الصناعي",
+        "Bone loss around a hip prosthesis"
+       ],
+       "id": "dxa-periprosthetic"
+      }
+     ]
+    }
    ],
-   "id": "bone-densitometry-dexa"
+   "id": "bone-densitometry-dexa",
+   "d": [
+    "قياس كثافة العظام بالأشعة السينية ثنائية الطاقة: العمود الفقري والورك والساعد والجسم كله والأطفال.",
+    "Dual-energy X-ray absorptiometry: spine, hip, forearm, whole body and paediatric scans."
+   ]
   },
   {
    "name": [

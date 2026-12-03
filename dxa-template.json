@@ -1,0 +1,156 @@
+{
+ "mod": "dxa",
+ "type": "dxa",
+ "pose": "supine",
+ "beam": "PA",
+ "tilt": 0,
+ "sid": 0.75,
+ "det": [
+  0.2,
+  0.3,
+  "portrait"
+ ],
+ "dist": 2.2,
+ "layers": [
+  "skeleton"
+ ],
+ "limb": false,
+ "id": "dxa-new-position",
+ "name": [
+  "اسم الوضعية بالعربي",
+  "Position name in English"
+ ],
+ "region": [
+  "الكثافة العظمية",
+  "Bone densitometry"
+ ],
+ "cr": {
+  "s": "^Vertebra L3$",
+  "at": "center"
+ },
+ "targets": [
+  "^Vertebra L(1|2|3|4)$"
+ ],
+ "dxa": {
+  "area": [
+   0.15,
+   0.2
+  ]
+ },
+ "bt": [
+  "من الخلف إلى الأمام (من تحت الطاولة نحو الكاشف)",
+  "Posterior to anterior (from under the table up to the detector)"
+ ],
+ "ind": [
+  "الاستطباب بالعربي",
+  "Indications in English"
+ ],
+ "pos": [
+  "وضعية المريض بالعربي",
+  "Patient position in English"
+ ],
+ "crt": [
+  "التمركز ومنطقة المسح بالعربي",
+  "Centring and scan area in English"
+ ],
+ "br": [
+  "التنفس والثبات بالعربي",
+  "Breathing and stillness in English"
+ ],
+ "tips": [
+  "نصيحة بالعربي",
+  "Tip in English"
+ ],
+ "inout": [
+  "مسار الشعاع بالعربي",
+  "Beam path in English"
+ ],
+ "prep": [
+  [
+   "لا مكمّلات كالسيوم قبل الفحص بـ 24 ساعة على الأقل.",
+   "No calcium supplements for at least 24 hours."
+  ],
+  [
+   "تأجيل الفحص 7–14 يوماً بعد الباريوم أو الصبغة الفموية أو صبغة الـCT أو الطب النووي.",
+   "Postpone for 7–14 days after barium, oral contrast, CT contrast or a nuclear medicine study."
+  ],
+  [
+   "ملابس خفيفة بلا معادن (أزرار، سحابات، أحزمة) وإزالة أي جسم معدني في منطقة المسح.",
+   "Light clothing without metal (buttons, zips, belts) and remove any metal object in the scan area."
+  ],
+  [
+   "الحمل: لا يُجرى الفحص عند وجوده أو الاشتباه به إلا بقرار الطبيب.",
+   "Pregnancy: do not scan if present or suspected unless the physician decides otherwise."
+  ]
+ ],
+ "report": [
+  [
+   "نقطة تحليل 1 (ROI، T-score...)",
+   "Analysis point 1 (ROI, T-score...)"
+  ]
+ ],
+ "crit": [
+  [
+   "معيار قبول 1",
+   "Criterion 1"
+  ],
+  [
+   "معيار قبول 2",
+   "Criterion 2"
+  ]
+ ],
+ "err": [
+  [
+   "خطأ شائع 1",
+   "Common error 1"
+  ],
+  [
+   "خطأ شائع 2",
+   "Common error 2"
+  ]
+ ],
+ "exp": {
+  "kv": [
+   "حسب الشركة: تبديل ≈ 100/140 kVp أو ≈ 76 kVp مع مرشّح K-edge",
+   "Vendor dependent: ≈ 100/140 kVp switching or ≈ 76 kVp with a K-edge filter"
+  ],
+  "mas": [
+   "≈ 10–60 ث للعمود والورك (يختلف حسب الجهاز ووضع المسح)",
+   "≈ 10–60 s for spine and hip (varies with scanner and mode)"
+  ],
+  "ex": [
+   "≈ 1–40 µSv حسب الجهاز ووضع المسح، أي أقل من بضعة أيام من الإشعاع الطبيعي",
+   "≈ 1–40 µSv depending on scanner and mode, i.e. less than a few days of natural background"
+  ],
+  "grid": [
+   "مسح خطي بحزمة مروحية (fan-beam) أو قلمية (pencil-beam) حسب الجهاز",
+   "Fan-beam or pencil-beam scanning depending on the scanner"
+  ],
+  "aec": [
+   "معايرة يومية بالفانتوم قبل المرضى، ثم تحليل ROI وحساب T-score وZ-score",
+   "Daily phantom calibration before patients, then ROI analysis with T-score and Z-score"
+  ]
+ },
+ "steps": [
+  [
+   "تأكد من نجاح معايرة الفانتوم اليومية قبل أول مريض، ومن هوية المريض والطلب والفحوص السابقة.",
+   "Confirm the daily phantom calibration passed before the first patient, and check ID, request and previous scans."
+  ],
+  [
+   "قِس الطول والوزن بدقة وسجّل العمر والجنس في الجهاز، ثم راجع قائمة التحضير.",
+   "Measure height and weight accurately, enter age and sex in the system, then review the preparation list."
+  ],
+  [
+   "الخطوة 1",
+   "Step 1"
+  ],
+  [
+   "الخطوة 2",
+   "Step 2"
+  ],
+  [
+   "حلّل ROI وتحقق من الفقرات أو المناطق المستبعدة، وأعد المسح عند خطأ التمركز، ثم احفظ الصور.",
+   "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
+  ]
+ ]
+}
