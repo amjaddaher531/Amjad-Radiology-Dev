@@ -1,0 +1,77 @@
+{
+ "id": "dxa-new-position",
+ "name": [
+  "اسم الوضعية بالعربي",
+  "Position name in English"
+ ],
+ "limb": false,
+ "cr": "^Vertebra L3$",
+ "targets": [
+  "^Vertebra L(1|2|3|4)$"
+ ],
+ "area": [
+  0.15,
+  0.2
+ ],
+ "ind": [
+  "الاستطباب بالعربي",
+  "Indications in English"
+ ],
+ "pos": [
+  "وضعية المريض بالعربي",
+  "Patient position in English"
+ ],
+ "crt": [
+  "التمركز ومنطقة المسح بالعربي",
+  "Centring and scan area in English"
+ ],
+ "br": [
+  "التنفس والثبات بالعربي",
+  "Breathing and stillness in English"
+ ],
+ "inout": [
+  "مسار الشعاع بالعربي",
+  "Beam path in English"
+ ],
+ "crit": [
+  [
+   "معيار قبول 1",
+   "Criterion 1"
+  ],
+  [
+   "معيار قبول 2",
+   "Criterion 2"
+  ]
+ ],
+ "err": [
+  [
+   "خطأ شائع 1",
+   "Common error 1"
+  ],
+  [
+   "خطأ شائع 2",
+   "Common error 2"
+  ]
+ ],
+ "tips": [
+  "نصيحة بالعربي",
+  "Tip in English"
+ ],
+ "steps": [
+  [
+   "الخطوة 1",
+   "Step 1"
+  ],
+  [
+   "الخطوة 2",
+   "Step 2"
+  ]
+ ],
+ "report": [
+  [
+   "نقطة تحليل 1 (ROI، T-score...)",
+   "Analysis point 1 (ROI, T-score...)"
+  ]
+ ],
+ "exp": {}
+}
