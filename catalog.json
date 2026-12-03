@@ -7708,7 +7708,8 @@
         "الموقع الأساسي لقياس الكثافة",
         "Primary measurement site"
        ],
-       "id": "dxa-lumbar-ap"
+       "id": "dxa-lumbar-ap",
+       "ex": "dxa-lumbar-ap"
       },
       {
        "p": 1,
@@ -7720,7 +7721,8 @@
         "عنق الفخذ والورك الكلي",
         "Femoral neck and total hip"
        ],
-       "id": "dxa-hip"
+       "id": "dxa-hip",
+       "ex": "dxa-hip"
       },
       {
        "p": 1,
@@ -7732,7 +7734,8 @@
         "مسح الوركين في المسحة نفسها",
         "Both hips in one session"
        ],
-       "id": "dxa-dual-femur"
+       "id": "dxa-dual-femur",
+       "ex": "dxa-dual-femur"
       },
       {
        "p": 1,
@@ -7744,7 +7747,8 @@
         "عند تعذر قياس الورك أو العمود",
         "When hip or spine cannot be measured"
        ],
-       "id": "dxa-forearm"
+       "id": "dxa-forearm",
+       "ex": "dxa-forearm"
       }
      ]
     },
