@@ -34,6 +34,7 @@ html[lang=ar] .lay{direction:rtl}
 #tip{position:absolute;z-index:4;pointer-events:none;background:rgba(3,10,26,.9);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12px;display:none;white-space:nowrap}
 #hint{position:absolute;right:12px;bottom:10px;font-size:12px;color:var(--mute);z-index:2;pointer-events:none}
 #load{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;font-size:14px;color:var(--ice);display:none;background:rgba(3,10,26,.8);padding:8px 18px;border-radius:20px}
+.atabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}.atabs a,.atabs span{padding:8px 18px;border:1px solid var(--line);border-radius:22px;font-size:14px;color:var(--ice)}.atabs a.on{background:var(--blue);border-color:var(--blue);color:#fff}.atabs span{opacity:.5}.atabs small{font-size:11px;margin-inline-start:6px;color:var(--mute)}
 .credits{margin-top:18px}.credits a{color:var(--mute)}
 @media(max-width:800px){
  .stage{height:auto;overflow:visible;background:none;border:0;display:flex;flex-direction:column;gap:10px}
@@ -49,6 +50,7 @@ html[lang=ar] .lay{direction:rtl}
 <main class="wrap page">
 <a class="back" href="index.html"><span data-l="ar">→ الرئيسية</span><span data-l="en">← Home</span></a>
 <h1><span data-l="ar">التشريح</span><span data-l="en">Anatomy</span></h1>
+<div class="atabs"><a class="on" href="anatomy.html"><span data-l="ar">الجسم ثلاثي الأبعاد</span><span data-l="en">3D body</span></a><span><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span><small data-l="ar">قريباً</small><small data-l="en">soon</small></span><a href="radanat.html"><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></a></div>
 <p class="lead"><span data-l="ar">جسم إنسان ثلاثي الأبعاد. دوّر وكبّر، شغّل الطبقات، واضغط على أي بنية لتعرف اسمها بالعربية والإنجليزية واللاتينية.</span><span data-l="en">A 3D human body. Rotate and zoom, switch layers, and tap any structure to see its name in Arabic, English and Latin.</span></p>
 <div class="stage" id="stage">
 <div class="cv" id="cvw"><canvas id="cv"></canvas><button id="lock" type="button"></button><div id="tip"></div><div id="load"></div><div id="hint"><span data-l="ar">اسحب للتدوير · قرّص للتكبير</span><span data-l="en">Drag to rotate · pinch to zoom</span></div></div>

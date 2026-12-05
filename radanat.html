@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>التشريح الشعاعي | Amjad Radiology</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600&family=Cormorant+Garamond:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=5">
+<script>try{if(localStorage.getItem('lang')=='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}</script>
+<style>
+.atabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.atabs a,.atabs span{padding:8px 18px;border:1px solid var(--line);border-radius:22px;font-size:14px;color:var(--ice)}
+.atabs a.on{background:var(--blue);border-color:var(--blue);color:#fff}.atabs span{opacity:.5}.atabs small{font-size:11px;margin-inline-start:6px;color:var(--mute)}
+.sel h4{margin:14px 0 8px;font:600 13px "IBM Plex Sans Arabic",sans-serif;color:var(--mute);letter-spacing:.04em}
+.chips button small{margin-inline-start:6px;opacity:.7;font-size:11px}.chips button.z{opacity:.55}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:16px}
+.th{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;padding:0;text-align:inherit;color:inherit;font:inherit}
+.th:hover{border-color:var(--blue)}.th img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#000}.th div{padding:8px 10px;font-size:13px}
+.empty{margin-top:16px;padding:26px;border:1px dashed var(--line);border-radius:14px;color:var(--mute);text-align:center;font-size:14px}
+#vw{position:fixed;inset:0;z-index:50;background:rgba(2,8,20,.92);display:none;overflow:auto;padding:16px}
+#vw.on{display:block}.vin{max-width:980px;margin:0 auto;direction:ltr}
+html[lang=ar] .vin .txt{direction:rtl}
+.vbar{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-bottom:10px;direction:inherit}
+.vbar button{background:none;border:1px solid var(--line);color:var(--ice);border-radius:20px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+.im{position:relative;display:inline-block;max-width:100%;line-height:0;cursor:default}.im img{max-width:100%;max-height:72vh;border-radius:10px;display:block}
+.pin{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:rgba(255,211,107,.92);color:#10203f;border:2px solid #fff;font:600 12px/20px sans-serif;text-align:center;cursor:pointer;padding:0;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.pin.on{background:#3d8bff;color:#fff;transform:scale(1.25)}.hid .pin{display:none}
+.vi{margin-top:12px;font-size:14px;color:var(--text)}.vi .ar{font:600 20px "Noto Kufi Arabic",sans-serif;color:#ffd36b;direction:rtl}.vi .en{font:600 19px "Cormorant Garamond",serif;color:var(--ice)}.vi .la{font:italic 500 16px "Cormorant Garamond",serif;color:var(--mute)}
+.pl{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.pl button{background:none;border:1px solid var(--line);color:var(--ice);border-radius:16px;padding:4px 11px;font:inherit;font-size:12px;cursor:pointer}.pl button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.cr{margin-top:10px;font-size:12px;color:var(--mute)}.cr a{color:var(--mute)}
+#ed{margin-top:22px;display:none}#ed.on{display:block}#ed input{margin:3px 0}#ed .prow{display:grid;grid-template-columns:28px 1fr 1fr 1fr;gap:6px;align-items:center}
+#ed pre{white-space:pre-wrap;direction:ltr;font-size:12px;background:rgba(3,10,26,.6);padding:10px;border-radius:10px;max-height:220px;overflow:auto}
+</style>
+</head>
+<body data-page="anatomy">
+<main class="wrap page">
+<a class="back" href="index.html"><span data-l="ar">→ الرئيسية</span><span data-l="en">← Home</span></a>
+<h1><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></h1>
+<div class="atabs"><a href="anatomy.html"><span data-l="ar">الجسم ثلاثي الأبعاد</span><span data-l="en">3D body</span></a><span><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span><small data-l="ar">قريباً</small><small data-l="en">soon</small></span><a class="on" href="radanat.html"><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></a></div>
+<p class="lead"><span data-l="ar">اختر العضو ثم وسيلة التصوير لتشاهد صوراً حقيقية عليها أسماء البنى بالعربية والإنجليزية واللاتينية.</span><span data-l="en">Pick an organ, then a modality, to see real images labelled in Arabic, English and Latin.</span></p>
+<div class="sel"><h4><span data-l="ar">العضو</span><span data-l="en">ORGAN</span></h4><div class="chips" id="sys"></div><div class="chips" id="org" style="margin-top:8px"></div>
+<h4><span data-l="ar">وسيلة التصوير</span><span data-l="en">MODALITY</span></h4><div class="chips" id="mod"></div></div>
+<div id="gal"></div>
+<div id="ed" class="box"></div>
+<p class="note"><span data-l="ar">للأغراض التعليمية فقط. كل صورة تحمل مصدرها ورخصتها. يُرجى عدم رفع صور مرضى قابلة للتعريف.</span><span data-l="en">For educational use only. Every image carries its source and licence. Do not upload identifiable patient images.</span></p>
+</main>
+<div id="vw"><div class="vin" id="vin"></div></div>
+<script src="common.js?v=6"></script>
+<script src="radanat.js?v=1"></script>
+</body>
+</html>
