@@ -1,0 +1,740 @@
+{
+ "version": 1,
+ "note": "سجل الأعضاء: يبني صفحة العضو من organ-tags.json. شغّل organs_gen.py بعد إضافة وضعيات.",
+ "systems": [
+  {
+   "id": "resp",
+   "name": [
+    "الجهاز التنفسي",
+    "Respiratory system"
+   ],
+   "organs": [
+    {
+     "id": "lungs",
+     "name": [
+      "الرئتان",
+      "Lungs"
+     ],
+     "latin": "Pulmones",
+     "meshes": [
+      "lobe of (left|right) lung",
+      "^Pleura$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "airway",
+     "name": [
+      "القصبة الهوائية والحنجرة",
+      "Trachea and larynx"
+     ],
+     "latin": "Trachea et larynx",
+     "meshes": [
+      "^Trachea$",
+      "cartilage$",
+      "Epiglottis"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cardio",
+   "name": [
+    "القلب والأوعية",
+    "Cardiovascular system"
+   ],
+   "organs": [
+    {
+     "id": "heart",
+     "name": [
+      "القلب",
+      "Heart"
+     ],
+     "latin": "Cor",
+     "meshes": [
+      "ventricle$",
+      "atrium$",
+      "Ascending aorta"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "aorta",
+     "name": [
+      "الأبهر",
+      "Aorta"
+     ],
+     "latin": "Aorta",
+     "meshes": [
+      "aorta$",
+      "Aortic arch"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "neck-vessels",
+     "name": [
+      "شرايين الرقبة والدماغ",
+      "Neck and cerebral vessels"
+     ],
+     "latin": "Arteriae cervicis et cerebri",
+     "meshes": [
+      "carotid artery",
+      "Vertebral artery",
+      "Internal jugular vein"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "peripheral-vessels",
+     "name": [
+      "الأوعية الطرفية",
+      "Peripheral arteries and veins"
+     ],
+     "latin": "Vasa peripherica",
+     "meshes": [
+      "Femoral (artery|vein)",
+      "Popliteal (artery|vein)"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "digestive",
+   "name": [
+    "الجهاز الهضمي",
+    "Digestive system"
+   ],
+   "organs": [
+    {
+     "id": "salivary",
+     "name": [
+      "الغدد اللعابية",
+      "Salivary glands"
+     ],
+     "latin": "Glandulae salivariae",
+     "meshes": [
+      "Parotid gland",
+      "Submandibular gland",
+      "Sublingual gland"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "esophagus",
+     "name": [
+      "المريء",
+      "Oesophagus"
+     ],
+     "latin": "Oesophagus",
+     "meshes": [
+      "^Oesophagus$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "stomach",
+     "name": [
+      "المعدة",
+      "Stomach"
+     ],
+     "latin": "Gaster",
+     "meshes": [
+      "^Stomach$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "small-bowel",
+     "name": [
+      "الأمعاء الدقيقة",
+      "Small intestine"
+     ],
+     "latin": "Intestinum tenue",
+     "meshes": [
+      "^Duodenum$",
+      "^Jejunum$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "colon",
+     "name": [
+      "القولون والمستقيم",
+      "Colon and rectum"
+     ],
+     "latin": "Colon et rectum",
+     "meshes": [
+      "colon$",
+      "Vermiform appendix"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "liver",
+     "name": [
+      "الكبد",
+      "Liver"
+     ],
+     "latin": "Hepar",
+     "meshes": [
+      "^Liver$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "biliary",
+     "name": [
+      "المرارة والقنوات الصفراوية",
+      "Gallbladder and bile ducts"
+     ],
+     "latin": "Vesica biliaris et ductus biliares",
+     "meshes": [
+      "^Gallbladder$",
+      "^Bile duct$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "pancreas",
+     "name": [
+      "البنكرياس",
+      "Pancreas"
+     ],
+     "latin": "Pancreas",
+     "meshes": [
+      "^Pancreas$",
+      "Pancreatic duct"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "urinary",
+   "name": [
+    "الجهاز البولي",
+    "Urinary system"
+   ],
+   "organs": [
+    {
+     "id": "kidneys",
+     "name": [
+      "الكليتان",
+      "Kidneys"
+     ],
+     "latin": "Renes",
+     "meshes": [
+      "^Kidney$",
+      "Renal pelvis"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "ureters",
+     "name": [
+      "الحالبان",
+      "Ureters"
+     ],
+     "latin": "Ureteres",
+     "meshes": [
+      "^Ureter$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "bladder",
+     "name": [
+      "المثانة",
+      "Urinary bladder"
+     ],
+     "latin": "Vesica urinaria",
+     "meshes": [
+      "^Urinary bladder$",
+      "^Urethra$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "repro",
+   "name": [
+    "الجهاز التناسلي",
+    "Reproductive system"
+   ],
+   "organs": [
+    {
+     "id": "male-genital",
+     "name": [
+      "البروستات والجهاز التناسلي الذكري",
+      "Prostate and male genitalia"
+     ],
+     "latin": "Prostata et genitalia masculina",
+     "meshes": [
+      "^Prostate$",
+      "^Testis$",
+      "Seminal gland"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     },
+     "need": "male"
+    },
+    {
+     "id": "uterus",
+     "name": [
+      "الرحم",
+      "Uterus"
+     ],
+     "latin": "Uterus",
+     "meshes": [],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     },
+     "need": "female",
+     "model": "needs-female-model"
+    },
+    {
+     "id": "ovaries",
+     "name": [
+      "المبيضان",
+      "Ovaries"
+     ],
+     "latin": "Ovaria",
+     "meshes": [],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     },
+     "need": "female",
+     "model": "needs-female-model"
+    },
+    {
+     "id": "breast",
+     "name": [
+      "الثدي",
+      "Breast"
+     ],
+     "latin": "Mamma",
+     "meshes": [],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     },
+     "need": "female",
+     "model": "needs-female-model"
+    }
+   ]
+  },
+  {
+   "id": "nervous",
+   "name": [
+    "الجهاز العصبي والحواس",
+    "Nervous system and senses"
+   ],
+   "organs": [
+    {
+     "id": "brain",
+     "name": [
+      "الدماغ",
+      "Brain"
+     ],
+     "latin": "Encephalon",
+     "meshes": [
+      "cerebell",
+      "gyrus",
+      "^Pineal gland$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "spinal-cord",
+     "name": [
+      "النخاع الشوكي",
+      "Spinal cord"
+     ],
+     "latin": "Medulla spinalis",
+     "meshes": [
+      "spinal cord"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "eye",
+     "name": [
+      "العين والحجاج",
+      "Eye and orbit"
+     ],
+     "latin": "Oculus et orbita",
+     "meshes": [
+      "eyeball",
+      "^Lens$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "ear",
+     "name": [
+      "الأذن والعظم الصدغي",
+      "Ear and temporal bone"
+     ],
+     "latin": "Auris et os temporale",
+     "meshes": [
+      "^Cochlea$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "sinuses",
+     "name": [
+      "الجيوب الأنفية والأنف",
+      "Paranasal sinuses and nose"
+     ],
+     "latin": "Sinus paranasales et nasus",
+     "meshes": [
+      "Mucosa of nasal cavity",
+      "Anterior cells of ethmoid"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "endocrine",
+   "name": [
+    "الغدد والجهاز اللمفي",
+    "Endocrine and lymphatic"
+   ],
+   "organs": [
+    {
+     "id": "thyroid",
+     "name": [
+      "الغدة الدرقية والجار درقية",
+      "Thyroid and parathyroid"
+     ],
+     "latin": "Glandula thyroidea et parathyroideae",
+     "meshes": [
+      "Thyroid gland",
+      "parathyroid gland"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "adrenal",
+     "name": [
+      "الغدة الكظرية",
+      "Adrenal gland"
+     ],
+     "latin": "Glandula suprarenalis",
+     "meshes": [
+      "Suprarenal gland"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "spleen-lymph",
+     "name": [
+      "الطحال والعقد اللمفية",
+      "Spleen and lymph nodes"
+     ],
+     "latin": "Splen et nodi lymphoidei",
+     "meshes": [
+      "^Spleen$",
+      "thymus"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "msk",
+   "name": [
+    "الجهاز العظمي والعضلي",
+    "Musculoskeletal system"
+   ],
+   "organs": [
+    {
+     "id": "skull-face",
+     "name": [
+      "الجمجمة والوجه",
+      "Skull and facial bones"
+     ],
+     "latin": "Cranium et ossa faciei",
+     "meshes": [
+      "^Mandible$",
+      "^Maxilla$",
+      "Frontal bone|Occipital bone|Parietal bone"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "tmj",
+     "name": [
+      "المفصل الفكي الصدغي",
+      "Temporomandibular joint"
+     ],
+     "latin": "Articulatio temporomandibularis",
+     "meshes": [
+      "^Mandible$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "spine",
+     "name": [
+      "العمود الفقري",
+      "Spine"
+     ],
+     "latin": "Columna vertebralis",
+     "meshes": [
+      "Vertebra",
+      "^Sacrum$",
+      "^Coccyx$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "ribs-sternum",
+     "name": [
+      "الأضلاع والقص",
+      "Ribs and sternum"
+     ],
+     "latin": "Costae et sternum",
+     "meshes": [
+      "sternum$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "shoulder",
+     "name": [
+      "الكتف والترقوة",
+      "Shoulder and clavicle"
+     ],
+     "latin": "Articulatio humeri et clavicula",
+     "meshes": [
+      "^Clavicle$",
+      "^Scapula$",
+      "^Humerus$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "elbow",
+     "name": [
+      "الكوع والساعد",
+      "Elbow and forearm"
+     ],
+     "latin": "Cubitus et antebrachium",
+     "meshes": [
+      "^Radius$",
+      "^Ulna$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "wrist-hand",
+     "name": [
+      "الرسغ واليد",
+      "Wrist and hand"
+     ],
+     "latin": "Carpus et manus",
+     "meshes": [
+      "bone$",
+      "phalanx of .* of hand"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "hip-pelvis",
+     "name": [
+      "الحوض والورك والفخذ",
+      "Pelvis, hip and femur"
+     ],
+     "latin": "Pelvis, coxa et femur",
+     "meshes": [
+      "^Hip bone$",
+      "^Femur$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "knee",
+     "name": [
+      "الركبة",
+      "Knee"
+     ],
+     "latin": "Genu",
+     "meshes": [
+      "^Patella$",
+      "^Tibia$",
+      "^Fibula$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    },
+    {
+     "id": "ankle-foot",
+     "name": [
+      "الكاحل والقدم",
+      "Ankle and foot"
+     ],
+     "latin": "Talocrurale et pes",
+     "meshes": [
+      "^Calcaneus$",
+      "^Talus$"
+     ],
+     "tags": {
+      "fluoro": [],
+      "anatomy": "soon",
+      "radanat": "soon"
+     }
+    }
+   ]
+  }
+ ]
+}
