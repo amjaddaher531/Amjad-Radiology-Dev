@@ -49,6 +49,19 @@ function femBreasts(ex){if(fem){patient.remove(fem);fem.traverse(o=>{if(o.geomet
   else{m.scale.set(.058*s,.06*s,.075*s);m.position.set(c.x,c.y,zs-.02);nip=V(c.x,c.y,zs-.02+.075*s*.98)}
   fem.add(m);if(nip){const n=new THREE.Mesh(new THREE.SphereGeometry(.009,16,12),nm);n.position.copy(nip);fem.add(n)}});
  patient.add(fem);dirty=true}
+
+// ---- procedural female pelvic organs (uterus, tubes, ovaries, vagina); male genital meshes hidden for female exams
+const MALEG=/Prostate|Testis|Epididymis|Ductus deferens|Seminal gland|Ejaculatory|penis|Spermatic|Scrot/i;let femP=null;
+function femPelvis(ex){if(femP){patient.remove(femP);femP.traverse(o=>{if(o.geometry)o.geometry.dispose()});femP=null}
+ if(!ex||!ex.fpelvis)return;const b=structBox('^Urinary bladder$');if(!b)return;const k=skinH?skinH.H/1.7:1,c=b.getCenter(V(0,0,0));femP=new THREE.Group();
+ const mU=new THREE.MeshStandardMaterial({color:0xe58fa0,transparent:true,opacity:.92,roughness:.55,depthWrite:false}),mO=new THREE.MeshStandardMaterial({color:0xf2c27a,transparent:true,opacity:.95,roughness:.5,depthWrite:false}),mT=new THREE.MeshStandardMaterial({color:0xd9768c,transparent:true,opacity:.95,roughness:.5,depthWrite:false});
+ const L=.075*k,pr=[];for(let i=0;i<=14;i++){const t=i/14,r=(t<.18?.2+.5*t/.18*.6:(.5*(1-Math.pow((t-.18)/.82,1.4))+.06))*.026*k;pr.push(new THREE.Vector2(Math.max(r,.004*k),(t-.5)*L))}
+ const u=new THREE.Mesh(new THREE.LatheGeometry(pr,28),mU);u.scale.set(1,1,.55);const ang=.6,uc=V(c.x,b.max.y+.012*k,c.z-.012*k);u.position.copy(uc);u.rotation.x=ang;femP.add(u);
+ const up=V(0,1,0).applyAxisAngle(V(1,0,0),ang),top=uc.clone().add(up.clone().multiplyScalar(L/2)),cerv=uc.clone().sub(up.clone().multiplyScalar(L/2));
+ const va=.5,vd=V(0,-Math.cos(va),-Math.sin(va)),vl=.09*k,vg=new THREE.Mesh(new THREE.CylinderGeometry(.011*k,.013*k,vl,20),mU);vg.position.copy(cerv.clone().add(vd.clone().multiplyScalar(vl/2)));vg.quaternion.setFromUnitVectors(V(0,-1,0),vd);vg.scale.set(1,1,.6);femP.add(vg);
+ [-1,1].forEach(sd=>{const oc=V(c.x+sd*.05*k,uc.y+.006*k,c.z-.03*k),o=new THREE.Mesh(new THREE.SphereGeometry(1,24,18),mO);o.scale.set(.016*k,.011*k,.008*k);o.position.copy(oc);femP.add(o);
+  const cu=new THREE.CatmullRomCurve3([top.clone().add(V(sd*.008*k,-.004*k,0)),top.clone().add(V(sd*.03*k,.012*k,-.004*k)),oc.clone().add(V(sd*.006*k,.016*k,.004*k)),oc.clone().add(V(0,.004*k,.012*k))]);femP.add(new THREE.Mesh(new THREE.TubeGeometry(cu,24,.0028*k,8,false),mT))});
+ patient.add(femP);dirty=true}
 function bodyMeshes(){return meshes.filter(m=>m.userData.layer!='skin'&&!m.userData.skip)}
 // poses
 function qFrom(h,f){const x=h.clone().cross(f).normalize(),m=new THREE.Matrix4().makeBasis(x,h,f);return new THREE.Quaternion().setFromRotationMatrix(m)}
@@ -68,11 +81,12 @@ function table(g,tableTop,zc,len){const m=track(new THREE.MeshStandardMaterial({
  const p=new THREE.Mesh(new THREE.BoxGeometry(.3,tableTop-.05,.8),m);p.position.set(0,(tableTop-.05)/2,zc);g.add(p)}
 let cur=null,anim=null,state=null;
 async function showExam(ex){cur=ex;clearEq();document.getElementById('pick').classList.remove('on');
- for(const k of ex.layers)await loadLayer(k);await loadLayer('skin');femShape(!!ex.female);femBreasts(ex);
+ for(const k of ex.layers)await loadLayer(k);await loadLayer('skin');femShape(!!ex.female);femBreasts(ex);femPelvis(ex);
  // focus materials
  const sd=ex.limb?limbSide:null;const res=ex.targets.map(t=>new RegExp(t));bodyMeshes().forEach(m=>{const hit=res.some(r=>r.test(eng(m.userData.nm)))&&(!sd||sideOK(m.userData.nm,sd));m.material=hit?mat.gold:(m.userData.layer=='skeleton'&&!hit&&ex.layers.length?mat.ghost:mat.ghost);m.userData.hit=hit});
  const ARMB=/^(Humerus|Radius|Ulna)$|carpal|^(Capitate|Hamate|Lunate|Pisiform|Scaphoid|Trapezium|Trapezoid|Triquetrum) bone$|phalanx of .* of hand/,ARMS=/arm$|elbow|forearm|wrist|cubital|bicipital|hand|^palm$|radial foveola|^nail plate$|^perionyx$|deltoid/i;
  meshes.forEach(m=>{if(m.userData.skip){m.visible=false;return}const nm=m.userData.nm.replace(/\.[a-z]$/,'');let v=m.userData.layer=='skin'||ex.layers.includes(m.userData.layer);
+  if(v&&ex.female&&MALEG.test(eng(m.userData.nm)))v=false;
   if(v&&ex.hideArms){if(m.userData.layer=='skin'?ARMS.test(nm):ARMB.test(eng(m.userData.nm)))v=false}m.visible=v});
  // compute final pose
  const q=poseQ(ex.pose);const from={q:patient.quaternion.clone(),p:patient.position.clone()};
@@ -285,7 +299,7 @@ function renderDetail(ex){const d=document.getElementById('detail');const ct=ex.
  +(us&&ex.norm?sec(['المظهر الطبيعي والقياسات','Normal appearance and measurements'],ul(ex.norm)):'')+sec(us?['معايير الصورة الجيدة','Good image criteria']:['معايير قبول الصورة','Image acceptance criteria'],ul(ex.crit))+sec(us?['الأخطاء والمظاهر الكاذبة (Artifacts)','Common errors and artifacts']:['الأخطاء الشائعة','Common errors'],ul(ex.err))+(ex.report?sec(['التحليل والتقرير','Analysis and reporting'],ul(ex.report)):'')+sec(['نصائح','Tips'],'<p>'+b(ex.tips[0],ex.tips[1])+(ex.hideArms?' '+b('(الذراعان مخفيتان لوضوح المسار، وعادةً ترفعان عن مجال الشعاع.)','(Arms are hidden for clarity; they are normally raised out of the beam.)'):'')+'</p>')}
 document.getElementById('detail').addEventListener('click',e=>{const bb=e.target.closest('.bsw button');if(bb&&cur){bSize=bb.dataset.b;chooseExam(cur.id);return}const bt=e.target.closest('.sidesw:not(.bsw) button');if(bt&&cur&&cur.limb){limbSide=bt.dataset.s;chooseExam(cur.id)}});
 async function chooseExam(id){const ex=EXAMS.find(x=>x.id==id);if(!ex)return;cur=ex;renderList();renderDetail(ex);await showExam(ex)}
-function resetScene(){clearEq();cur=null;femShape(false);femBreasts(null);meshes.forEach(m=>{if(!m.userData.skip)m.visible=true});renderList();document.getElementById('detail').innerHTML='';bodyMeshes().forEach(m=>{m.material=m.userData.base;m.visible=true});anim={t0:performance.now(),dur:900,from:{q:patient.quaternion.clone(),p:patient.position.clone()},to:{q:new THREE.Quaternion(),p:V(0,0,0)},done:false,ex:null};camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:V(2.6,1.2,2.4),tt:V(0,.9,0)}}
+function resetScene(){clearEq();cur=null;femShape(false);femBreasts(null);femPelvis(null);meshes.forEach(m=>{if(!m.userData.skip)m.visible=true});renderList();document.getElementById('detail').innerHTML='';bodyMeshes().forEach(m=>{m.material=m.userData.base;m.visible=true});anim={t0:performance.now(),dur:900,from:{q:patient.quaternion.clone(),p:patient.position.clone()},to:{q:new THREE.Quaternion(),p:V(0,0,0)},done:false,ex:null};camAnim={t0:performance.now(),from:cam.position.clone(),ft:ctl.target.clone(),to:V(2.6,1.2,2.4),tt:V(0,.9,0)}}
 document.getElementById('reset').onclick=resetScene;
 // loop
 const ease=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
@@ -296,7 +310,7 @@ function frame(t){requestAnimationFrame(frame);
  updCT(t);updUS(t);const mv=ctl.update(),cont=mv||dirty||ctState||usState||camAnim||(anim&&!anim.done)||fd;if(!cont)return;dirty=false;window.__renders++;R.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;labels.forEach(l=>{const p=l.pos.clone().project(cam);const vis=p.z<1&&Math.abs(p.x)<1.1&&Math.abs(p.y)<1.1;l.el.style.display=vis?'block':'none';l.el.style.left=((p.x+1)/2*w)+'px';l.el.style.top=((1-p.y)/2*h)+'px'})}
 requestAnimationFrame(frame);
-Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=15').then(r=>r.json()),fetch('catalog.json?v=15').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
+Promise.all([fetch('names.json').then(r=>r.json()),fetch('exams.json?v=16').then(r=>r.json()),fetch('catalog.json?v=16').then(r=>r.json())]).then(([n,e,c])=>{NAMES=n;EXAMS=e;CAT=c;IDX=[];indexCat(CAT,[]);renderList();loadLayer('skeleton').then(()=>loadLayer('skin'))});
 new MutationObserver(()=>{renderList()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 const touchy=matchMedia('(pointer:coarse)').matches,lk=document.getElementById('lock');

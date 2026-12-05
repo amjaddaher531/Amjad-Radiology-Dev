@@ -79,7 +79,7 @@ def main():
             miss=[m for m in meshes if not any(re.search(m,n) for n in names)]
             o={'id':oid,'name':on,'latin':lat,'meshes':[m for m in meshes if m not in miss],'tags':{'fluoro':[],'anatomy':'soon','radanat':'soon'}}
             if need: o['need']=need
-            if not meshes or (meshes and len(miss)==len(meshes)): o['model']='needs-female-model' if need=='female' or oid=='breast' else 'no-mesh'
+            if not meshes or (meshes and len(miss)==len(meshes)): o['model']='procedural-female' if need=='female' or oid=='breast' else 'no-mesh'
             s['organs'].append(o); rules.append((oid,re.compile(rx)))
         reg['systems'].append(s)
     tags={}; per={}

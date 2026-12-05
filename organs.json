@@ -367,7 +367,7 @@
       "radanat": "soon"
      },
      "need": "female",
-     "model": "needs-female-model"
+     "model": "procedural-female"
     },
     {
      "id": "ovaries",
@@ -383,7 +383,7 @@
       "radanat": "soon"
      },
      "need": "female",
-     "model": "needs-female-model"
+     "model": "procedural-female"
     },
     {
      "id": "breast",
@@ -399,7 +399,7 @@
       "radanat": "soon"
      },
      "need": "female",
-     "model": "needs-female-model"
+     "model": "procedural-female"
     }
    ]
   },

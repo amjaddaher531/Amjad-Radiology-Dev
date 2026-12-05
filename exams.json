@@ -21678,7 +21678,8 @@
     "Verify bilateral tubal spill and side marker."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "toe-ap",
@@ -52841,7 +52842,8 @@
     "Wipe gel and disinfect the probe."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-uterus-tv",
@@ -52997,7 +52999,8 @@
     "Discard sheath and perform high-level disinfection (HLD)."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-endometrium",
@@ -53152,7 +53155,8 @@
     "Perform high-level disinfection (HLD)."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-follicles",
@@ -53306,7 +53310,9 @@
     "عقّمي المسبار بالتعقيم عالي المستوى (HLD).",
     "Perform high-level disinfection (HLD)."
    ]
-  ]
+  ],
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-prostate",
@@ -54081,7 +54087,8 @@
     "Wipe gel and disinfect the probe."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-nt",
@@ -54235,7 +54242,9 @@
     "امسحي الجل وعقّمي المسبار.",
     "Wipe gel and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-anomaly",
@@ -54390,7 +54399,9 @@
     "قيّم السائل الأمنيوسي وعنق الرحم، امسح الجل وعقّم المسبار.",
     "Assess amniotic fluid and cervix, wipe gel, and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-biometry",
@@ -54546,7 +54557,8 @@
     "Wipe gel and disinfect the probe."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-afi",
@@ -54701,7 +54713,9 @@
     "امسحي الجل وعقّمي المسبار.",
     "Wipe gel and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-cervix",
@@ -54856,7 +54870,8 @@
     "Perform high-level disinfection (HLD)."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-placenta",
@@ -55010,7 +55025,9 @@
     "امسحي الجل وعقّمي المسبار.",
     "Wipe gel and disinfect the probe."
    ]
-  ]
+  ],
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-ob-doppler",
@@ -55166,7 +55183,8 @@
     "Save measurements, wipe gel, and disinfect the probe."
    ]
   ],
-  "female": true
+  "female": true,
+  "fpelvis": true
  },
  {
   "id": "us-neo-spine",
