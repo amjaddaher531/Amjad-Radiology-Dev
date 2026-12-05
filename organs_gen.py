@@ -98,3 +98,52 @@ if __name__=='__main__':
         print('\n##',s['name'][1])
         for o in s['organs']:
             print(' ',o['id'].ljust(20),per.get(o['id'],{}),o.get('model',''))
+
+
+# ---- يبني عقدة «الأعضاء» في catalog.json من السجل والوسوم، ويضيف بلاطة «التنظير الشعاعي» (هيكل فقط)
+MODN = {'xray': ['أشعة سينية', 'X-ray'], 'ct': ['تصوير طبقي', 'CT'], 'mri': ['رنين مغناطيسي', 'MRI'],
+        'us': ['إيكو وسونار', 'Ultrasound'], 'dxa': ['كثافة عظمية', 'DEXA'], 'mammo': ['ماموغرافي', 'Mammography'],
+        'dental': ['أسنان', 'Dental']}
+ORDER = ['xray', 'mammo', 'ct', 'mri', 'us', 'dxa', 'dental']
+
+def build_catalog():
+    ex = {e['id']: e for e in json.load(open(os.path.join(D, 'exams.json')))}
+    tags = json.load(open(os.path.join(D, 'organ-tags.json')))
+    reg = json.load(open(os.path.join(D, 'organs.json')))
+    cp = os.path.join(D, 'catalog.json'); cat = json.load(open(cp))
+    kids = []
+    for s in reg['systems']:
+        okids = []
+        for o in s['organs']:
+            ids = [i for i, v in tags.items() if o['id'] in v and i in ex]
+            def key(i):
+                m = 'mammo' if i.startswith('mammo-') else ex[i]['mod']
+                return (ORDER.index(m) if m in ORDER else 99, ex[i]['name'][1])
+            ids.sort(key=key)
+            leaves = []
+            for i in ids:
+                m = 'mammo' if i.startswith('mammo-') else ex[i]['mod']
+                leaves.append({'p': 1, 'name': ex[i]['name'], 'id': 'org-%s-%s' % (o['id'], i), 'ex': i, 'd': MODN.get(m, [m, m])})
+            node = {'name': o['name'], 'kids': leaves, 'id': 'org-' + o['id']}
+            if not leaves: node['coming'] = True
+            okids.append(node)
+        kids.append({'name': s['name'], 'kids': okids, 'id': 'sys-' + s['id']})
+    organs = {'name': ['الأعضاء', 'Organs'], 'kids': kids, 'id': 'organs',
+              'd': ['اختر عضواً لترى أسماء وضعياته من كل الأجهزة، وبالضغط تفتح الوضعية في مكانها.', 'Pick an organ to see its views across all modalities; click one to open it in place.']}
+    fluoro = {'name': ['التنظير الشعاعي', 'Fluoroscopy'], 'kids': [], 'coming': True, 'id': 'fluoroscopy',
+              'plan': [['بلع الباريوم', 'Barium swallow'], ['وجبة الباريوم', 'Barium meal'], ['حقنة الباريوم', 'Barium enema'],
+                       ['تصوير المسالك البولية (IVU)', 'IVU'], ['تصوير المثانة (MCUG)', 'MCUG'], ['ERCP', 'ERCP'],
+                       ['تصوير الرحم بالصبغة (HSG)', 'HSG'], ['قثطرة القلب وتصوير الأوعية', 'Cardiac catheterisation and angiography'],
+                       ['تصوير النخاع', 'Myelography']]}
+    out = []; has_f = any(k['id'] == 'fluoroscopy' for k in cat['kids'])
+    for k in cat['kids']:
+        if k['id'] == 'organs':
+            out.append(organs)
+            if not has_f: out.append(fluoro)
+        else: out.append(k)
+    cat['kids'] = out
+    json.dump(cat, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return sum(len(o['kids']) for s in kids for o in s['kids'])
+
+if __name__ == '__main__':
+    print('organ leaves:', build_catalog())

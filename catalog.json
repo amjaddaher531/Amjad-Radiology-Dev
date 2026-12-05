@@ -7869,35 +7869,7386 @@
     "الأعضاء",
     "Organs"
    ],
+   "kids": [
+    {
+     "name": [
+      "الجهاز التنفسي",
+      "Respiratory system"
+     ],
+     "kids": [
+      {
+       "name": [
+        "الرئتان",
+        "Lungs"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "صدر AP لوردوزي (القمم)",
+          "Chest AP lordotic (apices)"
+         ],
+         "id": "org-lungs-chest-ap-lordotic",
+         "ex": "chest-ap-lordotic",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر AP نصف جالس (متنقل)",
+          "Chest AP semi-erect (portable)"
+         ],
+         "id": "org-lungs-chest-ap-semi-erect",
+         "ex": "chest-ap-semi-erect",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر AP مستلقٍ (متنقل)",
+          "Chest AP supine (portable)"
+         ],
+         "id": "org-lungs-chest-ap-supine",
+         "ex": "chest-ap-supine",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر PA (واقف)",
+          "Chest PA (erect)"
+         ],
+         "id": "org-lungs-chest-pa",
+         "ex": "chest-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر PA في الزفير",
+          "Chest PA (expiration)"
+         ],
+         "id": "org-lungs-chest-pa-expiration",
+         "ex": "chest-pa-expiration",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر جانبي بشعاع أفقي (Cross-table)",
+          "Chest cross-table lateral"
+         ],
+         "id": "org-lungs-chest-cross-table-lat",
+         "ex": "chest-cross-table-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر جانبي (واقف)",
+          "Chest lateral (erect)"
+         ],
+         "id": "org-lungs-chest-lat",
+         "ex": "chest-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر استلقاء جانبي (AP أفقي)",
+          "Chest lateral decubitus (horizontal AP)"
+         ],
+         "id": "org-lungs-chest-lat-decubitus",
+         "ex": "chest-lat-decubitus",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر مائل RAO/LAO",
+          "Chest oblique RAO/LAO"
+         ],
+         "id": "org-lungs-chest-oblique",
+         "ex": "chest-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "استنشاق جسم غريب (شهيق وزفير)",
+          "Foreign body inhalation (insp/exp chest)"
+         ],
+         "id": "org-lungs-sp-paed-fb-inhalation",
+         "ex": "sp-paed-fb-inhalation",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأضلاع السفلية AP (تحت الحجاب)",
+          "Lower ribs AP (below diaphragm)"
+         ],
+         "id": "org-lungs-ribs-lower",
+         "ex": "ribs-lower",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر PA للأضلاع (استبعاد المضاعفات)",
+          "PA chest for ribs (complication check)"
+         ],
+         "id": "org-lungs-ribs-chest-pa",
+         "ex": "ribs-chest-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر الأطفال (AP/جانبي)",
+          "Paediatric chest (AP/lateral)"
+         ],
+         "id": "org-lungs-chest-paed",
+         "ex": "chest-paed",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سلسلة الرضوض الأساسية (عنقي، صدر، حوض)",
+          "Trauma series (C-spine, chest, pelvis)"
+         ],
+         "id": "org-lungs-sp-trauma-series",
+         "ex": "sp-trauma-series",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأضلاع العلوية AP/PA (فوق الحجاب)",
+          "Upper ribs AP/PA (above diaphragm)"
+         ],
+         "id": "org-lungs-ribs-upper",
+         "ex": "ribs-upper",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الصدر عالي الدقة (HRCT)",
+          "CT chest high-resolution (HRCT)"
+         ],
+         "id": "org-lungs-ct-hrct-chest",
+         "ex": "ct-hrct-chest",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الرئة بجرعة منخفضة (للكشف المبكر)",
+          "CT chest low-dose (lung cancer screening)"
+         ],
+         "id": "org-lungs-ct-low-dose-lung",
+         "ex": "ct-low-dose-lung",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الصدر بالصبغة",
+          "CT chest with contrast"
+         ],
+         "id": "org-lungs-ct-chest-contrast",
+         "ex": "ct-chest-contrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الصدر دون صبغة",
+          "CT chest without contrast"
+         ],
+         "id": "org-lungs-ct-chest-noncontrast",
+         "ex": "ct-chest-noncontrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الشرايين الرئوية بالـ CT (CTPA)",
+          "CT pulmonary angiography (CTPA)"
+         ],
+         "id": "org-lungs-ct-cta-pulmonary",
+         "ex": "ct-cta-pulmonary",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العظم الصدغي والأذن (HRCT)",
+          "CT temporal bone and ear (HRCT)"
+         ],
+         "id": "org-lungs-ct-temporal-bone",
+         "ex": "ct-temporal-bone",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الصدر",
+          "MRI chest"
+         ],
+         "id": "org-lungs-mri-chest",
+         "ex": "mri-chest",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "حركة الحجاب الحاجز",
+          "Diaphragm excursion"
+         ],
+         "id": "org-lungs-us-diaphragm",
+         "ex": "us-diaphragm",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سونار الرئة (مناطق BLUE)",
+          "Lung ultrasound (BLUE zones)"
+         ],
+         "id": "org-lungs-us-lung-blue",
+         "ex": "us-lung-blue",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الانصباب الجنبي",
+          "Pleural effusion"
+         ],
+         "id": "org-lungs-us-pleural-effusion",
+         "ex": "us-pleural-effusion",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "استرواح الصدر",
+          "Pneumothorax"
+         ],
+         "id": "org-lungs-us-pneumothorax",
+         "ex": "us-pneumothorax",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-lungs"
+      },
+      {
+       "name": [
+        "القصبة الهوائية والحنجرة",
+        "Trachea and larynx"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "الرقبة AP (أنسجة رخوة)",
+          "AP soft tissue neck"
+         ],
+         "id": "org-airway-neck-soft-ap",
+         "ex": "neck-soft-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرقبة جانبي (جسم غريب)",
+          "Foreign body lateral neck"
+         ],
+         "id": "org-airway-neck-fb-lat",
+         "ex": "neck-fb-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحنجرة AP (مع التصويت)",
+          "Larynx AP (phonation)"
+         ],
+         "id": "org-airway-larynx-ap",
+         "ex": "larynx-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحنجرة جانبي (مع التصويت)",
+          "Larynx lateral (phonation)"
+         ],
+         "id": "org-airway-larynx-lat",
+         "ex": "larynx-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرقبة جانبي (أنسجة رخوة)",
+          "Lateral soft tissue neck"
+         ],
+         "id": "org-airway-neck-soft-lat",
+         "ex": "neck-soft-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "مدخل الصدر جانبي",
+          "Thoracic inlet lateral"
+         ],
+         "id": "org-airway-thoracic-inlet-lat",
+         "ex": "thoracic-inlet-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الحنجرة",
+          "CT larynx"
+         ],
+         "id": "org-airway-ct-larynx",
+         "ex": "ct-larynx",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-airway"
+      }
+     ],
+     "id": "sys-resp"
+    },
+    {
+     "name": [
+      "القلب والأوعية",
+      "Cardiovascular system"
+     ],
+     "kids": [
+      {
+       "name": [
+        "القلب",
+        "Heart"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير الشرايين التاجية بالـ CT (CCTA)",
+          "CT coronary angiography (CCTA)"
+         ],
+         "id": "org-heart-ct-coronary-cta",
+         "ex": "ct-coronary-cta",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT قياس تكلس الشرايين التاجية",
+          "CT coronary artery calcium score"
+         ],
+         "id": "org-heart-ct-calcium-score",
+         "ex": "ct-calcium-score",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين القلب (Cardiac MRI)",
+          "Cardiac MRI"
+         ],
+         "id": "org-heart-mri-cardiac",
+         "ex": "mri-cardiac",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الصمام الأبهري",
+          "Aortic valve Doppler"
+         ],
+         "id": "org-heart-us-echo-aortic-doppler",
+         "ex": "us-echo-aortic-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القمّة: خمس حجرات (A5C)",
+          "Apical five-chamber (A5C)"
+         ],
+         "id": "org-heart-us-echo-a5c",
+         "ex": "us-echo-a5c",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القمّة: أربع حجرات (A4C)",
+          "Apical four-chamber (A4C)"
+         ],
+         "id": "org-heart-us-echo-a4c",
+         "ex": "us-echo-a4c",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القمّة: ثلاث حجرات (APLAX)",
+          "Apical three-chamber (APLAX)"
+         ],
+         "id": "org-heart-us-echo-a3c",
+         "ex": "us-echo-a3c",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القمّة: حجرتان (A2C)",
+          "Apical two-chamber (A2C)"
+         ],
+         "id": "org-heart-us-echo-a2c",
+         "ex": "us-echo-a2c",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كسر القذف بطريقة سيمبسون",
+          "LVEF (biplane Simpson)"
+         ],
+         "id": "org-heart-us-echo-ef",
+         "ex": "us-echo-ef",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تدفق الصمام التاجي (E/A)",
+          "Mitral inflow (E/A)"
+         ],
+         "id": "org-heart-us-echo-mitral-inflow",
+         "ex": "us-echo-mitral-inflow",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع القصير: مستوى الصمام الأبهري",
+          "PSAX: aortic valve level"
+         ],
+         "id": "org-heart-us-echo-psax-av",
+         "ex": "us-echo-psax-av",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع القصير: الصمام التاجي",
+          "PSAX: mitral valve level"
+         ],
+         "id": "org-heart-us-echo-psax-mv",
+         "ex": "us-echo-psax-mv",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع القصير: العضلات الحلمية",
+          "PSAX: papillary muscle level"
+         ],
+         "id": "org-heart-us-echo-psax-pm",
+         "ex": "us-echo-psax-pm",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع الطويل جانب القص (PLAX)",
+          "Parasternal long axis (PLAX)"
+         ],
+         "id": "org-heart-us-echo-plax",
+         "ex": "us-echo-plax",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "البطين الأيمن وTAPSE",
+          "RV function (TAPSE)"
+         ],
+         "id": "org-heart-us-echo-tapse",
+         "ex": "us-echo-tapse",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إيكو الجهد",
+          "Stress echo"
+         ],
+         "id": "org-heart-us-echo-stress",
+         "ex": "us-echo-stress",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوريد الأجوف السفلي تحت الضلوع",
+          "Subcostal IVC"
+         ],
+         "id": "org-heart-us-echo-ivc",
+         "ex": "us-echo-ivc",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تحت الضلوع: أربع حجرات",
+          "Subcostal four-chamber"
+         ],
+         "id": "org-heart-us-echo-subcostal",
+         "ex": "us-echo-subcostal",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فوق القص: قوس الأبهر",
+          "Suprasternal: aortic arch"
+         ],
+         "id": "org-heart-us-echo-suprasternal",
+         "ex": "us-echo-suprasternal",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الإيكو عبر المريء (TEE)",
+          "Transoesophageal echo (TEE)"
+         ],
+         "id": "org-heart-us-echo-tee",
+         "ex": "us-echo-tee",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-heart"
+      },
+      {
+       "name": [
+        "الأبهر",
+        "Aorta"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "CTA الأبهر البطني (قبل وبعد دعامة EVAR)",
+          "CTA abdominal aorta (pre/post EVAR)"
+         ],
+         "id": "org-aorta-cta-abdominal-aorta",
+         "ex": "cta-abdominal-aorta",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA الأبهر الصدري",
+          "CTA thoracic aorta"
+         ],
+         "id": "org-aorta-cta-thoracic-aorta",
+         "ex": "cta-thoracic-aorta",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأبهر البطني",
+          "Abdominal aorta"
+         ],
+         "id": "org-aorta-us-aorta",
+         "ex": "us-aorta",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الصمام الأبهري",
+          "Aortic valve Doppler"
+         ],
+         "id": "org-aorta-us-echo-aortic-doppler",
+         "ex": "us-echo-aortic-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع القصير: مستوى الصمام الأبهري",
+          "PSAX: aortic valve level"
+         ],
+         "id": "org-aorta-us-echo-psax-av",
+         "ex": "us-echo-psax-av",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فوق القص: قوس الأبهر",
+          "Suprasternal: aortic arch"
+         ],
+         "id": "org-aorta-us-echo-suprasternal",
+         "ex": "us-echo-suprasternal",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-aorta"
+      },
+      {
+       "name": [
+        "شرايين الرقبة والدماغ",
+        "Neck and cerebral vessels"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوعية الدماغية بالـ CT (CTA الرأس)",
+          "CT angiography of the head (CTA head)"
+         ],
+         "id": "org-neck-vessels-cta-head",
+         "ex": "cta-head",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوعية الرقبية بالـ CT (CTA الرقبة)",
+          "CT angiography of the neck (CTA neck)"
+         ],
+         "id": "org-neck-vessels-cta-neck",
+         "ex": "cta-neck",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوردة الدماغية بالـ CT (CTV)",
+          "CT venography of the head (CTV)"
+         ],
+         "id": "org-neck-vessels-ctv-head",
+         "ex": "ctv-head",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA الرأس والرقبة (السكتة الحادة)",
+          "CTA head and neck (acute stroke)"
+         ],
+         "id": "org-neck-vessels-cta-head-neck",
+         "ex": "cta-head-neck",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير أوعية الدماغ (MRA)",
+          "MRA head (circle of Willis)"
+         ],
+         "id": "org-neck-vessels-mra-head",
+         "ex": "mra-head",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير أوعية الرقبة (MRA)",
+          "MRA neck (carotid and vertebral)"
+         ],
+         "id": "org-neck-vessels-mra-neck",
+         "ex": "mra-neck",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر السباتي المزدوج",
+          "Carotid duplex"
+         ],
+         "id": "org-neck-vessels-us-carotid",
+         "ex": "us-carotid",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الشريان الفقري",
+          "Vertebral artery"
+         ],
+         "id": "org-neck-vessels-us-vertebral",
+         "ex": "us-vertebral",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-neck-vessels"
+      },
+      {
+       "name": [
+        "الأوعية الطرفية",
+        "Peripheral arteries and veins"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "CT البطن والحوض بالصبغة (طور وريدي)",
+          "CT abdomen and pelvis with contrast (portal venous)"
+         ],
+         "id": "org-peripheral-vessels-ct-abdomen-pelvis-contrast",
+         "ex": "ct-abdomen-pelvis-contrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT قياس تكلس الشرايين التاجية",
+          "CT coronary artery calcium score"
+         ],
+         "id": "org-peripheral-vessels-ct-calcium-score",
+         "ex": "ct-calcium-score",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA أوعية الساقين (Runoff)",
+          "CTA lower-limb runoff"
+         ],
+         "id": "org-peripheral-vessels-cta-runoff",
+         "ex": "cta-runoff",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA الشرايين الكلوية",
+          "CTA renal arteries"
+         ],
+         "id": "org-peripheral-vessels-cta-renal-arteries",
+         "ex": "cta-renal-arteries",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير أوعية الطرفين السفليين (Runoff MRA)",
+          "Lower-limb runoff MRA"
+         ],
+         "id": "org-peripheral-vessels-mra-runoff",
+         "ex": "mra-runoff",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الناسور الشرياني الوريدي",
+          "AV fistula"
+         ],
+         "id": "org-peripheral-vessels-us-av-fistula",
+         "ex": "us-av-fistula",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الصمام الأبهري",
+          "Aortic valve Doppler"
+         ],
+         "id": "org-peripheral-vessels-us-echo-aortic-doppler",
+         "ex": "us-echo-aortic-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "خثار الأوردة العميقة (DVT)",
+          "Deep vein thrombosis (DVT)"
+         ],
+         "id": "org-peripheral-vessels-us-dvt",
+         "ex": "us-dvt",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الدماغ عند الرضّع",
+          "Infant cerebral Doppler"
+         ],
+         "id": "org-peripheral-vessels-us-neo-doppler",
+         "ex": "us-neo-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوريد الأجوف السفلي",
+          "Inferior vena cava"
+         ],
+         "id": "org-peripheral-vessels-us-ivc-abd",
+         "ex": "us-ivc-abd",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "شرايين الطرف السفلي",
+          "Lower limb arterial duplex"
+         ],
+         "id": "org-peripheral-vessels-us-lower-arterial",
+         "ex": "us-lower-arterial",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر وريد الباب",
+          "Portal vein Doppler"
+         ],
+         "id": "org-peripheral-vessels-us-portal-doppler",
+         "ex": "us-portal-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر شريان الكلية",
+          "Renal artery Doppler"
+         ],
+         "id": "org-peripheral-vessels-us-renal-artery",
+         "ex": "us-renal-artery",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوريد الأجوف السفلي تحت الضلوع",
+          "Subcostal IVC"
+         ],
+         "id": "org-peripheral-vessels-us-echo-ivc",
+         "ex": "us-echo-ivc",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر عبر الجمجمة (TCD)",
+          "Transcranial Doppler (TCD)"
+         ],
+         "id": "org-peripheral-vessels-us-tcd",
+         "ex": "us-tcd",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الحبل السري والرحم",
+          "Umbilical and uterine Doppler"
+         ],
+         "id": "org-peripheral-vessels-us-ob-doppler",
+         "ex": "us-ob-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "شرايين الطرف العلوي",
+          "Upper limb arterial duplex"
+         ],
+         "id": "org-peripheral-vessels-us-upper-arterial",
+         "ex": "us-upper-arterial",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "أوردة الطرف العلوي",
+          "Upper limb veins"
+         ],
+         "id": "org-peripheral-vessels-us-upper-veins",
+         "ex": "us-upper-veins",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوالي الخصية",
+          "Varicocele"
+         ],
+         "id": "org-peripheral-vessels-us-varicocele",
+         "ex": "us-varicocele",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوالي الساقين (القلس)",
+          "Varicose veins (reflux)"
+         ],
+         "id": "org-peripheral-vessels-us-varicose",
+         "ex": "us-varicose",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الشريان الفقري",
+          "Vertebral artery"
+         ],
+         "id": "org-peripheral-vessels-us-vertebral",
+         "ex": "us-vertebral",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كامل عظم الفخذ (كسور غير نمطية)",
+          "Full-length femur (atypical femoral fractures)"
+         ],
+         "id": "org-peripheral-vessels-dxa-aff-femur",
+         "ex": "dxa-aff-femur",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        }
+       ],
+       "id": "org-peripheral-vessels"
+      }
+     ],
+     "id": "sys-cardio"
+    },
+    {
+     "name": [
+      "الجهاز الهضمي",
+      "Digestive system"
+     ],
+     "kids": [
+      {
+       "name": [
+        "الغدد اللعابية",
+        "Salivary glands"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "الغدة النكفية",
+          "Parotid gland"
+         ],
+         "id": "org-salivary-us-parotid",
+         "ex": "us-parotid",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الغدة تحت الفك",
+          "Submandibular gland"
+         ],
+         "id": "org-salivary-us-submandibular",
+         "ex": "us-submandibular",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-salivary"
+      },
+      {
+       "name": [
+        "المريء",
+        "Oesophagus"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "بلعة الباريوم للمريء AP/RAO",
+          "Barium swallow AP/RAO"
+         ],
+         "id": "org-esophagus-gi-barium-swallow-rao",
+         "ex": "gi-barium-swallow-rao",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "بلعة الباريوم جانبي",
+          "Barium swallow lateral"
+         ],
+         "id": "org-esophagus-gi-barium-swallow-lat",
+         "ex": "gi-barium-swallow-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سلسلة العملة المعدنية المبلوعة",
+          "Swallowed coin series"
+         ],
+         "id": "org-esophagus-sp-fb-coin",
+         "ex": "sp-fb-coin",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي PA/AP (المعدة والاثنا عشري)",
+          "Upper GI PA/AP"
+         ],
+         "id": "org-esophagus-gi-upper-pa",
+         "ex": "gi-upper-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي RAO (البواب والاثنا عشري)",
+          "Upper GI RAO"
+         ],
+         "id": "org-esophagus-gi-upper-rao",
+         "ex": "gi-upper-rao",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي بالتباين المزدوج",
+          "Upper GI double contrast"
+         ],
+         "id": "org-esophagus-gi-upper-double",
+         "ex": "gi-upper-double",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي جانبي أيسر",
+          "Upper GI left lateral"
+         ],
+         "id": "org-esophagus-gi-upper-lat",
+         "ex": "gi-upper-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير البلع الديناميكي بالفلورسكوبي (VFSS)",
+          "Videofluoroscopic swallow study (VFSS)"
+         ],
+         "id": "org-esophagus-gi-vfss",
+         "ex": "gi-vfss",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الإيكو عبر المريء (TEE)",
+          "Transoesophageal echo (TEE)"
+         ],
+         "id": "org-esophagus-us-echo-tee",
+         "ex": "us-echo-tee",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-esophagus"
+      },
+      {
+       "name": [
+        "المعدة",
+        "Stomach"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي PA/AP (المعدة والاثنا عشري)",
+          "Upper GI PA/AP"
+         ],
+         "id": "org-stomach-gi-upper-pa",
+         "ex": "gi-upper-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي RAO (البواب والاثنا عشري)",
+          "Upper GI RAO"
+         ],
+         "id": "org-stomach-gi-upper-rao",
+         "ex": "gi-upper-rao",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي بالتباين المزدوج",
+          "Upper GI double contrast"
+         ],
+         "id": "org-stomach-gi-upper-double",
+         "ex": "gi-upper-double",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجهاز الهضمي العلوي جانبي أيسر",
+          "Upper GI left lateral"
+         ],
+         "id": "org-stomach-gi-upper-lat",
+         "ex": "gi-upper-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تضيق البواب عند الرضّع",
+          "Infantile pyloric stenosis"
+         ],
+         "id": "org-stomach-us-pylorus",
+         "ex": "us-pylorus",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-stomach"
+      },
+      {
+       "name": [
+        "الأمعاء الدقيقة",
+        "Small intestine"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "حقن الأمعاء الدقيقة بالأنبوب (Enteroclysis)",
+          "Small bowel enteroclysis"
+         ],
+         "id": "org-small-bowel-gi-enteroclysis",
+         "ex": "gi-enteroclysis",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "متابعة الأمعاء الدقيقة PA (SBFT)",
+          "Small bowel follow-through PA"
+         ],
+         "id": "org-small-bowel-gi-sbft",
+         "ex": "gi-sbft",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "اللفائفي الانتهائي (لقطة موضعية بالضغط)",
+          "Terminal ileum spot compression"
+         ],
+         "id": "org-small-bowel-gi-ti-spot",
+         "ex": "gi-ti-spot",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الأمعاء الدقيقة (Enterography)",
+          "CT enterography"
+         ],
+         "id": "org-small-bowel-ct-enterography",
+         "ex": "ct-enterography",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA الأوعية المساريقية (نزف أو إقفار)",
+          "CTA mesenteric vessels (bleeding or ischaemia)"
+         ],
+         "id": "org-small-bowel-cta-mesenteric",
+         "ex": "cta-mesenteric",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "انغلاف الأمعاء",
+          "Intussusception"
+         ],
+         "id": "org-small-bowel-us-intussusception",
+         "ex": "us-intussusception",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-small-bowel"
+      },
+      {
+       "name": [
+        "القولون والمستقيم",
+        "Colon and rectum"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "حقنة الباريوم للقولون AP/PA",
+          "Barium enema AP/PA"
+         ],
+         "id": "org-colon-gi-enema-ap",
+         "ex": "gi-enema-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "حقنة الباريوم مائل (الزوايا والقولون السيني)",
+          "Barium enema obliques"
+         ],
+         "id": "org-colon-gi-enema-oblique",
+         "ex": "gi-enema-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "استلقاء جانبي للقولون (تباين مزدوج)",
+          "Colon lateral decubitus (double contrast)"
+         ],
+         "id": "org-colon-gi-enema-decub",
+         "ex": "gi-enema-decub",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير التغوط بالفلورسكوبي (Defecography)",
+          "Fluoroscopic defecography"
+         ],
+         "id": "org-colon-gi-defecography",
+         "ex": "gi-defecography",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المستقيم جانبي (حقنة الباريوم)",
+          "Lateral rectum"
+         ],
+         "id": "org-colon-gi-rectum-lat",
+         "ex": "gi-rectum-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT تنظير القولون الافتراضي (CTC)",
+          "CT colonography (virtual colonoscopy)"
+         ],
+         "id": "org-colon-ct-colonography",
+         "ex": "ct-colonography",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الزائدة الدودية",
+          "Appendix"
+         ],
+         "id": "org-colon-us-appendix",
+         "ex": "us-appendix",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-colon"
+      },
+      {
+       "name": [
+        "الكبد",
+        "Liver"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية عبر الجلد والكبد (PTC)",
+          "Percutaneous transhepatic cholangiography (PTC)"
+         ],
+         "id": "org-liver-biliary-ptc",
+         "ex": "biliary-ptc",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "البطن (الكبد والحصى المرارية)",
+          "Plain abdomen (liver & gallstones)"
+         ],
+         "id": "org-liver-liver-plain",
+         "ex": "liver-plain",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الكبد متعدد الأطوار",
+          "CT liver multiphase"
+         ],
+         "id": "org-liver-ct-liver-multiphase",
+         "ex": "ct-liver-multiphase",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الكبد",
+          "MRI liver (multiphase)"
+         ],
+         "id": "org-liver-mri-liver",
+         "ex": "mri-liver",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سونار الكبد",
+          "Liver ultrasound"
+         ],
+         "id": "org-liver-us-liver",
+         "ex": "us-liver",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-liver"
+      },
+      {
+       "name": [
+        "المرارة والقنوات الصفراوية",
+        "Gallbladder and bile ducts"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية بالمنظار (ERCP)",
+          "ERCP (biliary)"
+         ],
+         "id": "org-biliary-biliary-ercp",
+         "ex": "biliary-ercp",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ERCP (القناة البنكرياسية)",
+          "ERCP (pancreatic duct)"
+         ],
+         "id": "org-biliary-pancreas-ercp",
+         "ex": "pancreas-ercp",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية أثناء الجراحة",
+          "Operative cholangiogram"
+         ],
+         "id": "org-biliary-biliary-operative",
+         "ex": "biliary-operative",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية عبر الجلد والكبد (PTC)",
+          "Percutaneous transhepatic cholangiography (PTC)"
+         ],
+         "id": "org-biliary-biliary-ptc",
+         "ex": "biliary-ptc",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القناة الصفراوية عبر أنبوب T",
+          "T-tube cholangiogram"
+         ],
+         "id": "org-biliary-biliary-ttube",
+         "ex": "biliary-ttube",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين القنوات الصفراوية (MRCP)",
+          "MR cholangiopancreatography (MRCP)"
+         ],
+         "id": "org-biliary-mri-mrcp",
+         "ex": "mri-mrcp",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القناة الصفراوية المشتركة",
+          "Common bile duct"
+         ],
+         "id": "org-biliary-us-bile-duct",
+         "ex": "us-bile-duct",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المرارة",
+          "Gallbladder"
+         ],
+         "id": "org-biliary-us-gallbladder",
+         "ex": "us-gallbladder",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-biliary"
+      },
+      {
+       "name": [
+        "البنكرياس",
+        "Pancreas"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "ERCP (القناة البنكرياسية)",
+          "ERCP (pancreatic duct)"
+         ],
+         "id": "org-pancreas-pancreas-ercp",
+         "ex": "pancreas-ercp",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "البطن (تكلسات البنكرياس)",
+          "Plain abdomen (pancreatic calcification)"
+         ],
+         "id": "org-pancreas-pancreas-plain",
+         "ex": "pancreas-plain",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT البنكرياس (بروتوكول البنكرياس)",
+          "CT pancreas protocol"
+         ],
+         "id": "org-pancreas-ct-pancreas",
+         "ex": "ct-pancreas",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين القنوات الصفراوية (MRCP)",
+          "MR cholangiopancreatography (MRCP)"
+         ],
+         "id": "org-pancreas-mri-mrcp",
+         "ex": "mri-mrcp",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "البنكرياس",
+          "Pancreas"
+         ],
+         "id": "org-pancreas-us-pancreas",
+         "ex": "us-pancreas",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-pancreas"
+      }
+     ],
+     "id": "sys-digestive"
+    },
+    {
+     "name": [
+      "الجهاز البولي",
+      "Urinary system"
+     ],
+     "kids": [
+      {
+       "name": [
+        "الكليتان",
+        "Kidneys"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "البطن AP مستلقٍ (KUB)",
+          "Abdomen AP supine (KUB)"
+         ],
+         "id": "org-kidneys-kub",
+         "ex": "kub",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الحويضة الأمامي (Nephrostogram)",
+          "Antegrade pyelogram (nephrostogram)"
+         ],
+         "id": "org-kidneys-urinary-antegrade",
+         "ex": "urinary-antegrade",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد 15 دقيقة",
+          "IVU: 15-minute film"
+         ],
+         "id": "org-kidneys-ivu-15min",
+         "ex": "ivu-15min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد 5 دقائق",
+          "IVU: 5-minute film"
+         ],
+         "id": "org-kidneys-ivu-5min",
+         "ex": "ivu-5min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة الكلية (دقيقة واحدة)",
+          "IVU: nephrogram (1 min)"
+         ],
+         "id": "org-kidneys-ivu-1min",
+         "ex": "ivu-1min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: مائل (RPO/LPO)",
+          "IVU: oblique (RPO/LPO)"
+         ],
+         "id": "org-kidneys-ivu-oblique",
+         "ex": "ivu-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد التبول",
+          "IVU: post-void film"
+         ],
+         "id": "org-kidneys-ivu-post-void",
+         "ex": "ivu-post-void",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: منبطح (إظهار الحالبين)",
+          "IVU: prone (ureters)"
+         ],
+         "id": "org-kidneys-ivu-prone",
+         "ex": "ivu-prone",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الحصى البولية (KUB) بجرعة منخفضة",
+          "CT KUB for urinary stones (low dose)"
+         ],
+         "id": "org-kidneys-ct-kub-stone",
+         "ex": "ct-kub-stone",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الغدة الكظرية (Washout)",
+          "CT adrenal (washout protocol)"
+         ],
+         "id": "org-kidneys-ct-adrenal",
+         "ex": "ct-adrenal",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT كتلة الكلية (بروتوكول الكلية)",
+          "CT renal mass protocol"
+         ],
+         "id": "org-kidneys-ct-renal-mass",
+         "ex": "ct-renal-mass",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المجاري البولية (CTU)",
+          "CT urography (CTU)"
+         ],
+         "id": "org-kidneys-ct-urography",
+         "ex": "ct-urography",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA الشرايين الكلوية",
+          "CTA renal arteries"
+         ],
+         "id": "org-kidneys-cta-renal-arteries",
+         "ex": "cta-renal-arteries",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "استسقاء الكلية",
+          "Hydronephrosis"
+         ],
+         "id": "org-kidneys-us-hydronephrosis",
+         "ex": "us-hydronephrosis",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكليتان",
+          "Kidneys"
+         ],
+         "id": "org-kidneys-us-kidneys",
+         "ex": "us-kidneys",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر شريان الكلية",
+          "Renal artery Doppler"
+         ],
+         "id": "org-kidneys-us-renal-artery",
+         "ex": "us-renal-artery",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-kidneys"
+      },
+      {
+       "name": [
+        "الحالبان",
+        "Ureters"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "البطن AP مستلقٍ (KUB)",
+          "Abdomen AP supine (KUB)"
+         ],
+         "id": "org-ureters-kub",
+         "ex": "kub",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد 15 دقيقة",
+          "IVU: 15-minute film"
+         ],
+         "id": "org-ureters-ivu-15min",
+         "ex": "ivu-15min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد 5 دقائق",
+          "IVU: 5-minute film"
+         ],
+         "id": "org-ureters-ivu-5min",
+         "ex": "ivu-5min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة الكلية (دقيقة واحدة)",
+          "IVU: nephrogram (1 min)"
+         ],
+         "id": "org-ureters-ivu-1min",
+         "ex": "ivu-1min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: مائل (RPO/LPO)",
+          "IVU: oblique (RPO/LPO)"
+         ],
+         "id": "org-ureters-ivu-oblique",
+         "ex": "ivu-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد التبول",
+          "IVU: post-void film"
+         ],
+         "id": "org-ureters-ivu-post-void",
+         "ex": "ivu-post-void",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: منبطح (إظهار الحالبين)",
+          "IVU: prone (ureters)"
+         ],
+         "id": "org-ureters-ivu-prone",
+         "ex": "ivu-prone",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "البطن (الكبد والحصى المرارية)",
+          "Plain abdomen (liver & gallstones)"
+         ],
+         "id": "org-ureters-liver-plain",
+         "ex": "liver-plain",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الحويضة الراجع (Retrograde pyelogram)",
+          "Retrograde pyelogram"
+         ],
+         "id": "org-ureters-urinary-rpg",
+         "ex": "urinary-rpg",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الحصى البولية (KUB) بجرعة منخفضة",
+          "CT KUB for urinary stones (low dose)"
+         ],
+         "id": "org-ureters-ct-kub-stone",
+         "ex": "ct-kub-stone",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المجاري البولية (CTU)",
+          "CT urography (CTU)"
+         ],
+         "id": "org-ureters-ct-urography",
+         "ex": "ct-urography",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-ureters"
+      },
+      {
+       "name": [
+        "المثانة",
+        "Urinary bladder"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير المثانة AP/مائل (Cystogram)",
+          "Cystogram AP/oblique"
+         ],
+         "id": "org-bladder-urinary-cystogram",
+         "ex": "urinary-cystogram",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الإحليل الراجع (RUG)",
+          "Retrograde urethrogram (RUG)"
+         ],
+         "id": "org-bladder-urinary-rug",
+         "ex": "urinary-rug",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير المثانة أثناء التبول (VCUG)",
+          "VCUG (micturating cystourethrogram)"
+         ],
+         "id": "org-bladder-urinary-vcug",
+         "ex": "urinary-vcug",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المثانة بالتصوير الرجعي (CT cystogram)",
+          "CT cystography (retrograde)"
+         ],
+         "id": "org-bladder-ct-cystography",
+         "ex": "ct-cystography",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المثانة وبقايا البول",
+          "Bladder and post-void residual"
+         ],
+         "id": "org-bladder-us-bladder-pvr",
+         "ex": "us-bladder-pvr",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المرارة",
+          "Gallbladder"
+         ],
+         "id": "org-bladder-us-gallbladder",
+         "ex": "us-gallbladder",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-bladder"
+      }
+     ],
+     "id": "sys-urinary"
+    },
+    {
+     "name": [
+      "الجهاز التناسلي",
+      "Reproductive system"
+     ],
+     "kids": [
+      {
+       "name": [
+        "البروستات والجهاز التناسلي الذكري",
+        "Prostate and male genitalia"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "رنين البروستات (mpMRI)",
+          "Prostate MRI (multiparametric)"
+         ],
+         "id": "org-male-genital-mri-prostate",
+         "ex": "mri-prostate",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "البروستات (عبر المستقيم TRUS)",
+          "Prostate (TRUS)"
+         ],
+         "id": "org-male-genital-us-prostate",
+         "ex": "us-prostate",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كيس الصفن والخصيتان",
+          "Scrotum and testes"
+         ],
+         "id": "org-male-genital-us-scrotum",
+         "ex": "us-scrotum",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-male-genital"
+      },
+      {
+       "name": [
+        "الرحم",
+        "Uterus"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير الرحم والبوقين (HSG)",
+          "Hysterosalpingography (HSG)"
+         ],
+         "id": "org-uterus-repro-hsg",
+         "ex": "repro-hsg",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "السائل الأمنيوسي (AFI)",
+          "Amniotic fluid (AFI)"
+         ],
+         "id": "org-uterus-us-ob-afi",
+         "ex": "us-ob-afi",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فحص التشوهات (18–22 أسبوعاً)",
+          "Anomaly scan (18–22 weeks)"
+         ],
+         "id": "org-uterus-us-ob-anomaly",
+         "ex": "us-ob-anomaly",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "طول عنق الرحم",
+          "Cervical length"
+         ],
+         "id": "org-uterus-us-ob-cervix",
+         "ex": "us-ob-cervix",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سماكة بطانة الرحم",
+          "Endometrial thickness"
+         ],
+         "id": "org-uterus-us-endometrium",
+         "ex": "us-endometrium",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "قياسات الجنين (BPD, HC, AC, FL)",
+          "Fetal biometry (BPD, HC, AC, FL)"
+         ],
+         "id": "org-uterus-us-ob-biometry",
+         "ex": "us-ob-biometry",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثلث الأول: عمر الحمل (CRL)",
+          "First trimester dating (CRL)"
+         ],
+         "id": "org-uterus-us-ob-dating",
+         "ex": "us-ob-dating",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الشفافية القفوية (NT)",
+          "Nuchal translucency (NT)"
+         ],
+         "id": "org-uterus-us-ob-nt",
+         "ex": "us-ob-nt",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "موقع المشيمة",
+          "Placental localisation"
+         ],
+         "id": "org-uterus-us-ob-placenta",
+         "ex": "us-ob-placenta",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الحبل السري والرحم",
+          "Umbilical and uterine Doppler"
+         ],
+         "id": "org-uterus-us-ob-doppler",
+         "ex": "us-ob-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرحم والمبيضان عبر البطن",
+          "Uterus and ovaries (transabdominal)"
+         ],
+         "id": "org-uterus-us-uterus-ta",
+         "ex": "us-uterus-ta",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرحم والمبيضان عبر المهبل",
+          "Uterus and ovaries (transvaginal)"
+         ],
+         "id": "org-uterus-us-uterus-tv",
+         "ex": "us-uterus-tv",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-uterus"
+      },
+      {
+       "name": [
+        "المبيضان",
+        "Ovaries"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "متابعة الحويصلات",
+          "Follicle monitoring"
+         ],
+         "id": "org-ovaries-us-follicles",
+         "ex": "us-follicles",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرحم والمبيضان عبر البطن",
+          "Uterus and ovaries (transabdominal)"
+         ],
+         "id": "org-ovaries-us-uterus-ta",
+         "ex": "us-uterus-ta",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرحم والمبيضان عبر المهبل",
+          "Uterus and ovaries (transvaginal)"
+         ],
+         "id": "org-ovaries-us-uterus-tv",
+         "ex": "us-uterus-tv",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-ovaries"
+      },
+      {
+       "name": [
+        "الثدي",
+        "Breast"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "وضعية ذيل الإبط (AT)",
+          "Axillary tail view (AT)"
+         ],
+         "id": "org-breast-mammo-axillary-tail",
+         "ex": "mammo-axillary-tail",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي CC (علوي سفلي)",
+          "Breast CC (craniocaudal)"
+         ],
+         "id": "org-breast-mammo-cc",
+         "ex": "mammo-cc",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي LM (وحشي إنسي 90°)",
+          "Breast LM (lateromedial 90°)"
+         ],
+         "id": "org-breast-mammo-lm",
+         "ex": "mammo-lm",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي LMO (وحشي إنسي مائل)",
+          "Breast LMO (lateromedial oblique)"
+         ],
+         "id": "org-breast-mammo-lmo",
+         "ex": "mammo-lmo",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي ML (إنسي وحشي 90°)",
+          "Breast ML (mediolateral 90°)"
+         ],
+         "id": "org-breast-mammo-ml",
+         "ex": "mammo-ml",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي MLO (إنسي وحشي مائل)",
+          "Breast MLO (mediolateral oblique)"
+         ],
+         "id": "org-breast-mammo-mlo",
+         "ex": "mammo-mlo",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي SIO (علوي وحشي سفلي إنسي مائل)",
+          "Breast SIO (superolateral–inferomedial oblique)"
+         ],
+         "id": "org-breast-mammo-sio",
+         "ex": "mammo-sio",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي XCCL (CC مبالغ وحشي)",
+          "Breast XCCL (exaggerated CC lateral)"
+         ],
+         "id": "org-breast-mammo-xccl",
+         "ex": "mammo-xccl",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي XCCM (CC مبالغ إنسي)",
+          "Breast XCCM (exaggerated CC medial)"
+         ],
+         "id": "org-breast-mammo-xccm",
+         "ex": "mammo-xccm",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي مع زرعة: وضعيات عادية",
+          "Breast with implant: standard views"
+         ],
+         "id": "org-breast-mammo-implant-std",
+         "ex": "mammo-implant-std",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "وضعية الشق (Cleavage)",
+          "Cleavage view (valley view)"
+         ],
+         "id": "org-breast-mammo-cleavage",
+         "ex": "mammo-cleavage",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إيكلوند CC (الزرعة مزاحة)",
+          "Eklund CC (implant displaced)"
+         ],
+         "id": "org-breast-mammo-eklund-cc",
+         "ex": "mammo-eklund-cc",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إيكلوند MLO (الزرعة مزاحة)",
+          "Eklund MLO (implant displaced)"
+         ],
+         "id": "org-breast-mammo-eklund-mlo",
+         "ex": "mammo-eklund-mlo",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الثدي الكبير (صور مقسّمة)",
+          "Large breast (split / tiled views)"
+         ],
+         "id": "org-breast-mammo-large",
+         "ex": "mammo-large",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "التكبير (Magnification)",
+          "Magnification view"
+         ],
+         "id": "org-breast-mammo-mag",
+         "ex": "mammo-mag",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ثدي الرجل (MLO وCC)",
+          "Male breast (MLO and CC)"
+         ],
+         "id": "org-breast-mammo-male",
+         "ex": "mammo-male",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوضعيات المدحرجة (RL / RM)",
+          "Rolled views (RL / RM)"
+         ],
+         "id": "org-breast-mammo-rolled",
+         "ex": "mammo-rolled",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المريضة الجالسة (كرسي متحرك أو حدب)",
+          "Seated patient (wheelchair or kyphosis)"
+         ],
+         "id": "org-breast-mammo-seated",
+         "ex": "mammo-seated",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الضغط الموضعي (Spot compression)",
+          "Spot compression"
+         ],
+         "id": "org-breast-mammo-spot",
+         "ex": "mammo-spot",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوضعية المماسّة (TAN)",
+          "Tangential view (TAN)"
+         ],
+         "id": "org-breast-mammo-tangential",
+         "ex": "mammo-tangential",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الثدي",
+          "MRI breast"
+         ],
+         "id": "org-breast-mri-breast",
+         "ex": "mri-breast",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سونار الثدي",
+          "Breast ultrasound"
+         ],
+         "id": "org-breast-us-breast",
+         "ex": "us-breast",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-breast"
+      }
+     ],
+     "id": "sys-repro"
+    },
+    {
+     "name": [
+      "الجهاز العصبي والحواس",
+      "Nervous system and senses"
+     ],
+     "kids": [
+      {
+       "name": [
+        "الدماغ",
+        "Brain"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "السرج التركي جانبي",
+          "Sella turcica lateral"
+         ],
+         "id": "org-brain-skull-sella-lat",
+         "ex": "skull-sella-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوعية الدماغية بالـ CT (CTA الرأس)",
+          "CT angiography of the head (CTA head)"
+         ],
+         "id": "org-brain-cta-head",
+         "ex": "cta-head",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT نفاذية الدماغ (السكتة الحادة)",
+          "CT brain perfusion (acute stroke)"
+         ],
+         "id": "org-brain-ct-brain-perfusion",
+         "ex": "ct-brain-perfusion",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الرأس (دون صبغة)",
+          "CT head (non-contrast)"
+         ],
+         "id": "org-brain-ct-head",
+         "ex": "ct-head",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الرأس بالصبغة",
+          "CT head with IV contrast"
+         ],
+         "id": "org-brain-ct-head-contrast",
+         "ex": "ct-head-contrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوردة الدماغية بالـ CT (CTV)",
+          "CT venography of the head (CTV)"
+         ],
+         "id": "org-brain-ctv-head",
+         "ex": "ctv-head",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CTA الرأس والرقبة (السكتة الحادة)",
+          "CTA head and neck (acute stroke)"
+         ],
+         "id": "org-brain-cta-head-neck",
+         "ex": "cta-head-neck",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الدماغ",
+          "MRI brain"
+         ],
+         "id": "org-brain-mri-brain",
+         "ex": "mri-brain",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الغدة النخامية",
+          "MRI pituitary"
+         ],
+         "id": "org-brain-mri-pituitary",
+         "ex": "mri-pituitary",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سونار الدماغ عبر اليافوخ",
+          "Cranial US via anterior fontanelle"
+         ],
+         "id": "org-brain-us-neo-cranial",
+         "ex": "us-neo-cranial",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "دوبلر الدماغ عند الرضّع",
+          "Infant cerebral Doppler"
+         ],
+         "id": "org-brain-us-neo-doppler",
+         "ex": "us-neo-doppler",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-brain"
+      },
+      {
+       "name": [
+        "النخاع الشوكي",
+        "Spinal cord"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "CT النخاع بعد الحقن (Myelogram)",
+          "CT myelogram"
+         ],
+         "id": "org-spinal-cord-ct-myelogram",
+         "ex": "ct-myelogram",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-spinal-cord"
+      },
+      {
+       "name": [
+        "العين والحجاج",
+        "Eye and orbit"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "القناة البصرية ريس (جداري-حجاجي مائل)",
+          "Optic canal Rhese (parieto-orbital oblique)"
+         ],
+         "id": "org-eye-orbit-rhese",
+         "ex": "orbit-rhese",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحجاجان كالدويل (PA محوري 15°)",
+          "Orbits Caldwell (PA axial 15°)"
+         ],
+         "id": "org-eye-orbit-caldwell",
+         "ex": "orbit-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحجاجان واترز",
+          "Orbits Waters"
+         ],
+         "id": "org-eye-orbit-waters",
+         "ex": "orbit-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحجاجان جانبي",
+          "Orbits lateral"
+         ],
+         "id": "org-eye-orbit-lat",
+         "ex": "orbit-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الحجاجين",
+          "CT orbits"
+         ],
+         "id": "org-eye-ct-orbits",
+         "ex": "ct-orbits",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سونار العين (B-scan)",
+          "Ocular B-scan"
+         ],
+         "id": "org-eye-us-eye-b",
+         "ex": "us-eye-b",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "قطر غمد العصب البصري",
+          "Optic nerve sheath diameter"
+         ],
+         "id": "org-eye-us-onsd",
+         "ex": "us-onsd",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-eye"
+      },
+      {
+       "name": [
+        "الأذن والعظم الصدغي",
+        "Ear and temporal bone"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "AP محوري للصخرة",
+          "AP axial (Towne) petrous"
+         ],
+         "id": "org-ear-temp-towne-petrous",
+         "ex": "temp-towne-petrous",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "أرسلان (المقطع الأمامي)",
+          "Arcelin (anterior profile)"
+         ],
+         "id": "org-ear-temp-arcelin",
+         "ex": "temp-arcelin",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "لو (محوري جانبي مائل 15°)",
+          "Law (axiolateral oblique 15°)"
+         ],
+         "id": "org-ear-temp-law",
+         "ex": "temp-law",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ماير",
+          "Mayer"
+         ],
+         "id": "org-ear-temp-mayer",
+         "ex": "temp-mayer",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "شولر (محوري جانبي)",
+          "Schüller (axiolateral)"
+         ],
+         "id": "org-ear-temp-schuller",
+         "ex": "temp-schuller",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ستنفرز (المقطع الخلفي)",
+          "Stenvers (posterior profile)"
+         ],
+         "id": "org-ear-temp-stenvers",
+         "ex": "temp-stenvers",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العظم الصدغي والأذن (HRCT)",
+          "CT temporal bone and ear (HRCT)"
+         ],
+         "id": "org-ear-ct-temporal-bone",
+         "ex": "ct-temporal-bone",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-ear"
+      },
+      {
+       "name": [
+        "الجيوب الأنفية والأنف",
+        "Paranasal sinuses and nose"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "AP محوري 15° رأسياً (كالدويل المعكوس)",
+          "AP axial 15° cephalad (reverse Caldwell)"
+         ],
+         "id": "org-sinuses-skull-reverse-caldwell",
+         "ex": "skull-reverse-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوجه PA محوري (كالدويل)",
+          "Facial PA axial (Caldwell)"
+         ],
+         "id": "org-sinuses-face-caldwell",
+         "ex": "face-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوجه الشوكي-الجداري (واترز المعكوس)",
+          "Facial acanthioparietal (reverse Waters)"
+         ],
+         "id": "org-sinuses-face-reverse-waters",
+         "ex": "face-reverse-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عظام الوجه الجداري-الشوكي (واترز)",
+          "Facial bones parietoacanthial (Waters)"
+         ],
+         "id": "org-sinuses-face-waters",
+         "ex": "face-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "واترز المعدّل",
+          "Modified Waters"
+         ],
+         "id": "org-sinuses-face-modified-waters",
+         "ex": "face-modified-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأنف واترز",
+          "Nasal Waters"
+         ],
+         "id": "org-sinuses-nose-waters",
+         "ex": "nose-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عظام الأنف جانبي (كل جهة)",
+          "Nasal bones lateral (each side)"
+         ],
+         "id": "org-sinuses-nose-lat",
+         "ex": "nose-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأنف مماسي (محوري)",
+          "Nasal tangential (axial)"
+         ],
+         "id": "org-sinuses-nose-tangential",
+         "ex": "nose-tangential",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحجاجان كالدويل (PA محوري 15°)",
+          "Orbits Caldwell (PA axial 15°)"
+         ],
+         "id": "org-sinuses-orbit-caldwell",
+         "ex": "orbit-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحجاجان واترز",
+          "Orbits Waters"
+         ],
+         "id": "org-sinuses-orbit-waters",
+         "ex": "orbit-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجيوب الأنفية PA كالدويل",
+          "Paranasal sinuses PA Caldwell"
+         ],
+         "id": "org-sinuses-sinus-caldwell",
+         "ex": "sinus-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجيوب الأنفية واترز",
+          "Paranasal sinuses Waters"
+         ],
+         "id": "org-sinuses-sinus-waters",
+         "ex": "sinus-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجيوب الأنفية جانبي",
+          "Paranasal sinuses lateral"
+         ],
+         "id": "org-sinuses-sinus-lat",
+         "ex": "sinus-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجيوب الأنفية واترز بفم مفتوح",
+          "Paranasal sinuses open-mouth Waters"
+         ],
+         "id": "org-sinuses-sinus-open-waters",
+         "ex": "sinus-open-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجيوب الأنفية تحت الذقن إلى القمة (SMV)",
+          "Paranasal sinuses submentovertex (SMV)"
+         ],
+         "id": "org-sinuses-sinus-smv",
+         "ex": "sinus-smv",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة PA محوري 15° (كالدويل)",
+          "Skull PA axial 15° (Caldwell)"
+         ],
+         "id": "org-sinuses-skull-caldwell",
+         "ex": "skull-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الجيوب الأنفية",
+          "CT paranasal sinuses"
+         ],
+         "id": "org-sinuses-ct-sinuses",
+         "ex": "ct-sinuses",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-sinuses"
+      }
+     ],
+     "id": "sys-nervous"
+    },
+    {
+     "name": [
+      "الغدد والجهاز اللمفي",
+      "Endocrine and lymphatic"
+     ],
+     "kids": [
+      {
+       "name": [
+        "الغدة الدرقية والجار درقية",
+        "Thyroid and parathyroid"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "CT الرقبة (نسج رخوة) بالصبغة",
+          "CT neck soft tissue with contrast"
+         ],
+         "id": "org-thyroid-ct-neck-soft-tissue",
+         "ex": "ct-neck-soft-tissue",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الغدد جارات الدرق رباعي الأطوار (4D)",
+          "CT parathyroid 4D"
+         ],
+         "id": "org-thyroid-ct-parathyroid-4d",
+         "ex": "ct-parathyroid-4d",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الرقبة (الأنسجة الرخوة)",
+          "MRI neck (soft tissue)"
+         ],
+         "id": "org-thyroid-mri-neck",
+         "ex": "mri-neck",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الغدد جارات الدرق",
+          "Parathyroid glands"
+         ],
+         "id": "org-thyroid-us-parathyroid",
+         "ex": "us-parathyroid",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الغدة الدرقية",
+          "Thyroid gland"
+         ],
+         "id": "org-thyroid-us-thyroid",
+         "ex": "us-thyroid",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عقيدات الدرق (TI-RADS)",
+          "Thyroid nodules (TI-RADS)"
+         ],
+         "id": "org-thyroid-us-thyroid-nodule",
+         "ex": "us-thyroid-nodule",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-thyroid"
+      },
+      {
+       "name": [
+        "الغدة الكظرية",
+        "Adrenal gland"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "CT الغدة الكظرية (Washout)",
+          "CT adrenal (washout protocol)"
+         ],
+         "id": "org-adrenal-ct-adrenal",
+         "ex": "ct-adrenal",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-adrenal"
+      },
+      {
+       "name": [
+        "الطحال والعقد اللمفية",
+        "Spleen and lymph nodes"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "عقد الإبط",
+          "Axillary nodes"
+         ],
+         "id": "org-spleen-lymph-us-axilla",
+         "ex": "us-axilla",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العقد اللمفية العنقية",
+          "Cervical lymph nodes"
+         ],
+         "id": "org-spleen-lymph-us-neck-nodes",
+         "ex": "us-neck-nodes",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الطحال",
+          "Spleen"
+         ],
+         "id": "org-spleen-lymph-us-spleen",
+         "ex": "us-spleen",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-spleen-lymph"
+      }
+     ],
+     "id": "sys-endocrine"
+    },
+    {
+     "name": [
+      "الجهاز العظمي والعضلي",
+      "Musculoskeletal system"
+     ],
+     "kids": [
+      {
+       "name": [
+        "الجمجمة والوجه",
+        "Skull and facial bones"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "AP محوري للصخرة",
+          "AP axial (Towne) petrous"
+         ],
+         "id": "org-skull-face-temp-towne-petrous",
+         "ex": "temp-towne-petrous",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "AP محوري 15° رأسياً (كالدويل المعكوس)",
+          "AP axial 15° cephalad (reverse Caldwell)"
+         ],
+         "id": "org-skull-face-skull-reverse-caldwell",
+         "ex": "skull-reverse-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأسنان المجنّح (Bitewing)",
+          "Dental bitewing"
+         ],
+         "id": "org-skull-face-dental-bitewing",
+         "ex": "dental-bitewing",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأسنان الإطباقي (Occlusal)",
+          "Dental occlusal"
+         ],
+         "id": "org-skull-face-dental-occlusal",
+         "ex": "dental-occlusal",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأسنان الذروي (Periapical)",
+          "Dental periapical"
+         ],
+         "id": "org-skull-face-dental-periapical",
+         "ex": "dental-periapical",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوجه PA محوري (كالدويل)",
+          "Facial PA axial (Caldwell)"
+         ],
+         "id": "org-skull-face-face-caldwell",
+         "ex": "face-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوجه الشوكي-الجداري (واترز المعكوس)",
+          "Facial acanthioparietal (reverse Waters)"
+         ],
+         "id": "org-skull-face-face-reverse-waters",
+         "ex": "face-reverse-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عظام الوجه جانبي",
+          "Facial bones lateral"
+         ],
+         "id": "org-skull-face-face-lat",
+         "ex": "face-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عظام الوجه الجداري-الشوكي (واترز)",
+          "Facial bones parietoacanthial (Waters)"
+         ],
+         "id": "org-skull-face-face-waters",
+         "ex": "face-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الوجه تحت الذقن إلى القمة (القوسان الوجنيان)",
+          "Facial submentovertex (zygomatic arches)"
+         ],
+         "id": "org-skull-face-face-smv",
+         "ex": "face-smv",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سيفالومتري جانبي (Cephalometric)",
+          "Lateral cephalometric"
+         ],
+         "id": "org-skull-face-dental-ceph",
+         "ex": "dental-ceph",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفك السفلي AP محوري (تاون)",
+          "Mandible AP axial (Towne)"
+         ],
+         "id": "org-skull-face-mand-towne",
+         "ex": "mand-towne",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفك السفلي PA",
+          "Mandible PA"
+         ],
+         "id": "org-skull-face-mand-pa",
+         "ex": "mand-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفك السفلي PA محوري (20–30°)",
+          "Mandible PA axial (20–30°)"
+         ],
+         "id": "org-skull-face-mand-pa-axial",
+         "ex": "mand-pa-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفك السفلي محوري جانبي مائل",
+          "Mandible axiolateral oblique"
+         ],
+         "id": "org-skull-face-mand-axiolat",
+         "ex": "mand-axiolat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفك السفلي تحت الذقن إلى القمة (SMV)",
+          "Mandible submentovertex (SMV)"
+         ],
+         "id": "org-skull-face-mand-smv",
+         "ex": "mand-smv",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "واترز المعدّل",
+          "Modified Waters"
+         ],
+         "id": "org-skull-face-face-modified-waters",
+         "ex": "face-modified-waters",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عظام الأنف جانبي (كل جهة)",
+          "Nasal bones lateral (each side)"
+         ],
+         "id": "org-skull-face-nose-lat",
+         "ex": "nose-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "بانوراما الأسنان (OPG)",
+          "Panoramic dental (OPG)"
+         ],
+         "id": "org-skull-face-dental-opg",
+         "ex": "dental-opg",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجيوب الأنفية تحت الذقن إلى القمة (SMV)",
+          "Paranasal sinuses submentovertex (SMV)"
+         ],
+         "id": "org-skull-face-sinus-smv",
+         "ex": "sinus-smv",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "السرج التركي جانبي",
+          "Sella turcica lateral"
+         ],
+         "id": "org-skull-face-skull-sella-lat",
+         "ex": "skull-sella-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة AP محوري 30° (تاون)",
+          "Skull AP axial 30° (Towne)"
+         ],
+         "id": "org-skull-face-skull-towne",
+         "ex": "skull-towne",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة هاس (PA محوري 25°)",
+          "Skull Haas (PA axial 25°)"
+         ],
+         "id": "org-skull-face-skull-haas",
+         "ex": "skull-haas",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة PA",
+          "Skull PA"
+         ],
+         "id": "org-skull-face-skull-pa",
+         "ex": "skull-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة PA محوري 15° (كالدويل)",
+          "Skull PA axial 15° (Caldwell)"
+         ],
+         "id": "org-skull-face-skull-caldwell",
+         "ex": "skull-caldwell",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "قاعدة الجمجمة تحت الذقن إلى القمة (SMV)",
+          "Skull base submentovertex (SMV)"
+         ],
+         "id": "org-skull-face-skull-smv",
+         "ex": "skull-smv",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة جانبي بشعاع أفقي (رضوض)",
+          "Skull cross-table lateral (trauma)"
+         ],
+         "id": "org-skull-face-skull-cross-table-lat",
+         "ex": "skull-cross-table-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الجمجمة الجانبي",
+          "Skull lateral"
+         ],
+         "id": "org-skull-face-skull-lat",
+         "ex": "skull-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل الفكي الصدغي AP محوري (تاون)",
+          "TMJ AP axial (Towne)"
+         ],
+         "id": "org-skull-face-tmj-towne",
+         "ex": "tmj-towne",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سلسلة جمجمة الرضوض",
+          "Trauma skull series"
+         ],
+         "id": "org-skull-face-sp-trauma-skull",
+         "ex": "sp-trauma-skull",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القوس الوجني مماسي مائل",
+          "Zygomatic arch tangential oblique"
+         ],
+         "id": "org-skull-face-arch-tangential",
+         "ex": "arch-tangential",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأقواس الوجنية AP محوري (تاون المعدّل)",
+          "Zygomatic arches AP axial (modified Towne)"
+         ],
+         "id": "org-skull-face-arch-modified-towne",
+         "ex": "arch-modified-towne",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القوسان الوجنيان SMV (مقبض الإبريق)",
+          "Zygomatic arches SMV (jug-handle)"
+         ],
+         "id": "org-skull-face-arch-smv-jug",
+         "ex": "arch-smv-jug",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT عظام الوجه",
+          "CT facial bones"
+         ],
+         "id": "org-skull-face-ct-facial-bones",
+         "ex": "ct-facial-bones",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الفك السفلي",
+          "CT mandible"
+         ],
+         "id": "org-skull-face-ct-mandible",
+         "ex": "ct-mandible",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الجمجمة ثلاثي الأبعاد",
+          "CT skull with 3D reformats"
+         ],
+         "id": "org-skull-face-ct-skull-3d",
+         "ex": "ct-skull-3d",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأشعة المقطعية المخروطية للأسنان (CBCT)",
+          "Dental CBCT"
+         ],
+         "id": "org-skull-face-dental-cbct",
+         "ex": "dental-cbct",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-skull-face"
+      },
+      {
+       "name": [
+        "المفصل الفكي الصدغي",
+        "Temporomandibular joint"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "المفصل الفكي الصدغي AP محوري (تاون)",
+          "TMJ AP axial (Towne)"
+         ],
+         "id": "org-tmj-tmj-towne",
+         "ex": "tmj-towne",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل الفكي الصدغي محوري جانبي مائل (لو/شولر)، فم مغلق",
+          "TMJ axiolateral oblique (Law/Schüller), closed mouth"
+         ],
+         "id": "org-tmj-tmj-closed",
+         "ex": "tmj-closed",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل الفكي الصدغي محوري جانبي مائل، فم مفتوح",
+          "TMJ axiolateral oblique, open mouth"
+         ],
+         "id": "org-tmj-tmj-open",
+         "ex": "tmj-open",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT مفصل الفك والصدغ (TMJ)",
+          "CT temporomandibular joints (TMJ)"
+         ],
+         "id": "org-tmj-ct-tmj",
+         "ex": "ct-tmj",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        }
+       ],
+       "id": "org-tmj"
+      },
+      {
+       "name": [
+        "العمود الفقري",
+        "Spine"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "عمر العظام (اليد والرسغ الأيسر - ريسر)",
+          "Bone age (left hand & wrist - Risser)"
+         ],
+         "id": "org-spine-scoliosis-bone-age",
+         "ex": "scoliosis-bone-age",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي AP محوري 15° رأسياً",
+          "Cervical spine AP axial 15° cephalad"
+         ],
+         "id": "org-spine-cervical-ap-axial",
+         "ex": "cervical-ap-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي فوكس (AP للسن)",
+          "Cervical spine Fuchs (AP dens)"
+         ],
+         "id": "org-spine-cervical-fuchs",
+         "ex": "cervical-fuchs",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي جانبي أفقي (رضوض)",
+          "Cervical spine cross-table lateral (trauma)"
+         ],
+         "id": "org-spine-cervical-cross-table",
+         "ex": "cervical-cross-table",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي جانبي بثني وبسط",
+          "Cervical spine flexion & extension lateral"
+         ],
+         "id": "org-spine-cervical-flex-ext",
+         "ex": "cervical-flex-ext",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي جانبي (واقف)",
+          "Cervical spine lateral (erect)"
+         ],
+         "id": "org-spine-cervical-lat",
+         "ex": "cervical-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي مائل RAO/LAO (الثقوب بين الفقرات)",
+          "Cervical spine oblique RAO/LAO (foramina)"
+         ],
+         "id": "org-spine-cervical-oblique",
+         "ex": "cervical-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي فم مفتوح (السن C1–C2)",
+          "Cervical spine open mouth (odontoid)"
+         ],
+         "id": "org-spine-cervical-open-mouth",
+         "ex": "cervical-open-mouth",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي مقطع الأعمدة (المفاصل الوجهية)",
+          "Cervical spine pillar view"
+         ],
+         "id": "org-spine-cervical-pillar",
+         "ex": "cervical-pillar",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود العنقي السباح (الوصل الرقبي الصدري C7–T1)",
+          "Cervical spine swimmer’s (cervicothoracic)"
+         ],
+         "id": "org-spine-cervical-swimmers",
+         "ex": "cervical-swimmers",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العصعص AP محوري (10° ذيلياً)",
+          "Coccyx AP axial (10° caudad)"
+         ],
+         "id": "org-spine-coccyx-ap-axial",
+         "ex": "coccyx-ap-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود كاملاً PA/AP واقف (الجنف)",
+          "Full spine PA/AP erect (scoliosis)"
+         ],
+         "id": "org-spine-scoliosis-full-pa",
+         "ex": "scoliosis-full-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود كاملاً جانبي واقف (الجنف)",
+          "Full spine lateral erect (scoliosis)"
+         ],
+         "id": "org-spine-scoliosis-full-lat",
+         "ex": "scoliosis-full-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "L5–S1 جانبي (لقطة موضعية)",
+          "L5–S1 lateral spot"
+         ],
+         "id": "org-spine-lumbar-l5s1-lat",
+         "ex": "lumbar-l5s1-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني AP",
+          "Lumbar spine AP"
+         ],
+         "id": "org-spine-lumbar-ap",
+         "ex": "lumbar-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني AP محوري L5–S1",
+          "Lumbar spine AP axial L5–S1"
+         ],
+         "id": "org-spine-lumbar-l5s1-ap",
+         "ex": "lumbar-l5s1-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني جانبي أفقي (رضوض)",
+          "Lumbar spine cross-table lateral (trauma)"
+         ],
+         "id": "org-spine-lumbar-cross-table",
+         "ex": "lumbar-cross-table",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني جانبي بثني وبسط",
+          "Lumbar spine flexion & extension"
+         ],
+         "id": "org-spine-lumbar-flex-ext",
+         "ex": "lumbar-flex-ext",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني جانبي",
+          "Lumbar spine lateral"
+         ],
+         "id": "org-spine-lumbar-lat",
+         "ex": "lumbar-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني مائل (الكلب الاسكتلندي)",
+          "Lumbar spine oblique (Scottie dog)"
+         ],
+         "id": "org-spine-lumbar-oblique",
+         "ex": "lumbar-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العجز والعصعص جانبي",
+          "Sacrum & coccyx lateral"
+         ],
+         "id": "org-spine-sacrum-coccyx-lat",
+         "ex": "sacrum-coccyx-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العجز AP محوري (15° رأسياً)",
+          "Sacrum AP axial (15° cephalad)"
+         ],
+         "id": "org-spine-sacrum-ap-axial",
+         "ex": "sacrum-ap-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود كاملاً بالانحناء الجانبي (فيرغسون)",
+          "Scoliosis side-bending (Ferguson)"
+         ],
+         "id": "org-spine-scoliosis-bending",
+         "ex": "scoliosis-bending",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود الصدري AP",
+          "Thoracic spine AP"
+         ],
+         "id": "org-spine-thoracic-ap",
+         "ex": "thoracic-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود الصدري جانبي أفقي (رضوض)",
+          "Thoracic spine cross-table lateral (trauma)"
+         ],
+         "id": "org-spine-thoracic-cross-table",
+         "ex": "thoracic-cross-table",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود الصدري جانبي بثني وبسط",
+          "Thoracic spine flexion & extension"
+         ],
+         "id": "org-spine-thoracic-flex-ext",
+         "ex": "thoracic-flex-ext",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود الصدري جانبي",
+          "Thoracic spine lateral"
+         ],
+         "id": "org-spine-thoracic-lat",
+         "ex": "thoracic-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود الصدري مائل",
+          "Thoracic spine oblique"
+         ],
+         "id": "org-spine-thoracic-oblique",
+         "ex": "thoracic-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سلسلة الرضوض الأساسية (عنقي، صدر، حوض)",
+          "Trauma series (C-spine, chest, pelvis)"
+         ],
+         "id": "org-spine-sp-trauma-series",
+         "ex": "sp-trauma-series",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العمود الفقري العنقي",
+          "CT cervical spine"
+         ],
+         "id": "org-spine-ct-cervical-spine",
+         "ex": "ct-cervical-spine",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العمود الفقري القطني",
+          "CT lumbar spine"
+         ],
+         "id": "org-spine-ct-lumbar-spine",
+         "ex": "ct-lumbar-spine",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT النخاع بعد الحقن (Myelogram)",
+          "CT myelogram"
+         ],
+         "id": "org-spine-ct-myelogram",
+         "ex": "ct-myelogram",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المفصلين العجزيين الحرقفيين",
+          "CT sacroiliac joints"
+         ],
+         "id": "org-spine-ct-si-joints",
+         "ex": "ct-si-joints",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العجز والعصعص",
+          "CT sacrum and coccyx"
+         ],
+         "id": "org-spine-ct-sacrum-coccyx",
+         "ex": "ct-sacrum-coccyx",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العمود الفقري الصدري",
+          "CT thoracic spine"
+         ],
+         "id": "org-spine-ct-thoracic-spine",
+         "ex": "ct-thoracic-spine",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العمود الفقري كاملاً (إعادة بناء الرضوض)",
+          "CT whole spine (trauma reformats)"
+         ],
+         "id": "org-spine-ct-spine-whole-trauma",
+         "ex": "ct-spine-whole-trauma",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير أوعية الرقبة (MRA)",
+          "MRA neck (carotid and vertebral)"
+         ],
+         "id": "org-spine-mra-neck",
+         "ex": "mra-neck",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين العمود العنقي",
+          "MRI cervical spine"
+         ],
+         "id": "org-spine-mri-cervical-spine",
+         "ex": "mri-cervical-spine",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين العمود القطني",
+          "MRI lumbar spine"
+         ],
+         "id": "org-spine-mri-lumbar-spine",
+         "ex": "mri-lumbar-spine",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين العمود الصدري",
+          "MRI thoracic spine"
+         ],
+         "id": "org-spine-mri-thoracic-spine",
+         "ex": "mri-thoracic-spine",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "طول عنق الرحم",
+          "Cervical length"
+         ],
+         "id": "org-spine-us-ob-cervix",
+         "ex": "us-ob-cervix",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العقد اللمفية العنقية",
+          "Cervical lymph nodes"
+         ],
+         "id": "org-spine-us-neck-nodes",
+         "ex": "us-neck-nodes",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سونار العمود الشوكي للرضّع",
+          "Neonatal spinal ultrasound"
+         ],
+         "id": "org-spine-us-neo-spine",
+         "ex": "us-neo-spine",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع الطويل جانب القص (PLAX)",
+          "Parasternal long axis (PLAX)"
+         ],
+         "id": "org-spine-us-echo-plax",
+         "ex": "us-echo-plax",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الشريان الفقري",
+          "Vertebral artery"
+         ],
+         "id": "org-spine-us-vertebral",
+         "ex": "us-vertebral",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العمود القطني AP (L1–L4)",
+          "Lumbar spine AP (L1–L4)"
+         ],
+         "id": "org-spine-dxa-lumbar-ap",
+         "ex": "dxa-lumbar-ap",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأطفال: العمود القطني",
+          "Paediatric lumbar spine"
+         ],
+         "id": "org-spine-dxa-peds-spine",
+         "ex": "dxa-peds-spine",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تقييم كسور الفقرات VFA (جانبي)",
+          "Vertebral fracture assessment VFA (lateral)"
+         ],
+         "id": "org-spine-dxa-vfa",
+         "ex": "dxa-vfa",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        }
+       ],
+       "id": "org-spine"
+      },
+      {
+       "name": [
+        "الأضلاع والقص",
+        "Ribs and sternum"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "القص جانبي",
+          "Lateral sternum"
+         ],
+         "id": "org-ribs-sternum-sternum-lat",
+         "ex": "sternum-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأضلاع السفلية AP (تحت الحجاب)",
+          "Lower ribs AP (below diaphragm)"
+         ],
+         "id": "org-ribs-sternum-ribs-lower",
+         "ex": "ribs-lower",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأضلاع مائلة (RPO/LPO أو RAO/LAO)",
+          "Oblique ribs (RPO/LPO or RAO/LAO)"
+         ],
+         "id": "org-ribs-sternum-ribs-oblique",
+         "ex": "ribs-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "صدر PA للأضلاع (استبعاد المضاعفات)",
+          "PA chest for ribs (complication check)"
+         ],
+         "id": "org-ribs-sternum-ribs-chest-pa",
+         "ex": "ribs-chest-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفاصل القصية الترقوية PA",
+          "Sternoclavicular joints PA"
+         ],
+         "id": "org-ribs-sternum-sc-pa",
+         "ex": "sc-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفاصل القصية الترقوية PA مائل (RAO/LAO)",
+          "Sternoclavicular joints PA oblique (RAO/LAO)"
+         ],
+         "id": "org-ribs-sternum-sc-oblique",
+         "ex": "sc-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل القصي الترقوي سيرنديبيتي (40° رأسياً)",
+          "Sternoclavicular serendipity (40° cephalad)"
+         ],
+         "id": "org-ribs-sternum-sc-serendipity",
+         "ex": "sc-serendipity",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القص PA مائل (RAO)",
+          "Sternum PA oblique (RAO)"
+         ],
+         "id": "org-ribs-sternum-sternum-rao",
+         "ex": "sternum-rao",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الأضلاع العلوية AP/PA (فوق الحجاب)",
+          "Upper ribs AP/PA (above diaphragm)"
+         ],
+         "id": "org-ribs-sternum-ribs-upper",
+         "ex": "ribs-upper",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الأضلاع",
+          "CT ribs"
+         ],
+         "id": "org-ribs-sternum-ct-ribs",
+         "ex": "ct-ribs",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT القص والمفاصل القصية الترقوية",
+          "CT sternum and sternoclavicular joints"
+         ],
+         "id": "org-ribs-sternum-ct-sternum-sc",
+         "ex": "ct-sternum-sc",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع الطويل جانب القص (PLAX)",
+          "Parasternal long axis (PLAX)"
+         ],
+         "id": "org-ribs-sternum-us-echo-plax",
+         "ex": "us-echo-plax",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فوق القص: قوس الأبهر",
+          "Suprasternal: aortic arch"
+         ],
+         "id": "org-ribs-sternum-us-echo-suprasternal",
+         "ex": "us-echo-suprasternal",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-ribs-sternum"
+      },
+      {
+       "name": [
+        "الكتف والترقوة",
+        "Shoulder and clavicle"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "الكتف إبطي (من الأسفل للأعلى)",
+          "Axillary shoulder (inferosuperior)"
+         ],
+         "id": "org-shoulder-shoulder-axillary",
+         "ex": "shoulder-axillary",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الترقوة AP",
+          "Clavicle AP"
+         ],
+         "id": "org-shoulder-clavicle-ap",
+         "ex": "clavicle-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الترقوة AP محوري (15–30° رأسياً)",
+          "Clavicle AP axial (15–30° cephalad)"
+         ],
+         "id": "org-shoulder-clavicle-ap-axial",
+         "ex": "clavicle-ap-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الترقوة PA (جرعة أقل)",
+          "Clavicle PA"
+         ],
+         "id": "org-shoulder-clavicle-pa",
+         "ex": "clavicle-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "غارث للكتف (مائل قمي 45°)",
+          "Garth view (apical oblique)"
+         ],
+         "id": "org-shoulder-shoulder-garth",
+         "ex": "shoulder-garth",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "غراشي (AP حقيقي لمفصل الكتف)",
+          "Grashey (true AP glenoid)"
+         ],
+         "id": "org-shoulder-shoulder-grashey",
+         "ex": "shoulder-grashey",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العضد AP",
+          "Humerus AP"
+         ],
+         "id": "org-shoulder-humerus-ap",
+         "ex": "humerus-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العضد جانبي",
+          "Humerus lateral"
+         ],
+         "id": "org-shoulder-humerus-lat",
+         "ex": "humerus-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "لوح الكتف AP",
+          "Scapula AP"
+         ],
+         "id": "org-shoulder-scapula-ap",
+         "ex": "scapula-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "لوح الكتف جانبي (Y)",
+          "Scapula lateral (Y)"
+         ],
+         "id": "org-shoulder-scapula-y",
+         "ex": "scapula-y",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "Y الكتف (جانبي لوح الكتف)",
+          "Scapular Y (lateral shoulder)"
+         ],
+         "id": "org-shoulder-shoulder-y",
+         "ex": "shoulder-y",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكتف AP",
+          "Shoulder AP"
+         ],
+         "id": "org-shoulder-shoulder-ap",
+         "ex": "shoulder-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكتف AP دوران خارجي",
+          "Shoulder AP external rotation"
+         ],
+         "id": "org-shoulder-shoulder-ap-ext",
+         "ex": "shoulder-ap-ext",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكتف AP دوران داخلي",
+          "Shoulder AP internal rotation"
+         ],
+         "id": "org-shoulder-shoulder-ap-int",
+         "ex": "shoulder-ap-int",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "مخرج الكتف (Y المعدّل / Neer outlet)",
+          "Shoulder outlet view (Neer)"
+         ],
+         "id": "org-shoulder-shoulder-outlet",
+         "ex": "shoulder-outlet",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكتف محوري (من الأعلى للأسفل)",
+          "Shoulder superoinferior axial"
+         ],
+         "id": "org-shoulder-shoulder-superoinferior",
+         "ex": "shoulder-superoinferior",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفاصل القصية الترقوية PA",
+          "Sternoclavicular joints PA"
+         ],
+         "id": "org-shoulder-sc-pa",
+         "ex": "sc-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفاصل القصية الترقوية PA مائل (RAO/LAO)",
+          "Sternoclavicular joints PA oblique (RAO/LAO)"
+         ],
+         "id": "org-shoulder-sc-oblique",
+         "ex": "sc-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل القصي الترقوي سيرنديبيتي (40° رأسياً)",
+          "Sternoclavicular serendipity (40° cephalad)"
+         ],
+         "id": "org-shoulder-sc-serendipity",
+         "ex": "sc-serendipity",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ثلمة ستريكر للكتف (Stryker notch)",
+          "Stryker notch view (Hill–Sachs)"
+         ],
+         "id": "org-shoulder-shoulder-stryker",
+         "ex": "shoulder-stryker",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العضد جانبي عبر الصدر (رضوض)",
+          "Transthoracic lateral humerus (trauma)"
+         ],
+         "id": "org-shoulder-humerus-transthoracic",
+         "ex": "humerus-transthoracic",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكتف عبر الصدر مستلقياً (رضوض)",
+          "Transthoracic lateral shoulder (supine)"
+         ],
+         "id": "org-shoulder-shoulder-transthoracic-supine",
+         "ex": "shoulder-transthoracic-supine",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فيلبو للكتف (بديل الإبطي بالرضوض)",
+          "Velpeau axillary view"
+         ],
+         "id": "org-shoulder-shoulder-velpeau",
+         "ex": "shoulder-velpeau",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل الأخرمي الترقوي بالإجهاد (حمل وزن)",
+          "Weight-bearing AC joints (stress)"
+         ],
+         "id": "org-shoulder-ac-stress",
+         "ex": "ac-stress",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ويست بوينت للكتف (إبطي منبطح)",
+          "West Point (prone axillary)"
+         ],
+         "id": "org-shoulder-shoulder-west-point",
+         "ex": "shoulder-west-point",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "زانكا للمفصل الأخرمي الترقوي (Zanca 10–15°)",
+          "Zanca view (AC joint 10–15° cephalad)"
+         ],
+         "id": "org-shoulder-ac-zanca",
+         "ex": "ac-zanca",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الترقوة والمفصل الأخرمي الترقوي",
+          "CT clavicle and AC joint"
+         ],
+         "id": "org-shoulder-ct-clavicle-ac",
+         "ex": "ct-clavicle-ac",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT لوح الكتف",
+          "CT scapula"
+         ],
+         "id": "org-shoulder-ct-scapula",
+         "ex": "ct-scapula",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الكتف",
+          "CT shoulder"
+         ],
+         "id": "org-shoulder-ct-shoulder",
+         "ex": "ct-shoulder",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT القص والمفاصل القصية الترقوية",
+          "CT sternum and sternoclavicular joints"
+         ],
+         "id": "org-shoulder-ct-sternum-sc",
+         "ex": "ct-sternum-sc",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الكتف",
+          "MRI shoulder"
+         ],
+         "id": "org-shoulder-mri-shoulder",
+         "ex": "mri-shoulder",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصل الأخرمي الترقوي",
+          "Acromioclavicular joint"
+         ],
+         "id": "org-shoulder-us-shoulder-ac",
+         "ex": "us-shoulder-ac",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرأس الطويل لذات الرأسين",
+          "Long head of biceps"
+         ],
+         "id": "org-shoulder-us-shoulder-biceps",
+         "ex": "us-shoulder-biceps",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "وتر فوق الشوكة",
+          "Supraspinatus tendon"
+         ],
+         "id": "org-shoulder-us-shoulder-supra",
+         "ex": "us-shoulder-supra",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-shoulder"
+      },
+      {
+       "name": [
+        "الكوع والساعد",
+        "Elbow and forearm"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "كويل للكوع (رأس الكعبرة والناتئ الإكليلي)",
+          "Coyle view (radial head / coronoid)"
+         ],
+         "id": "org-elbow-elbow-coyle",
+         "ex": "elbow-coyle",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "النفق المرفقي (الأخدود الزندي)",
+          "Cubital tunnel (ulnar groove)"
+         ],
+         "id": "org-elbow-elbow-cubital-tunnel",
+         "ex": "elbow-cubital-tunnel",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكوع AP",
+          "Elbow AP"
+         ],
+         "id": "org-elbow-elbow-ap",
+         "ex": "elbow-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكوع AP بثني جزئي (للرضوض)",
+          "Elbow AP partial flexion (trauma)"
+         ],
+         "id": "org-elbow-elbow-ap-partial",
+         "ex": "elbow-ap-partial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكوع الجانبي (90°)",
+          "Elbow lateral (90°)"
+         ],
+         "id": "org-elbow-elbow-lat",
+         "ex": "elbow-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكوع مائل (إنسي / وحشي)",
+          "Elbow oblique (medial/lateral)"
+         ],
+         "id": "org-elbow-elbow-oblique",
+         "ex": "elbow-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الساعد AP",
+          "Forearm AP"
+         ],
+         "id": "org-elbow-forearm-ap",
+         "ex": "forearm-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الساعد الجانبي",
+          "Forearm lateral"
+         ],
+         "id": "org-elbow-forearm-lat",
+         "ex": "forearm-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "غرينسبان (رأس الكعبرة والمقيَّم)",
+          "Greenspan (radial head–capitellum)"
+         ],
+         "id": "org-elbow-elbow-greenspan",
+         "ex": "elbow-greenspan",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "جونز للكوع (ثني حاد)",
+          "Jones view (elbow acute flexion)"
+         ],
+         "id": "org-elbow-elbow-jones",
+         "ex": "elbow-jones",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ PA بانحراف زندي (الزورقي)",
+          "Wrist PA ulnar deviation (scaphoid)"
+         ],
+         "id": "org-elbow-wrist-ulnar",
+         "ex": "wrist-ulnar",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المرفق",
+          "CT elbow"
+         ],
+         "id": "org-elbow-ct-elbow",
+         "ex": "ct-elbow",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين المرفق",
+          "MRI elbow"
+         ],
+         "id": "org-elbow-mri-elbow",
+         "ex": "mri-elbow",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "وتر الباسطات المشترك (مرفق التنس)",
+          "Common extensor tendon (tennis elbow)"
+         ],
+         "id": "org-elbow-us-elbow-tendon",
+         "ex": "us-elbow-tendon",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العصب الزندي عند الكوع",
+          "Ulnar nerve at the elbow"
+         ],
+         "id": "org-elbow-us-elbow-ulnar",
+         "ex": "us-elbow-ulnar",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الساعد (ثلث الكعبرة 33%)",
+          "Forearm (33% radius)"
+         ],
+         "id": "org-elbow-dxa-forearm",
+         "ex": "dxa-forearm",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        }
+       ],
+       "id": "org-elbow"
+      },
+      {
+       "name": [
+        "الرسغ واليد",
+        "Wrist and hand"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "اليدين نورغارد (ماسك الكرة)",
+          "Ball-catcher's view (Nørgaard)"
+         ],
+         "id": "org-wrist-hand-hand-norgaard",
+         "ex": "hand-norgaard",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "عمر العظام (اليد والرسغ الأيسر - ريسر)",
+          "Bone age (left hand & wrist - Risser)"
+         ],
+         "id": "org-wrist-hand-scoliosis-bone-age",
+         "ex": "scoliosis-bone-age",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "جسر الرسغ (مماسي ظهري)",
+          "Carpal bridge (dorsal tangential)"
+         ],
+         "id": "org-wrist-hand-wrist-carpal-bridge",
+         "ex": "wrist-carpal-bridge",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "النفق الرسغي (غاينور-هارت)",
+          "Carpal tunnel (Gaynor–Hart)"
+         ],
+         "id": "org-wrist-hand-wrist-carpal-tunnel",
+         "ex": "wrist-carpal-tunnel",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كليمنتس-ناكاياما لشبه المنحرف الكبير (Clements–Nakayama)",
+          "Clements–Nakayama (trapezium)"
+         ],
+         "id": "org-wrist-hand-wrist-clements",
+         "ex": "wrist-clements",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إصبع اليد PA",
+          "Finger PA"
+         ],
+         "id": "org-wrist-hand-finger-pa",
+         "ex": "finger-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إصبع اليد مائل 45°",
+          "Finger PA oblique 45°"
+         ],
+         "id": "org-wrist-hand-finger-oblique",
+         "ex": "finger-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إصبع اليد جانبي",
+          "Finger lateral"
+         ],
+         "id": "org-wrist-hand-finger-lat",
+         "ex": "finger-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إبهام حارس اللعبة (إجهاد الرباط الزندي)",
+          "Gamekeeper's thumb stress (UCL)"
+         ],
+         "id": "org-wrist-hand-thumb-gamekeeper",
+         "ex": "thumb-gamekeeper",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "اليد PA",
+          "Hand PA"
+         ],
+         "id": "org-wrist-hand-hand-pa",
+         "ex": "hand-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "اليد PA مائل",
+          "Hand PA oblique"
+         ],
+         "id": "org-wrist-hand-hand-oblique",
+         "ex": "hand-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "اليد الجانبي (مروحة)",
+          "Hand lateral (fan)"
+         ],
+         "id": "org-wrist-hand-hand-lat",
+         "ex": "hand-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "روبرت للمفصل الرسغي المشطي الأول (Robert's view)",
+          "Robert's view (1st CMC AP)"
+         ],
+         "id": "org-wrist-hand-thumb-robert",
+         "ex": "thumb-robert",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الإبهام AP",
+          "Thumb AP"
+         ],
+         "id": "org-wrist-hand-thumb-ap",
+         "ex": "thumb-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الإبهام PA مائل",
+          "Thumb PA oblique"
+         ],
+         "id": "org-wrist-hand-thumb-oblique",
+         "ex": "thumb-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الإبهام جانبي",
+          "Thumb lateral"
+         ],
+         "id": "org-wrist-hand-thumb-lat",
+         "ex": "thumb-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ PA",
+          "Wrist PA"
+         ],
+         "id": "org-wrist-hand-wrist-pa",
+         "ex": "wrist-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ PA محوري 20° (ستيكر)",
+          "Wrist PA axial 20° (Stecher)"
+         ],
+         "id": "org-wrist-hand-wrist-stecher",
+         "ex": "wrist-stecher",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ PA مائل 45°",
+          "Wrist PA oblique 45°"
+         ],
+         "id": "org-wrist-hand-wrist-oblique",
+         "ex": "wrist-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ PA بانحراف كعبري",
+          "Wrist PA radial deviation"
+         ],
+         "id": "org-wrist-hand-wrist-radial",
+         "ex": "wrist-radial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ PA بانحراف زندي (الزورقي)",
+          "Wrist PA ulnar deviation (scaphoid)"
+         ],
+         "id": "org-wrist-hand-wrist-ulnar",
+         "ex": "wrist-ulnar",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ بقبضة مشدودة AP (انفصال الزورقي-الهلالي)",
+          "Wrist clenched fist AP (scapholunate)"
+         ],
+         "id": "org-wrist-hand-wrist-clenched-fist",
+         "ex": "wrist-clenched-fist",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ جانبي بشعاع أفقي (رضوض)",
+          "Wrist horizontal-beam lateral (trauma)"
+         ],
+         "id": "org-wrist-hand-wrist-cross-table-lat",
+         "ex": "wrist-cross-table-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ الجانبي",
+          "Wrist lateral"
+         ],
+         "id": "org-wrist-hand-wrist-lat",
+         "ex": "wrist-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرسغ AP/PA مائل بالاستلقاء (للحمصي والهرمي والكلابي)",
+          "Wrist supinated oblique (pisiform/triquetrum/hamate)"
+         ],
+         "id": "org-wrist-hand-wrist-supinated-oblique",
+         "ex": "wrist-supinated-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT اليد والأصابع",
+          "CT hand and fingers"
+         ],
+         "id": "org-wrist-hand-ct-hand",
+         "ex": "ct-hand",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الرسغ",
+          "CT wrist"
+         ],
+         "id": "org-wrist-hand-ct-wrist",
+         "ex": "ct-wrist",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الرسغ",
+          "MRI wrist"
+         ],
+         "id": "org-wrist-hand-mri-wrist",
+         "ex": "mri-wrist",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العصب المتوسط (النفق الرسغي)",
+          "Median nerve (carpal tunnel)"
+         ],
+         "id": "org-wrist-hand-us-wrist-median",
+         "ex": "us-wrist-median",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "أوتار الرسغ (دي كيرفان)",
+          "Wrist tendons (de Quervain)"
+         ],
+         "id": "org-wrist-hand-us-wrist-tendons",
+         "ex": "us-wrist-tendons",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-wrist-hand"
+      },
+      {
+       "name": [
+        "الحوض والورك والفخذ",
+        "Pelvis, hip and femur"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "دَن للورك (Dunn 45°/90°)",
+          "Dunn view (hip impingement / SCFE)"
+         ],
+         "id": "org-hip-pelvis-hip-dunn",
+         "ex": "hip-dunn",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المقطع الكاذب للورك (ليكيسن)",
+          "False profile view (Lequesne)"
+         ],
+         "id": "org-hip-pelvis-pelvis-false-profile",
+         "ex": "pelvis-false-profile",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفخذ AP",
+          "Femur AP"
+         ],
+         "id": "org-hip-pelvis-femur-ap",
+         "ex": "femur-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفخذ جانبي أفقي (رضوض)",
+          "Femur cross-table lateral (trauma)"
+         ],
+         "id": "org-hip-pelvis-femur-cross-table",
+         "ex": "femur-cross-table",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفخذ جانبي",
+          "Femur lateral"
+         ],
+         "id": "org-hip-pelvis-femur-lat",
+         "ex": "femur-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فلامنغو للارتفاق العاني (إجهاد بالوقوف على ساق)",
+          "Flamingo (single-leg stress)"
+         ],
+         "id": "org-hip-pelvis-symphysis-flamingo",
+         "ex": "symphysis-flamingo",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحوض بوضعية الضفدع (كليفز المعدّل)",
+          "Frog-leg pelvis (modified Cleaves)"
+         ],
+         "id": "org-hip-pelvis-pelvis-frog",
+         "ex": "pelvis-frog",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الورك AP (أحادي الجانب)",
+          "Hip AP (unilateral)"
+         ],
+         "id": "org-hip-pelvis-hip-ap",
+         "ex": "hip-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الورك جانبي أفقي (دانيليوس-ميلر)",
+          "Hip cross-table lateral (Danelius–Miller)"
+         ],
+         "id": "org-hip-pelvis-hip-cross-table",
+         "ex": "hip-cross-table",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الورك بوضعية الضفدع (لوينشتاين)",
+          "Hip frog-leg lateral (Lauenstein)"
+         ],
+         "id": "org-hip-pelvis-hip-frog",
+         "ex": "hip-frog",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "جونسون للورك (محوري جانبي معدّل)",
+          "Johnson (modified axiolateral hip)"
+         ],
+         "id": "org-hip-pelvis-hip-johnson",
+         "ex": "hip-johnson",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "جوديه الحرقفي المائل (Judet iliac oblique)",
+          "Judet iliac oblique"
+         ],
+         "id": "org-hip-pelvis-pelvis-judet-iliac",
+         "ex": "pelvis-judet-iliac",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "جوديه السدادي المائل (Judet obturator oblique)",
+          "Judet obturator oblique"
+         ],
+         "id": "org-hip-pelvis-pelvis-judet-obturator",
+         "ex": "pelvis-judet-obturator",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الحوض AP",
+          "Pelvis AP"
+         ],
+         "id": "org-hip-pelvis-pelvis-ap",
+         "ex": "pelvis-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "مدخل الحوض (زاوية ذيلية 40°)",
+          "Pelvis inlet (40° caudad)"
+         ],
+         "id": "org-hip-pelvis-pelvis-inlet",
+         "ex": "pelvis-inlet",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "مخرج الحوض (زاوية رأسية 20–45°)",
+          "Pelvis outlet (20–45° cephalad)"
+         ],
+         "id": "org-hip-pelvis-pelvis-outlet",
+         "ex": "pelvis-outlet",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الارتفاق العاني AP",
+          "Pubic symphysis AP"
+         ],
+         "id": "org-hip-pelvis-symphysis-ap",
+         "ex": "symphysis-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفصلان العجزيان الحرقفيان AP محوري (30–35° رأسياً)",
+          "SI joints AP axial (30–35° cephalad)"
+         ],
+         "id": "org-hip-pelvis-si-ap-axial",
+         "ex": "si-ap-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المفاصل العجزية الحرقفية مائلة (RPO/LPO)",
+          "SI joints oblique (RPO/LPO)"
+         ],
+         "id": "org-hip-pelvis-si-oblique",
+         "ex": "si-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العجز والعصعص جانبي",
+          "Sacrum & coccyx lateral"
+         ],
+         "id": "org-hip-pelvis-sacrum-coccyx-lat",
+         "ex": "sacrum-coccyx-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العجز AP محوري (15° رأسياً)",
+          "Sacrum AP axial (15° cephalad)"
+         ],
+         "id": "org-hip-pelvis-sacrum-ap-axial",
+         "ex": "sacrum-ap-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "سلسلة الرضوض الأساسية (عنقي، صدر، حوض)",
+          "Trauma series (C-spine, chest, pelvis)"
+         ],
+         "id": "org-hip-pelvis-sp-trauma-series",
+         "ex": "sp-trauma-series",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "فون روزن (حديث الولادة - خلع الورك)",
+          "Von Rosen view (newborn DDH)"
+         ],
+         "id": "org-hip-pelvis-hip-von-rosen",
+         "ex": "hip-von-rosen",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT البطن والحوض بالصبغة (طور وريدي)",
+          "CT abdomen and pelvis with contrast (portal venous)"
+         ],
+         "id": "org-hip-pelvis-ct-abdomen-pelvis-contrast",
+         "ex": "ct-abdomen-pelvis-contrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT البطن والحوض دون صبغة",
+          "CT abdomen and pelvis without contrast"
+         ],
+         "id": "org-hip-pelvis-ct-abdomen-noncontrast",
+         "ex": "ct-abdomen-noncontrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT مفصل الورك",
+          "CT hip joint"
+         ],
+         "id": "org-hip-pelvis-ct-hip",
+         "ex": "ct-hip",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الحوض والحق (Acetabulum) ثلاثي الأبعاد",
+          "CT pelvis and acetabulum with 3D"
+         ],
+         "id": "org-hip-pelvis-ct-pelvis-acetabulum",
+         "ex": "ct-pelvis-acetabulum",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الحوض بالصبغة (نسج رخوة)",
+          "CT pelvis with contrast (soft tissue)"
+         ],
+         "id": "org-hip-pelvis-ct-pelvis-contrast",
+         "ex": "ct-pelvis-contrast",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المفصلين العجزيين الحرقفيين",
+          "CT sacroiliac joints"
+         ],
+         "id": "org-hip-pelvis-ct-si-joints",
+         "ex": "ct-si-joints",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العجز والعصعص",
+          "CT sacrum and coccyx"
+         ],
+         "id": "org-hip-pelvis-ct-sacrum-coccyx",
+         "ex": "ct-sacrum-coccyx",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الحوض (أنثوي)",
+          "MRI female pelvis"
+         ],
+         "id": "org-hip-pelvis-mri-pelvis-female",
+         "ex": "mri-pelvis-female",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الورك",
+          "MRI hip"
+         ],
+         "id": "org-hip-pelvis-mri-hip",
+         "ex": "mri-hip",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "انصباب مفصل الورك",
+          "Hip joint effusion"
+         ],
+         "id": "org-hip-pelvis-us-hip-effusion",
+         "ex": "us-hip-effusion",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "ورك الرضيع (DDH، تصنيف غراف)",
+          "Infant hip (DDH, Graf)"
+         ],
+         "id": "org-hip-pelvis-us-hip-ddh",
+         "ex": "us-hip-ddh",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الفخذان معاً (Dual femur)",
+          "Dual femur (both hips)"
+         ],
+         "id": "org-hip-pelvis-dxa-dual-femur",
+         "ex": "dxa-dual-femur",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كامل عظم الفخذ (كسور غير نمطية)",
+          "Full-length femur (atypical femoral fractures)"
+         ],
+         "id": "org-hip-pelvis-dxa-aff-femur",
+         "ex": "dxa-aff-femur",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "حول المفصل الصناعي (Gruen)",
+          "Periprosthetic hip (Gruen zones)"
+         ],
+         "id": "org-hip-pelvis-dxa-periprosthetic",
+         "ex": "dxa-periprosthetic",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الورك (الفخذ القريب)",
+          "Proximal femur (hip)"
+         ],
+         "id": "org-hip-pelvis-dxa-hip",
+         "ex": "dxa-hip",
+         "d": [
+          "كثافة عظمية",
+          "DEXA"
+         ]
+        }
+       ],
+       "id": "org-hip-pelvis"
+      },
+      {
+       "name": [
+        "الركبة",
+        "Knee"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "النفق للركبة (كامب-كوفنتري)",
+          "Intercondylar tunnel (Camp–Coventry)"
+         ],
+         "id": "org-knee-knee-tunnel-camp",
+         "ex": "knee-tunnel-camp",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "النفق للركبة (هولمبلاد)",
+          "Intercondylar tunnel (Holmblad)"
+         ],
+         "id": "org-knee-knee-tunnel-holmblad",
+         "ex": "knee-tunnel-holmblad",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة AP",
+          "Knee AP"
+         ],
+         "id": "org-knee-knee-ap",
+         "ex": "knee-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة AP بحمل الوزن (واقف)",
+          "Knee AP weight-bearing"
+         ],
+         "id": "org-knee-knee-ap-wb",
+         "ex": "knee-ap-wb",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة جانبي بشعاع أفقي (دم ودهن بالمفصل)",
+          "Knee cross-table lateral (lipohaemarthrosis)"
+         ],
+         "id": "org-knee-knee-cross-table",
+         "ex": "knee-cross-table",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة الجانبي",
+          "Knee lateral"
+         ],
+         "id": "org-knee-knee-lat",
+         "ex": "knee-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة مائل (إنسي / وحشي)",
+          "Knee oblique (medial/lateral)"
+         ],
+         "id": "org-knee-knee-oblique",
+         "ex": "knee-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة بالإجهاد (روحاني / فحجي)",
+          "Knee stress (valgus/varus)"
+         ],
+         "id": "org-knee-knee-stress",
+         "ex": "knee-stress",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرضفة PA",
+          "Patella PA"
+         ],
+         "id": "org-knee-patella-pa",
+         "ex": "patella-pa",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرضفة مماسي (ميرشانت / Skyline)",
+          "Patella skyline (Merchant)"
+         ],
+         "id": "org-knee-patella-merchant",
+         "ex": "patella-merchant",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرضفة مماسي (ستيغاست)",
+          "Patella tangential (Settegast)"
+         ],
+         "id": "org-knee-patella-settegast",
+         "ex": "patella-settegast",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الركبة PA بثني 45° وحمل الوزن (روزنبرغ)",
+          "Rosenberg (PA 45° flexion weight-bearing)"
+         ],
+         "id": "org-knee-knee-rosenberg",
+         "ex": "knee-rosenberg",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الساق AP (القصبة والشظية)",
+          "Tibia & fibula AP"
+         ],
+         "id": "org-knee-tibfib-ap",
+         "ex": "tibfib-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الساق جانبي (القصبة والشظية)",
+          "Tibia & fibula lateral"
+         ],
+         "id": "org-knee-tibfib-lat",
+         "ex": "tibfib-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الركبة",
+          "CT knee"
+         ],
+         "id": "org-knee-ct-knee",
+         "ex": "ct-knee",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الركبة",
+          "MRI knee"
+         ],
+         "id": "org-knee-mri-knee",
+         "ex": "mri-knee",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الرباط الشظوي الكاحلي الأمامي",
+          "Anterior talofibular ligament"
+         ],
+         "id": "org-knee-us-atfl",
+         "ex": "us-atfl",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كيسة بيكر",
+          "Baker's cyst"
+         ],
+         "id": "org-knee-us-baker",
+         "ex": "us-baker",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "انصباب الركبة",
+          "Knee effusion"
+         ],
+         "id": "org-knee-us-knee-effusion",
+         "ex": "us-knee-effusion",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "وتر الرضفة",
+          "Patellar tendon"
+         ],
+         "id": "org-knee-us-patellar-tendon",
+         "ex": "us-patellar-tendon",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-knee"
+      },
+      {
+       "name": [
+        "الكاحل والقدم",
+        "Ankle and foot"
+       ],
+       "kids": [
+        {
+         "p": 1,
+         "name": [
+          "الكاحل AP",
+          "Ankle AP"
+         ],
+         "id": "org-ankle-foot-ankle-ap",
+         "ex": "ankle-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكاحل الجانبي",
+          "Ankle lateral"
+         ],
+         "id": "org-ankle-foot-ankle-lat",
+         "ex": "ankle-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكاحل مائل إنسي 45°",
+          "Ankle medial oblique 45°"
+         ],
+         "id": "org-ankle-foot-ankle-med-oblique",
+         "ex": "ankle-med-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكاحل موتيس (دوران إنسي 15°)",
+          "Ankle mortise (15° medial rotation)"
+         ],
+         "id": "org-ankle-foot-ankle-mortise",
+         "ex": "ankle-mortise",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكاحل بالإجهاد (ميلان الحُق/السحب الأمامي)",
+          "Ankle stress views (talar tilt / anterior drawer)"
+         ],
+         "id": "org-ankle-foot-ankle-stress",
+         "ex": "ankle-stress",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العقب محوري (هاريس-بيث)",
+          "Axial calcaneus (Harris–Beath)"
+         ],
+         "id": "org-ankle-foot-calcaneus-axial",
+         "ex": "calcaneus-axial",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "برودن للمفصل تحت الكاحل (Broden)",
+          "Broden (subtalar joint)"
+         ],
+         "id": "org-ankle-foot-foot-broden",
+         "ex": "foot-broden",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "كاناليه (عنق الحُق/الكاحل)",
+          "Canale view (talar neck)"
+         ],
+         "id": "org-ankle-foot-talus-canale",
+         "ex": "talus-canale",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القدم AP (ظهرية أخمصية)",
+          "Foot AP (dorsoplantar)"
+         ],
+         "id": "org-ankle-foot-foot-ap",
+         "ex": "foot-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القدم AP بحمل الوزن (ليسفرانك)",
+          "Foot AP weight-bearing (Lisfranc)"
+         ],
+         "id": "org-ankle-foot-foot-ap-wb",
+         "ex": "foot-ap-wb",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القدم الجانبي",
+          "Foot lateral"
+         ],
+         "id": "org-ankle-foot-foot-lat",
+         "ex": "foot-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القدم جانبي (بحمل الوزن)",
+          "Foot lateral (weight-bearing)"
+         ],
+         "id": "org-ankle-foot-foot-lat-wb",
+         "ex": "foot-lat-wb",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القدم مائل وحشي (للمكعب)",
+          "Foot lateral oblique"
+         ],
+         "id": "org-ankle-foot-foot-lat-oblique",
+         "ex": "foot-lat-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "القدم مائل إنسي (30°)",
+          "Foot medial oblique (30°)"
+         ],
+         "id": "org-ankle-foot-foot-oblique",
+         "ex": "foot-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "محاذاة القدم الخلفية (سالتزمان)",
+          "Hindfoot alignment (Saltzman)"
+         ],
+         "id": "org-ankle-foot-foot-saltzman",
+         "ex": "foot-saltzman",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العقب جانبي",
+          "Lateral calcaneus"
+         ],
+         "id": "org-ankle-foot-calcaneus-lat",
+         "ex": "calcaneus-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "العظام السمسمانية للقدم مماسي",
+          "Sesamoids tangential"
+         ],
+         "id": "org-ankle-foot-toe-sesamoids",
+         "ex": "toe-sesamoids",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إصبع القدم AP",
+          "Toe AP"
+         ],
+         "id": "org-ankle-foot-toe-ap",
+         "ex": "toe-ap",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إصبع القدم جانبي",
+          "Toe lateral"
+         ],
+         "id": "org-ankle-foot-toe-lat",
+         "ex": "toe-lat",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "إصبع القدم مائل",
+          "Toe oblique"
+         ],
+         "id": "org-ankle-foot-toe-oblique",
+         "ex": "toe-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "الكاحل بحمل الوزن (AP/Mortise/جانبي)",
+          "Weight-bearing ankle"
+         ],
+         "id": "org-ankle-foot-ankle-wb",
+         "ex": "ankle-wb",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "المريضة الجالسة (كرسي متحرك أو حدب)",
+          "Seated patient (wheelchair or kyphosis)"
+         ],
+         "id": "org-ankle-foot-mammo-seated",
+         "ex": "mammo-seated",
+         "d": [
+          "ماموغرافي",
+          "Mammography"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT الكاحل",
+          "CT ankle"
+         ],
+         "id": "org-ankle-foot-ct-ankle",
+         "ex": "ct-ankle",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT العقب",
+          "CT calcaneus"
+         ],
+         "id": "org-ankle-foot-ct-calcaneus",
+         "ex": "ct-calcaneus",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT القدم",
+          "CT foot"
+         ],
+         "id": "org-ankle-foot-ct-foot",
+         "ex": "ct-foot",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين الكاحل",
+          "MRI ankle"
+         ],
+         "id": "org-ankle-foot-mri-ankle",
+         "ex": "mri-ankle",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "رنين القدم",
+          "MRI foot"
+         ],
+         "id": "org-ankle-foot-mri-foot",
+         "ex": "mri-foot",
+         "d": [
+          "رنين مغناطيسي",
+          "MRI"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "وتر أخيل",
+          "Achilles tendon"
+         ],
+         "id": "org-ankle-foot-us-achilles",
+         "ex": "us-achilles",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "اللفافة الأخمصية",
+          "Plantar fascia"
+         ],
+         "id": "org-ankle-foot-us-plantar",
+         "ex": "us-plantar",
+         "d": [
+          "إيكو وسونار",
+          "Ultrasound"
+         ]
+        }
+       ],
+       "id": "org-ankle-foot"
+      }
+     ],
+     "id": "sys-msk"
+    }
+   ],
+   "id": "organs",
+   "d": [
+    "اختر عضواً لترى أسماء وضعياته من كل الأجهزة، وبالضغط تفتح الوضعية في مكانها.",
+    "Pick an organ to see its views across all modalities; click one to open it in place."
+   ]
+  },
+  {
+   "name": [
+    "التنظير الشعاعي",
+    "Fluoroscopy"
+   ],
    "kids": [],
    "coming": true,
+   "id": "fluoroscopy",
    "plan": [
     [
-     "الكبد",
-     "Liver"
+     "بلع الباريوم",
+     "Barium swallow"
     ],
     [
-     "البنكرياس",
-     "Pancreas"
+     "وجبة الباريوم",
+     "Barium meal"
     ],
     [
-     "الجهاز البولي",
-     "Urinary system"
+     "حقنة الباريوم",
+     "Barium enema"
     ],
     [
-     "الجهاز الهضمي",
-     "GI tract"
+     "تصوير المسالك البولية (IVU)",
+     "IVU"
     ],
     [
-     "القلب والرئتان",
-     "Heart and lungs"
+     "تصوير المثانة (MCUG)",
+     "MCUG"
     ],
     [
-     "الدماغ",
-     "Brain"
+     "ERCP",
+     "ERCP"
+    ],
+    [
+     "تصوير الرحم بالصبغة (HSG)",
+     "HSG"
+    ],
+    [
+     "قثطرة القلب وتصوير الأوعية",
+     "Cardiac catheterisation and angiography"
+    ],
+    [
+     "تصوير النخاع",
+     "Myelography"
     ]
-   ],
-   "id": "organs"
+   ]
   },
   {
    "name": [
