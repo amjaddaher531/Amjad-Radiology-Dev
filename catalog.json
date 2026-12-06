@@ -8341,6 +8341,19 @@
         {
          "p": 1,
          "name": [
+          "قسطرة القلب وتصوير الشرايين التاجية",
+          "Cardiac catheterisation and coronary angiography"
+         ],
+         "id": "org-heart-fl-coronary",
+         "ex": "fl-coronary",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "تصوير الشرايين التاجية بالـ CT (CCTA)",
           "CT coronary angiography (CCTA)"
          ],
@@ -9740,6 +9753,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير القنوات الصفراوية والبنكرياسية بالمنظار (ERCP)",
+          "Endoscopic retrograde cholangiopancreatography (ERCP)"
+         ],
+         "id": "org-biliary-fl-ercp",
+         "ex": "fl-ercp",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "رنين القنوات الصفراوية (MRCP)",
           "MR cholangiopancreatography (MRCP)"
          ],
@@ -9809,6 +9835,19 @@
          "d": [
           "أشعة سينية",
           "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية والبنكرياسية بالمنظار (ERCP)",
+          "Endoscopic retrograde cholangiopancreatography (ERCP)"
+         ],
+         "id": "org-pancreas-fl-ercp",
+         "ex": "fl-ercp",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
          ]
         },
         {
@@ -11206,6 +11245,19 @@
         "Spinal cord"
        ],
        "kids": [
+        {
+         "p": 1,
+         "name": [
+          "تصوير النخاع الشوكي (Myelography)",
+          "Myelography"
+         ],
+         "id": "org-spinal-cord-fl-myelo",
+         "ex": "fl-myelo",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
         {
          "p": 1,
          "name": [
@@ -12759,6 +12811,19 @@
          "d": [
           "أشعة سينية",
           "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير النخاع الشوكي (Myelography)",
+          "Myelography"
+         ],
+         "id": "org-spine-fl-myelo",
+         "ex": "fl-myelo",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
          ]
         },
         {
@@ -15565,7 +15630,8 @@
         "تصوير القنوات الصفراوية والبنكرياسية بالمنظار (ERCP)",
         "ERCP"
        ],
-       "id": "fl-ercp"
+       "id": "fl-ercp",
+       "ex": "fl-ercp"
       },
       {
        "p": 1,
@@ -15598,7 +15664,8 @@
         "قسطرة القلب وتصوير الشرايين التاجية",
         "Cardiac catheterisation and coronary angiography"
        ],
-       "id": "fl-coronary"
+       "id": "fl-coronary",
+       "ex": "fl-coronary"
       },
       {
        "p": 1,
@@ -15639,7 +15706,8 @@
         "تصوير النخاع الشوكي (Myelography)",
         "Myelography"
        ],
-       "id": "fl-myelo"
+       "id": "fl-myelo",
+       "ex": "fl-myelo"
       },
       {
        "p": 1,
