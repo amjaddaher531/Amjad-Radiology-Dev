@@ -20,6 +20,16 @@ S={ # organ -> {layer: regex}
 'eye':{'nerves':r'eyeball|Cornea|^Iris|^Lens|^Retina|Sclera|Vitreous|Optic (nerve|chiasm|tract)'},
 'ear':{'nerves':r'Cochlea$|Incus|Malleus|Stapes|Tympanic membrane|^Vestibule|Semicircular|Vestibulocochlear|Cochlear nerve|Vestibular nerve'},
 'sinuses':{'skeleton':r'^Sinus of','viscera':r'Mucosa of nasal cavity'},
+'ribs-sternum':{'skeleton':r'\brib\b|sternum|Xiphoid|Costal cartilage'},
+'spine':{'skeleton':r'Vertebra|^Atlas|^Axis|^Sacrum$|^Coccyx$'},
+'skull-face':{'skeleton':r'^(Mandible|Maxilla|Frontal bone|Occipital bone|Parietal bone|Temporal bone|Sphenoid bone|Ethmoid bone|Zygomatic bone|Nasal bone|Lacrimal bone|Palatine bone|Vomer|Inferior nasal concha bone)'},
+'tmj':{'skeleton':r'^(Mandible|Temporal bone)'},
+'shoulder':{'skeleton':r'^(Clavicle|Scapula|Humerus)$'},
+'elbow':{'skeleton':r'^(Humerus|Radius|Ulna)$'},
+'wrist-hand':{'skeleton':r'metacarpal bone|phalanx of .* of hand|^(Scaphoid|Lunate|Triquetrum|Pisiform|Trapezium|Trapezoid|Capitate|Hamate) bone$|^Radius$|^Ulna$'},
+'hip-pelvis':{'skeleton':r'^(Hip bone|Femur|Sacrum|Coccyx)$'},
+'knee':{'skeleton':r'^(Femur|Patella|Tibia|Fibula)$'},
+'ankle-foot':{'skeleton':r'^(Tibia|Fibula|Calcaneus|Talus)$|Navicular|Cuboid|cuneiform|metatarsal bone|phalanx of .* of foot'},
 'thyroid':{'viscera':r'Thyroid gland|parathyroid'},'adrenal':{'viscera':r'Suprarenal'},
 }
 out={};rep=[]
