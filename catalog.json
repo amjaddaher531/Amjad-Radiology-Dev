@@ -9266,6 +9266,19 @@
         {
          "p": 1,
          "name": [
+          "وجبة الباريوم (المعدة والإثني عشر)",
+          "Upper GI series (barium meal)"
+         ],
+         "id": "org-esophagus-fl-barium-meal",
+         "ex": "fl-barium-meal",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "الإيكو عبر المريء (TEE)",
           "Transoesophageal echo (TEE)"
          ],
@@ -9340,6 +9353,19 @@
         {
          "p": 1,
          "name": [
+          "وجبة الباريوم (المعدة والإثني عشر)",
+          "Upper GI series (barium meal)"
+         ],
+         "id": "org-stomach-fl-barium-meal",
+         "ex": "fl-barium-meal",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "تضيق البواب عند الرضّع",
           "Infantile pyloric stenosis"
          ],
@@ -9396,6 +9422,19 @@
          "d": [
           "أشعة سينية",
           "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "متابعة الأمعاء الدقيقة",
+          "Small bowel follow-through"
+         ],
+         "id": "org-small-bowel-fl-sbft",
+         "ex": "fl-sbft",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
          ]
         },
         {
@@ -9923,6 +9962,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير المسالك البولية بالصبغة (IVU)",
+          "Intravenous urography (IVU)"
+         ],
+         "id": "org-kidneys-fl-ivu",
+         "ex": "fl-ivu",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT الحصى البولية (KUB) بجرعة منخفضة",
           "CT KUB for urinary stones (low dose)"
          ],
@@ -10153,6 +10205,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير المسالك البولية بالصبغة (IVU)",
+          "Intravenous urography (IVU)"
+         ],
+         "id": "org-ureters-fl-ivu",
+         "ex": "fl-ivu",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT الحصى البولية (KUB) بجرعة منخفضة",
           "CT KUB for urinary stones (low dose)"
          ],
@@ -10201,6 +10266,84 @@
         {
          "p": 1,
          "name": [
+          "IVU: صورة بعد 15 دقيقة",
+          "IVU: 15-minute film"
+         ],
+         "id": "org-bladder-ivu-15min",
+         "ex": "ivu-15min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد 5 دقائق",
+          "IVU: 5-minute film"
+         ],
+         "id": "org-bladder-ivu-5min",
+         "ex": "ivu-5min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة الكلية (دقيقة واحدة)",
+          "IVU: nephrogram (1 min)"
+         ],
+         "id": "org-bladder-ivu-1min",
+         "ex": "ivu-1min",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: مائل (RPO/LPO)",
+          "IVU: oblique (RPO/LPO)"
+         ],
+         "id": "org-bladder-ivu-oblique",
+         "ex": "ivu-oblique",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: صورة بعد التبول",
+          "IVU: post-void film"
+         ],
+         "id": "org-bladder-ivu-post-void",
+         "ex": "ivu-post-void",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "IVU: منبطح (إظهار الحالبين)",
+          "IVU: prone (ureters)"
+         ],
+         "id": "org-bladder-ivu-prone",
+         "ex": "ivu-prone",
+         "d": [
+          "أشعة سينية",
+          "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "تصوير الإحليل الراجع (RUG)",
           "Retrograde urethrogram (RUG)"
          ],
@@ -10227,11 +10370,37 @@
         {
          "p": 1,
          "name": [
+          "تصوير المسالك البولية بالصبغة (IVU)",
+          "Intravenous urography (IVU)"
+         ],
+         "id": "org-bladder-fl-ivu",
+         "ex": "fl-ivu",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT المثانة بالتصوير الرجعي (CT cystogram)",
           "CT cystography (retrograde)"
          ],
          "id": "org-bladder-ct-cystography",
          "ex": "ct-cystography",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "CT المجاري البولية (CTU)",
+          "CT urography (CTU)"
+         ],
+         "id": "org-bladder-ct-urography",
+         "ex": "ct-urography",
          "d": [
           "تصوير طبقي",
           "CT"
@@ -15253,7 +15422,8 @@
         "وجبة الباريوم (المعدة والإثني عشر)",
         "Upper GI series (barium meal)"
        ],
-       "id": "fl-barium-meal"
+       "id": "fl-barium-meal",
+       "ex": "fl-barium-meal"
       },
       {
        "p": 1,
@@ -15261,7 +15431,8 @@
         "متابعة الأمعاء الدقيقة",
         "Small bowel follow-through"
        ],
-       "id": "fl-sbft"
+       "id": "fl-sbft",
+       "ex": "fl-sbft"
       },
       {
        "p": 1,
@@ -15302,7 +15473,8 @@
         "تصوير المسالك البولية بالصبغة (IVU)",
         "Intravenous urography (IVU)"
        ],
-       "id": "fl-ivu"
+       "id": "fl-ivu",
+       "ex": "fl-ivu"
       },
       {
        "p": 1,

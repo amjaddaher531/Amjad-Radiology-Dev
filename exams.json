@@ -64025,5 +64025,758 @@
     "Clean the table and dispose of contrast and consumables per local rules."
    ]
   ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.3,
+   0.4,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-barium-meal",
+  "name": [
+   "وجبة الباريوم (المعدة والإثني عشر)",
+   "Upper GI series (barium meal)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "rot": 30,
+  "bt": [
+   "من الخلف إلى الأمام والمريض مستلقٍ مع دوران 30° (RPO) والأنبوب تحت الطاولة",
+   "Posterior to anterior with the patient supine and rotated 30° (RPO), tube under the table"
+  ],
+  "cr": {
+   "s": "^Stomach",
+   "at": "center"
+  },
+  "targets": [
+   "^Oesophagus$",
+   "^Stomach",
+   "^Duodenum"
+  ],
+  "ind": [
+   "عسر الهضم وألم الشرسوف، الاشتباه بقرحة معدية أو اثني عشرية أو ورم، الفتق الحجابي والارتجاع، انسداد مخرج المعدة، تقييم ما بعد جراحة المعدة، وتشوهات المعدة والعفج.",
+   "Dyspepsia and epigastric pain, suspected gastric or duodenal ulcer or tumour, hiatus hernia and reflux, gastric outlet obstruction, post-gastric-surgery assessment, and gastric or duodenal anomalies."
+  ],
+  "pos": [
+   "يبدأ المريض واقفاً لشرب الباريوم والحبيبات الغازية، ثم يُستلقى على الطاولة ويُدار 360° لتغطية جدار المعدة بالباريوم (Coating). تُلتقط بعدها أوضاع متعددة: مستلقٍ AP وRPO وLPO ووضعية البطن، وجانبية يمنى، ثم وضع قائم لإظهار الغاز والسائل ومخرج المعدة.",
+   "The patient starts erect to drink the barium and gas granules, then lies on the table and is rolled 360° to coat the gastric wall. Several views follow: supine AP, RPO and LPO, prone, right lateral and erect views showing gas, fluid and the gastric outlet."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة والمضخّم فوق البطن. يُتَّبع الباريوم من المريء السفلي إلى المعدة (مستوى T10–L2 تقريباً) ثم العفج، مع ضبط الحقل بالمحدِّد وتحريك الطاولة لإظهار كل جزء بالتباين المزدوج.",
+   "Tube under the table, image intensifier above the abdomen. Follow barium from the lower oesophagus to the stomach (about T10–L2) and the duodenum, with tight collimation, tilting the table to show each part in double contrast."
+  ],
+  "br": [
+   "تنفس هادئ مع حبس النفس عند التقاط الصور لتقليل حركة المعدة. يُطلب عدم التجشؤ قدر الإمكان لحفظ الغاز.",
+   "Quiet breathing with a breath-hold at each exposure to reduce gastric motion. Ask the patient not to belch, to keep the gas."
+  ],
+  "tips": [
+   "اشرح للمريض خطوات الدوران وأنه لا يتجشأ، وجهّز مقياس الجرعة. يُعطى مرخٍّ للعضلات (هيوسين أو غلوكاغون) بقرار الطبيب لتحسين التباين المزدوج.",
+   "Explain the rolling steps and not to belch, and keep the dose record ready. A muscle relaxant (hyoscine or glucagon) is given at the radiologist's decision to improve double contrast."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر (تحت الطاولة) ويمر بالعمود القطني والمعدة المنتفخة بالغاز والباريوم، ثم يخرج من جدار البطن الأمامي نحو المضخّم.",
+   "The beam enters the back from under the table, crosses the lumbar spine and the stomach distended with gas and barium, and exits the anterior abdominal wall towards the detector."
+  ],
+  "prep": [
+   [
+    "صيام 6–8 ساعات (لا أكل ولا شرب ولا تدخين) قبل الفحص.",
+    "Fast 6–8 hours (no food, drink or smoking) before the study."
+   ],
+   [
+    "وجبة خفيفة في الليلة السابقة، ويُنصح بإيقاف بعض الأدوية المؤثرة على الحركة حسب تعليمات الطبيب.",
+    "A light evening meal the night before, and some motility-altering drugs may be stopped as the doctor advises."
+   ],
+   [
+    "السؤال عن الحساسية والجلوكوما وتضخم البروستات وأمراض القلب قبل المرخّي، وعن الحمل.",
+    "Ask about allergy, glaucoma, prostate enlargement and heart disease before the relaxant, and about pregnancy."
+   ],
+   [
+    "إزالة القلادات والأزرار المعدنية في منطقة البطن والصدر.",
+    "Remove necklaces and metal buttons over the abdomen and chest."
+   ]
+  ],
+  "contrast": [
+   [
+    "معلّق كبريتات الباريوم عالي الكثافة (حوالي 100–150 مل) للتباين المزدوج.",
+    "High-density barium sulphate suspension (about 100–150 mL) for double contrast."
+   ],
+   [
+    "حبيبات أو أقراص مولّدة للغاز (CO₂) مع قليل من الماء لتمديد المعدة.",
+    "Gas-producing (CO₂) granules or tablets with a little water to distend the stomach."
+   ],
+   [
+    "هيوسين بيوتيل بروميد (Buscopan) 20 ملغ أو غلوكاغون 0.2–0.5 ملغ لإرخاء المعدة بقرار الطبيب.",
+    "Hyoscine butylbromide (Buscopan) 20 mg or glucagon 0.2–0.5 mg to relax the stomach, at the physician's decision."
+   ],
+   [
+    "صبغة مائية غير أيونية بدل الباريوم عند الاشتباه بثقب أو تسرّب.",
+    "Non-ionic water-soluble contrast instead of barium when a perforation or leak is suspected."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة أولية بلا تباين، ثم بلع الحبيبات الغازية ثم الباريوم واقفاً مع صور للمريء السفلي.",
+    "Scout without contrast, then gas granules and barium swallowed erect with images of the lower oesophagus."
+   ],
+   [
+    "استلقاء وتدوير المريض 360° لتغطية الجدار، وصور المعدة بالتباين المزدوج في AP وRPO وLPO.",
+    "Lie down and roll the patient 360° to coat the wall, with double-contrast images in AP, RPO and LPO."
+   ],
+   [
+    "الوضعية البطنية والجانبية اليمنى لإظهار الغار ومخرج المعدة والبصلة العفجية.",
+    "Prone and right lateral views to show the antrum, pylorus and duodenal bulb."
+   ],
+   [
+    "صور قائمة بتباين أحادي لإظهار الفتق الحجابي وامتلاء المعدة والارتجاع.",
+    "Erect single-contrast images showing hiatus hernia, gastric filling and reflux."
+   ],
+   [
+    "صورة ضغط للعفج والقوس العفجي، وصورة نهائية، وتسجيل الجرعة.",
+    "Compression image of the duodenum and C-loop, a final image and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "الاشتباه بثقب أو تسرّب: لا باريوم، وتُستخدم صبغة مائية.",
+    "Suspected perforation or leak: no barium, use water-soluble contrast."
+   ],
+   [
+    "المرخّي (هيوسين) ممنوع في الجلوكوما الحاد وتضخم البروستات مع احتباس وبعض أمراض القلب وقد يسبب تشوّش الرؤية. الغلوكاغون بديل.",
+    "The relaxant (hyoscine) is contraindicated in acute glaucoma, prostatic enlargement with retention and some heart conditions, and can blur vision. Glucagon is an alternative."
+   ],
+   [
+    "الحمل: يُؤجَّل إلا بقرار الطبيب.",
+    "Pregnancy: defer unless the physician decides."
+   ],
+   [
+    "بعد الفحص: الإمساك واحتباس الباريوم؛ يُنصح بشرب السوائل الكثيرة وبراز أبيض مؤقت.",
+    "After the study: constipation and barium retention; advise plenty of fluids and expect temporary white stool."
+   ]
+  ],
+  "crit": [
+   [
+    "المعدة متمددة بالغاز مع طبقة باريوم رقيقة تُظهر الطيّات المخاطية (تباين مزدوج).",
+    "Stomach distended with gas and a thin barium coat showing mucosal folds (double contrast)."
+   ],
+   [
+    "الفؤاد والقاع والجسم والغار ومخرج المعدة والبصلة العفجية ظاهرة كلها.",
+    "Cardia, fundus, body, antrum, pylorus and duodenal bulb are all shown."
+   ],
+   [
+    "بلا حركة ولا فقاعات عالقة أو بقايا طعام تحجب الجدار.",
+    "No motion, trapped bubbles or food residue obscuring the wall."
+   ],
+   [
+    "صور موثّقة لكل منطقة بزوايا مختلفة مع تسجيل الجرعة.",
+    "Documented images of each area from several angles with the dose recorded."
+   ]
+  ],
+  "err": [
+   [
+    "تحضير غير كافٍ (طعام متبقٍّ) يحجب القرحات والأورام.",
+    "Inadequate preparation (retained food) hiding ulcers and tumours."
+   ],
+   [
+    "عدم تدوير المريض بما يكفي فيتغطى الجدار بالباريوم بشكل ناقص.",
+    "Not rolling the patient enough, giving incomplete wall coating."
+   ],
+   [
+    "فقدان الغاز بالتجشؤ قبل التقاط الصور.",
+    "Losing gas through belching before the images are taken."
+   ],
+   [
+    "فلورسكوبي طويل وحقل واسع بلا داعٍ.",
+    "Unnecessarily long fluoroscopy and a wide field."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    "^Oesophagus$",
+    "^Stomach",
+    "^Duodenum"
+   ],
+   "dur": 6500
+  },
+  "exp": {
+   "kv": [
+    "100–120 kVp للباريوم (يضبطه ABC)",
+    "100–120 kVp for barium (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي 1–5 mA، ومعدل 3–15 نبضة/ث (أقل ما يمكن)",
+    "Pulsed fluoroscopy 1–5 mA, 3–15 pulses/s (as low as possible)"
+   ],
+   "ex": [
+    "زمن الفلورسكوبي عادة 3–6 دقائق مع 8–12 صورة موثّقة. الجرعة الفعالة التقريبية 3–8 mSv وتختلف حسب الجهاز والأسلوب",
+    "Fluoroscopy time usually 3–6 minutes with 8–12 recorded images. Approximate effective dose 3–8 mSv, varying with equipment and technique"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت للبالغين، وتُزال عند الأطفال الصغار",
+    "Anti-scatter grid for adults, removed for small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "أعطِ المريض الحبيبات الغازية والباريوم واقفاً، وراقب التمدد بالفلورسكوبي النبضي.",
+    "Give gas granules and barium erect and watch distension with pulsed fluoroscopy."
+   ],
+   [
+    "ساعد المريض على الاستلقاء ودوّره 360° لتغطية الجدار بالباريوم قبل التقاط الصور.",
+    "Help the patient lie down and roll 360° to coat the wall before taking images."
+   ],
+   [
+    "التقط الصور في الأوضاع المطلوبة مع تحريك الطاولة وفق توجيهات الطبيب، وغطِّ الغار والعفج.",
+    "Take images in the required views, tilting the table as the radiologist directs, and cover the antrum and duodenum."
+   ],
+   [
+    "راجع الصور مع الطبيب وأعد المطلوب فقط.",
+    "Review the images with the radiologist and repeat only what is needed."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "prone",
+  "beam": "AP",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.35,
+   0.43,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-sbft",
+  "name": [
+   "متابعة الأمعاء الدقيقة",
+   "Small bowel follow-through"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "من الخلف إلى الأمام مع بطن مستلقٍ على الطاولة والأنبوب تحتها (وضعية Prone)",
+   "Under-couch beam with the patient prone (prone compression view)"
+  ],
+  "cr": {
+   "s": "^Jejunum",
+   "at": "center"
+  },
+  "targets": [
+   "^Duodenum",
+   "^Jejunum",
+   "^Ascending colon"
+  ],
+  "ind": [
+   "داء كرون، الاشتباه بتضيّق أو انسداد جزئي، سوء الامتصاص، أورام الأمعاء الدقيقة، النزف المجهول المصدر (حدود)، الرتوج والناسور، ومتابعة ما بعد الجراحة.",
+   "Crohn's disease, suspected stricture or partial obstruction, malabsorption, small bowel tumours, obscure bleeding (limited), diverticula and fistulae, and post-operative follow-up."
+  ],
+  "pos": [
+   "يشرب المريض الباريوم جالساً أو واقفاً، ثم يُستلقى (غالباً بوضعية البطن لتفريق الحلقات) وتُلتقط صور بطنية متتابعة كل 15–30 دقيقة حتى يصل الباريوم إلى الأعور. عند وصوله تُؤخذ صور موجَّهة مع الضغط على اللفائفي الانتهائي.",
+   "The patient drinks the barium seated or standing, then lies down (often prone to separate the loops) and serial abdominal films are taken every 15–30 minutes until the barium reaches the caecum. When it arrives, spot images are taken with compression of the terminal ileum."
+  ],
+  "crt": [
+   "تُؤخذ الصور المؤقتة بمركز الشعاع في منتصف البطن (مستوى قمة الحرقفة تقريباً) بحجم كاسيت يغطي البطن كله، أما الصور الموجَّهة فتحت الفلورسكوبي في وضع البطن مع وسادة ضغط على الحفرة الحرقفية اليمنى.",
+   "Timed films are centred at the mid-abdomen (about the iliac crest) with a cassette covering the whole abdomen; spot images are taken under fluoroscopy prone with a compression pad on the right iliac fossa."
+  ],
+  "br": [
+   "حبس النفس بعد الزفير عند كل صورة لتقليل حركة الأمعاء.",
+   "Breath-hold after expiration at each exposure to reduce bowel motion."
+  ],
+  "tips": [
+   "سجّل ساعة شرب الباريوم، وأعطِ المريض تعليمات بعدم الأكل أو التدخين أثناء الانتظار. إذا تأخر العبور فاستشر الطبيب بشأن مسرّع حركة الأمعاء أو صور متأخرة.",
+   "Record the time of the barium drink and tell the patient not to eat or smoke while waiting. If transit is slow, ask the radiologist about a motility stimulant or delayed films."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر (أو البطن في وضع Prone) ويمر بالحلقات المملوءة بالباريوم ثم يخرج من الجهة المقابلة نحو الكاشف.",
+   "The beam enters the back (or the abdomen when prone), passes the barium-filled loops and exits the opposite surface towards the detector."
+  ],
+  "prep": [
+   [
+    "نظام غذائي قليل الألياف لمدة 24 ساعة، ثم صيام 6–8 ساعات (يشمل الليل).",
+    "Low-residue diet for 24 hours, then fasting 6–8 hours (overnight)."
+   ],
+   [
+    "إيقاف الأدوية المبطّئة للحركة (الأفيونات ومضادات الكولين) حسب تعليمات الطبيب.",
+    "Stop drugs that slow motility (opioids, anticholinergics) as the doctor instructs."
+   ],
+   [
+    "السؤال عن الحمل والحساسية، ومنع التدخين أثناء الفحص.",
+    "Ask about pregnancy and allergies, and no smoking during the study."
+   ],
+   [
+    "تأكيد عدم وجود انسداد معوي كامل قبل إعطاء الباريوم.",
+    "Confirm there is no complete bowel obstruction before giving barium."
+   ]
+  ],
+  "contrast": [
+   [
+    "معلّق كبريتات الباريوم منخفض الكثافة (حوالي 40–50% وزن/حجم) بكمية 300–500 مل.",
+    "Low-density barium sulphate suspension (about 40–50% w/v), 300–500 mL."
+   ],
+   [
+    "ميتوكلوبراميد 10 ملغ بالفم أو الوريد لتسريع العبور (بقرار الطبيب).",
+    "Metoclopramide 10 mg orally or IV to speed transit (physician decision)."
+   ],
+   [
+    "صبغة مائية (غاستروغرافين أو غير أيونية) عند الاشتباه بانسداد أو تسرّب.",
+    "Water-soluble contrast (Gastrografin or non-ionic) for suspected obstruction or leak."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة بطن أولية بدون تباين للتحقق من العوامل والتحضير.",
+    "Scout abdominal film without contrast to check technique and preparation."
+   ],
+   [
+    "صور مؤقتة كل 15–30 دقيقة (مستلقٍ أو Prone) مع تسجيل الزمن.",
+    "Timed films every 15–30 minutes (supine or prone), recording the time."
+   ],
+   [
+    "فلورسكوبي موجَّه لحلقات الصائم واللفائفي المشتبه بها، وتقييم الطيّات والحركة.",
+    "Targeted fluoroscopy of jejunal and ileal loops with assessment of folds and peristalsis."
+   ],
+   [
+    "عند وصول الباريوم للأعور: صور موجَّهة للّفائفي الانتهائي مع الضغط، ثم صورة نهائية.",
+    "When barium reaches the caecum: compression spots of the terminal ileum, then a final film."
+   ],
+   [
+    "صور متأخرة (حتى 3–4 ساعات) عند بطء العبور بقرار الطبيب.",
+    "Delayed films (up to 3–4 hours) if transit is slow, at the physician's decision."
+   ]
+  ],
+  "risks": [
+   [
+    "الانسداد المعوي الكامل أو الاشتباه بثقب: لا باريوم، وتُستخدم صبغة مائية.",
+    "Complete bowel obstruction or suspected perforation: no barium, use water-soluble contrast."
+   ],
+   [
+    "الحمل: يُؤجَّل إلا بقرار الطبيب.",
+    "Pregnancy: defer unless the physician decides."
+   ],
+   [
+    "الاستنشاق عند التقيؤ، والإمساك بعد الباريوم.",
+    "Aspiration if vomiting, and constipation after barium."
+   ],
+   [
+    "الإسهال أو الغثيان عند استعمال الميتوكلوبراميد.",
+    "Diarrhoea or nausea with metoclopramide."
+   ]
+  ],
+  "crit": [
+   [
+    "حلقات الأمعاء الدقيقة كلها ضمن الصورة من الصائم حتى اللفائفي والأعور.",
+    "All small bowel loops are included from jejunum to ileum and caecum."
+   ],
+   [
+    "تباين جيد وانتشار متجانس بلا فقاعات أو تراكب كثيف يخفي الجدار.",
+    "Good, uniform contrast without bubbles or dense overlap hiding the wall."
+   ],
+   [
+    "صورة لللفائفي الانتهائي بالضغط عند وصول الباريوم.",
+    "A compression image of the terminal ileum when barium arrives."
+   ],
+   [
+    "كل صورة مؤرَّخة بالزمن منذ شرب الباريوم مع علامة R/L.",
+    "Every film is timed from the start of the barium drink with an R/L marker."
+   ]
+  ],
+  "err": [
+   [
+    "التأخر في الصور فيمر الباريوم إلى القولون قبل تقييم الأمعاء كاملة.",
+    "Delayed films so barium reaches the colon before the whole bowel is assessed."
+   ],
+   [
+    "التصوير بزمن غير مسجّل فيصعب تقدير سرعة العبور.",
+    "Unrecorded timing, making transit speed hard to judge."
+   ],
+   [
+    "حقل صغير أو مراكز عالٍ يقطع الحوض أو الحجاب.",
+    "A small field or high centring cutting off the pelvis or diaphragm."
+   ],
+   [
+    "عدم ضغط الحفرة الحرقفية فتخفى الحلقات الانتهائية.",
+    "Not compressing the right iliac fossa so the terminal loops stay hidden."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    "^Duodenum",
+    "^Jejunum",
+    "^Ascending colon"
+   ],
+   "dur": 8000
+  },
+  "exp": {
+   "kv": [
+    "100–120 kVp للصور الموجَّهة، و70–80 kVp للصور البطنية العامة",
+    "100–120 kVp for spot images, 70–80 kVp for general abdominal films"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي قصير + صور بطنية مؤقّتة بالدقائق",
+    "Short pulsed fluoroscopy plus timed abdominal films"
+   ],
+   "ex": [
+    "الجرعة الفعالة التقريبية 4–10 mSv وتتراكم مع عدد الصور المتتابعة",
+    "Approximate effective dose 4–10 mSv, increasing with the number of serial films"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت للبالغين، وتُزال عند الأطفال الصغار",
+    "Anti-scatter grid for adults, removed for small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "اطلب من المريض شرب الباريوم بالكمية المحددة وسجّل الساعة بدقة.",
+    "Have the patient drink the specified barium volume and record the exact time."
+   ],
+   [
+    "أبقِ المريض ممدداً أو يمشي قليلاً حسب البروتوكول، والتقط الصور المؤقتة بالفواصل المحددة.",
+    "Keep the patient lying or gently mobile per protocol and take the timed films at the set intervals."
+   ],
+   [
+    "عند عبور الباريوم المنتظر، انقل المريض لفلورسكوبي موجَّه مع الضغط وصوّر المناطق المطلوبة.",
+    "When barium reaches the expected level, move to targeted fluoroscopy with compression and image the areas requested."
+   ],
+   [
+    "اعرض الصور على الطبيب وأعد أو أضف صوراً متأخرة فقط عند الحاجة.",
+    "Show the films to the radiologist and add delayed images only when needed."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "AP",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.35,
+   0.43,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-ivu",
+  "name": [
+   "تصوير المسالك البولية بالصبغة (IVU)",
+   "Intravenous urography (IVU)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "من الأمام إلى الخلف والمريض مستلقٍ والأنبوب فوق الطاولة (صور مؤقتة)",
+   "Anterior to posterior with the patient supine and the tube above the table (timed films)"
+  ],
+  "cr": {
+   "s": "^Vertebra L2$",
+   "at": "center"
+  },
+  "targets": [
+   "^Kidney",
+   "^Ureter",
+   "^Urinary bladder",
+   "^Vertebra L2$"
+  ],
+  "ind": [
+   "بيلة دموية، مغص كلوي وحصوات، استسقاء الكلية، تشوّهات المسالك البولية، تقييم قبل الجراحة ومتابعة ما بعدها، والتهابات المسالك المتكررة. (التصوير المقطعي للمسالك البولية بدون صبغة هو الأكثر استعمالاً للحصوات.)",
+   "Haematuria, renal colic and stones, hydronephrosis, urinary tract anomalies, pre- and post-operative assessment and recurrent infection. (Non-contrast CT KUB is now more common for stones.)"
+  ],
+  "pos": [
+   "يستلقي المريض على ظهره على طاولة الأشعة (Bucky) وذراعاه إلى جانبيه أو فوق الرأس، والركبتان مسنودتان بوسادة. يُصوَّر بصورة أولية (KUB) ثم تُحقن الصبغة بالوريد وتُلتقط الصور المؤقتة. تُؤخذ لاحقاً صور بوضعية البطن أو القائمة حسب الحاجة.",
+   "The patient lies supine on the Bucky table with arms at the sides or above the head and a pillow under the knees. A control film (KUB) is taken, then contrast is injected intravenously and timed films follow. Prone or erect films are added as needed."
+  ],
+  "crt": [
+   "الشعاع عمودي على الكاسيت (35×43 سم طولي)، ومركزه على الخط الناصف عند مستوى L2 (قرابة قمة الحرقفة) للصور الشاملة، مع تغطية الحجاب إلى ارتفاق العانة. للصور المحدودة يُصغَّر الحقل على الكليتين (T12–L3).",
+   "The beam is perpendicular to the cassette (35×43 cm portrait), centred on the midline at L2 (about the iliac crest) for full films, covering the diaphragm to the pubic symphysis. For limited films, collimate to the kidneys (T12–L3)."
+  ],
+  "br": [
+   "حبس النفس بعد الزفير عند كل تعريض لمنع حركة الكليتين.",
+   "Hold the breath after expiration at each exposure to avoid renal motion."
+  ],
+  "tips": [
+   "تأكد من الكرياتينين أو eGFR وتاريخ الحساسية والربو والميتفورمين، وجهّز عربة الإنعاش قبل الحقن. أخبر المريض عن إحساس الدفء والطعم المعدني المؤقت.",
+   "Check creatinine or eGFR, allergy, asthma and metformin history and have the resuscitation trolley ready before injection. Warn the patient about the temporary warmth and metallic taste."
+  ],
+  "inout": [
+   "يدخل الشعاع من جدار البطن الأمامي ويمر بالكليتين والحالبين والمثانة، ويخرج من الظهر نحو الكاشف تحت المريض.",
+   "The beam enters the anterior abdominal wall, crosses the kidneys, ureters and bladder, and exits the back towards the detector under the patient."
+  ],
+  "prep": [
+   [
+    "الترطيب الكافي بشرب الماء قبل الفحص (لا يُنصح بالتجفيف المتعمّد).",
+    "Adequate hydration with water before the study (deliberate dehydration is not advised)."
+   ],
+   [
+    "فحص وظائف الكلى (eGFR) وفق سياسة القسم، وإيقاف الميتفورمين حسب التعليمات.",
+    "Renal function (eGFR) per department policy, and metformin held as instructed."
+   ],
+   [
+    "السؤال عن الحساسية للصبغة اليودية والربو والتفاعلات السابقة والحمل.",
+    "Ask about iodinated contrast allergy, asthma, previous reactions and pregnancy."
+   ],
+   [
+    "تحضير الأمعاء (نظام قليل الألياف أو ملين) حسب بروتوكول المركز إن طُلب.",
+    "Bowel preparation (low-residue diet or laxative) per the centre's protocol if requested."
+   ]
+  ],
+  "contrast": [
+   [
+    "صبغة يودية غير أيونية منخفضة الأسمولية بتركيز 300–370 mgI/مل.",
+    "Non-ionic low-osmolar iodinated contrast, 300–370 mgI/mL."
+   ],
+   [
+    "الحجم العادي 50–100 مل (حوالي 1 مل/كغ) بحقنة وريدية سريعة، ويُعدَّل حسب الوزن والكلى.",
+    "Usual volume 50–100 mL (about 1 mL/kg) as an IV bolus, adjusted for weight and renal function."
+   ],
+   [
+    "الحقن عبر قنية وريدية ثابتة مع مراقبة المريض لعدة دقائق.",
+    "Injection through a secure IV cannula with the patient observed for several minutes."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة أولية للبطن (KUB) قبل الحقن للكشف عن الحصوات والتكلسات وللتحقق من الإعداد.",
+    "Control abdominal film (KUB) before injection to detect stones and calcifications and check technique."
+   ],
+   [
+    "بعد الحقن مباشرة (≈1 دقيقة): صورة للكليتين في طور النفروغرام.",
+    "Immediately after injection (about 1 minute): kidney film in the nephrogram phase."
+   ],
+   [
+    "عند 5 دقائق: صورة للكليتين، ويُمكن إضافة ضغط على الحالبين إن لم تكن هناك موانع.",
+    "At 5 minutes: kidney film, with ureteric compression added if there is no contraindication."
+   ],
+   [
+    "عند 10–15 دقيقة: بعد إزالة الضغط صورة شاملة للحالبين والمثانة.",
+    "At 10–15 minutes: after releasing compression, a full film of the ureters and bladder."
+   ],
+   [
+    "صورة بعد التبول للتحقق من إفراغ المثانة، وصور متأخرة إذا كان هناك انسداد.",
+    "Post-micturition film to check bladder emptying, and delayed films if obstruction is suspected."
+   ]
+  ],
+  "risks": [
+   [
+    "تفاعل الصبغة اليودية: خفيف (غثيان وطفح) أو شديد (تأق) ويحتاج استجابة فورية وعربة إنعاش.",
+    "Iodinated contrast reaction: mild (nausea, rash) or severe (anaphylaxis) needing immediate response and a resuscitation trolley."
+   ],
+   [
+    "اعتلال الكلى بالصبغة عند ضعف الوظائف، والتسرّب خارج الوريد عند الحقن.",
+    "Contrast nephropathy with impaired renal function, and extravasation during injection."
+   ],
+   [
+    "الضغط ممنوع عند المغص الكلوي الحاد أو الاشتباه بانسداد أو تمدد الشريان الأبهر أو بعد جراحة البطن.",
+    "Compression is contraindicated in acute colic, suspected obstruction, aortic aneurysm or recent abdominal surgery."
+   ],
+   [
+    "الحمل: يُؤجَّل إلا بقرار الطبيب، ويُراجع الميتفورمين مع الطبيب.",
+    "Pregnancy: defer unless the physician decides; review metformin with the doctor."
+   ]
+  ],
+  "crit": [
+   [
+    "الكليتان ظاهرتان كاملتان مع حدودهما وطيات الحويضة والكؤوس.",
+    "Both kidneys are shown in full with their outlines, pelvises and calyces."
+   ],
+   [
+    "الحالبان ظاهران على طولهما حتى المثانة في الصورة الشاملة.",
+    "Both ureters are shown along their length down to the bladder on the full film."
+   ],
+   [
+    "الصور مؤقتة بالدقائق بعد الحقن، مع علامة R/L والوقت على كل فيلم.",
+    "Films are timed in minutes after injection, with R/L marker and time on each."
+   ],
+   [
+    "بلا حركة ولا غازات معوية تحجب المسار.",
+    "No motion or bowel gas obscuring the tract."
+   ]
+  ],
+  "err": [
+   [
+    "تأخر الصور بعد الحقن أو عدم تسجيل الزمن.",
+    "Delayed films after injection or missing times."
+   ],
+   [
+    "مركز الشعاع أو الحقل لا يغطي الكلية العليا أو المثانة.",
+    "Centring or field not covering the upper kidney or bladder."
+   ],
+   [
+    "الضغط على البطن عند وجود مغص أو انسداد أو بعد جراحة.",
+    "Applying compression when colic, obstruction or recent surgery is present."
+   ],
+   [
+    "تحضير غير كافٍ للأمعاء فتحجب الغازات المسالك.",
+    "Inadequate bowel preparation so gas hides the tract."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    "^Kidney",
+    "^Ureter",
+    "^Urinary bladder"
+   ],
+   "dur": 7000
+  },
+  "exp": {
+   "kv": [
+    "70–80 kVp (مع التباين الوريدي)",
+    "70–80 kVp (with intravenous contrast)"
+   ],
+   "mas": [
+    "20–40 mAs حسب حجم المريض أو AEC",
+    "20–40 mAs by patient size or AEC"
+   ],
+   "ex": [
+    "الجرعة الفعالة التقريبية 3–5 mSv وتتراكم مع عدد الصور",
+    "Approximate effective dose 3–5 mSv, increasing with the number of films"
+   ],
+   "grid": [
+    "شبكة بوكي مع تعريض يدوي أو AEC",
+    "Bucky grid with manual exposure or AEC"
+   ],
+   "aec": [
+    "AEC (حجرة وسطى) أو تعريض يدوي حسب الجهاز",
+    "AEC (central chamber) or manual exposure depending on the system"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ضع المريض على الطاولة ومحاذاة الخط الناصف وحدد الحقل من الحجاب حتى ارتفاق العانة.",
+    "Position the patient on the table, align the midline and set the field from the diaphragm to the pubic symphysis."
+   ],
+   [
+    "التقط الصورة الأولية KUB وراجعها مع الطبيب قبل الحقن.",
+    "Take the control KUB and review it with the radiologist before injection."
+   ],
+   [
+    "ثبّت القنية، ابدأ الحقن وسجّل الزمن فوراً، ثم التقط الصور في الأوقات المحددة.",
+    "Secure the cannula, start the injection and note the time immediately, then take films at the set intervals."
+   ],
+   [
+    "أخرج الضغط بعد الصور المبكرة ثم صوّر الحالبين والمثانة، وصوّر بعد التبول.",
+    "Release compression after the early films, image the ureters and bladder, then take a post-micturition film."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
  }
 ]
