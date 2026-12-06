@@ -19,7 +19,7 @@
 .oi{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:800px){.oi{grid-template-columns:1fr}}
 #oinfo .ar{font:600 22px "Noto Kufi Arabic",sans-serif;color:#ffd36b;direction:rtl}#oinfo .en{font:600 20px "Cormorant Garamond",serif;color:var(--ice)}#oinfo .la{font:italic 500 17px "Cormorant Garamond",serif;color:var(--mute)}
 .og{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.og a,.og button{background:var(--blue);border:0;color:#fff;border-radius:22px;padding:8px 18px;font:inherit;font-size:14px;cursor:pointer;display:inline-block}.og .s{background:none;border:1px solid var(--line);color:var(--ice)}
-#ol{max-height:260px;overflow:auto;margin-top:8px}#ol div{padding:6px 4px;cursor:pointer;border-top:1px solid var(--line);font-size:13px}#ol div:hover,#ol div.on{background:rgba(61,139,255,.22)}
+#olg button{background:none;border:1px solid var(--line);color:var(--ice);padding:5px 12px;font-size:13px;opacity:.45}#olg button.on{opacity:1}#olg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px}#ol{max-height:260px;overflow:auto;margin-top:8px}#ol div{padding:6px 4px;cursor:pointer;border-top:1px solid var(--line);font-size:13px}#ol div:hover,#ol div.on{background:rgba(61,139,255,.22)}
 </style>
 </head>
 <body data-page="anatomy">
@@ -29,11 +29,12 @@
 <div class="atabs"><a href="anatomy.html"><span data-l="ar">الجسم ثلاثي الأبعاد</span><span data-l="en">3D body</span></a><a class="on" href="organ3d.html"><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span></a><a href="radanat.html"><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></a></div>
 <div class="sel"><div class="chips" id="sys"></div><div class="chips" id="org" style="margin-top:8px"></div></div>
 <div class="ostage" id="os"><canvas id="oc"></canvas><div id="oload"></div><div id="ono"></div><div id="otip"></div><button id="olock" type="button"></button></div>
+<div class="og" id="olg" style="margin-top:10px"></div>
 <div class="oi"><div class="box" id="oinfo"><div id="oh"></div><div class="og" id="og"></div></div><div class="box"><input id="oq" type="search" autocomplete="off" placeholder="Search / بحث"><div id="ol"></div></div></div>
 <p class="note"><span data-l="ar">اسحب للتدوير، قرّص للتكبير، واضغط على أي بنية لتعرف اسمها. للأغراض التعليمية فقط، والأسماء العربية مسودة قيد المراجعة.</span><span data-l="en">Drag to rotate, pinch to zoom, tap any structure for its name. Educational use only; Arabic names are a draft under review.</span></p>
 <p class="note"><span data-l="ar">النموذج ثلاثي الأبعاد: <a href="https://github.com/Z-Anatomy" target="_blank" rel="noopener">Z-Anatomy</a> (مبني على BodyParts3D)، بترخيص <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</span><span data-l="en">3D model: <a href="https://github.com/Z-Anatomy" target="_blank" rel="noopener">Z-Anatomy</a> (based on BodyParts3D), <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</span></p>
 </main>
 <script src="common.js?v=6"></script>
-<script type="module" src="organ3d.js?v=1"></script>
+<script type="module" src="organ3d.js?v=2"></script>
 </body>
 </html>
