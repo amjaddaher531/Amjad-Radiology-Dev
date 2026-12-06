@@ -9553,6 +9553,19 @@
         {
          "p": 1,
          "name": [
+          "حقنة الباريوم الشرجية",
+          "Barium enema (double contrast)"
+         ],
+         "id": "org-colon-fl-barium-enema",
+         "ex": "fl-barium-enema",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT تنظير القولون الافتراضي (CTC)",
           "CT colonography (virtual colonoscopy)"
          ],
@@ -10383,6 +10396,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير المثانة والإحليل أثناء التبول (MCUG)",
+          "Micturating cystourethrogram (MCUG)"
+         ],
+         "id": "org-bladder-fl-mcug",
+         "ex": "fl-mcug",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT المثانة بالتصوير الرجعي (CT cystogram)",
           "CT cystography (retrograde)"
          ],
@@ -10509,6 +10535,19 @@
          "d": [
           "أشعة سينية",
           "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الرحم والبوقين بالصبغة (HSG)",
+          "Hysterosalpingography (HSG)"
+         ],
+         "id": "org-uterus-fl-hsg",
+         "ex": "fl-hsg",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
          ]
         },
         {
@@ -15448,7 +15487,8 @@
         "حقنة الباريوم الشرجية",
         "Barium enema"
        ],
-       "id": "fl-barium-enema"
+       "id": "fl-barium-enema",
+       "ex": "fl-barium-enema"
       },
       {
        "p": 1,
@@ -15482,7 +15522,8 @@
         "تصوير المثانة أثناء التبول (MCUG)",
         "Micturating cystourethrogram (MCUG)"
        ],
-       "id": "fl-mcug"
+       "id": "fl-mcug",
+       "ex": "fl-mcug"
       },
       {
        "p": 1,
@@ -15506,7 +15547,8 @@
         "تصوير الرحم والبوقين بالصبغة (HSG)",
         "Hysterosalpingography (HSG)"
        ],
-       "id": "fl-hsg"
+       "id": "fl-hsg",
+       "ex": "fl-hsg"
       }
      ]
     },

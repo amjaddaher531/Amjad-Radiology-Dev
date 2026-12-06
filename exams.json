@@ -64778,5 +64778,754 @@
     "Clean the table and dispose of contrast and consumables per local rules."
    ]
   ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "prone",
+  "beam": "AP",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.35,
+   0.43,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-barium-enema",
+  "name": [
+   "حقنة الباريوم الشرجية",
+   "Barium enema (double contrast)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "من الخلف إلى الأمام والمريض على بطنه والأنبوب تحت الطاولة (وضعية Prone)",
+   "Beam from under the couch with the patient prone"
+  ],
+  "cr": {
+   "s": "^Vertebra L4$",
+   "at": "center"
+  },
+  "targets": [
+   "^Ascending colon",
+   "^Transverse colon",
+   "^Descending colon",
+   "^Sigmoid colon"
+  ],
+  "ind": [
+   "تغيّر عادات الإخراج، نزف مستقيمي، الاشتباه بسلائل أو أورام القولون، داء الرتوج، الأمراض الالتهابية المزمنة، التضيقات، والفحص عند عدم اكتمال التنظير. (التصوير المقطعي للقولون هو الأكثر استعمالاً الآن.)",
+   "Change in bowel habit, rectal bleeding, suspected polyps or colonic tumours, diverticular disease, chronic inflammatory disease, strictures, and incomplete colonoscopy. (CT colonography is now more common.)"
+  ],
+  "pos": [
+   "يبدأ المريض على جنبه الأيسر لإدخال أنبوب المستقيم، ثم يُدار حسب توجيه الطبيب: بطن (Prone) لتدفق الباريوم إلى القولون السيني، ثم جانبي أيمن وأيسر ومستلقٍ على الظهر وقائم لتغطية كل أجزاء القولون بالتباين المزدوج.",
+   "The patient starts on the left side for rectal tube insertion, then is turned as directed: prone so barium flows into the sigmoid colon, then right and left lateral, supine and erect to coat all colonic segments in double contrast."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة والمضخّم فوق البطن. يُركَّز الشعاع على مستوى L4 (قمة الحرقفة) لصور البطن الشاملة، وتُستعمل صور الفلورسكوبي الموجَّهة للثنيتين الكبدية والطحالية والمستقيم السيني. الصورة الجانبية للمستقيم تُؤخذ بشعاع أفقي.",
+   "Tube under the table, image intensifier over the abdomen. Centre the beam at L4 (iliac crest) for full abdominal films, with targeted fluoroscopy of the hepatic and splenic flexures and the rectosigmoid. The lateral rectum is taken with a horizontal beam."
+  ],
+  "br": [
+   "حبس النفس عند كل تعريض لتقليل حركة الأمعاء. يُطلب من المريض شد العضلة العاصرة حول الأنبوب لتفادي التسرّب.",
+   "Breath-hold at each exposure to reduce bowel motion. Ask the patient to squeeze the sphincter around the tube to avoid leakage."
+  ],
+  "tips": [
+   "اشرح الإجراء وخصوصية المريض قبل الإدخال، وأخبره أن الانتفاخ مؤقت. جهّز مرخّي الأمعاء (هيوسين أو غلوكاغون) بقرار الطبيب، وفضّل CO₂ على الهواء لأنه أخف انزعاجاً.",
+   "Explain the procedure and protect the patient's privacy before insertion, and warn that bloating is temporary. Have the bowel relaxant (hyoscine or glucagon) ready as the radiologist decides, and prefer CO₂ to air because it is more comfortable."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر (تحت الطاولة) أو من البطن في وضع Prone، ويمر بالقولون المملوء بالباريوم والهواء ثم يخرج نحو الكاشف.",
+   "The beam enters the back (under the table) or the abdomen when prone, passes the colon filled with barium and air, and exits towards the detector."
+  ],
+  "prep": [
+   [
+    "نظام غذائي قليل الألياف 1–3 أيام، ثم سوائل صافية فقط في اليوم السابق.",
+    "Low-residue diet for 1–3 days, then clear fluids only on the day before."
+   ],
+   [
+    "ملين قوي (مثل صوديوم بيكوسلفات أو سترات المغنيزيوم) حسب بروتوكول المركز، مع شرب كمية كافية من الماء.",
+    "A strong laxative (e.g. sodium picosulfate or magnesium citrate) per the centre's protocol, with plenty of water."
+   ],
+   [
+    "صيام 4–6 ساعات قبل الفحص، وإيقاف الحديد والأدوية المسببة للإمساك بتعليمات الطبيب.",
+    "Fast 4–6 hours before the study, and stop iron and constipating drugs as the doctor instructs."
+   ],
+   [
+    "السؤال عن الحمل والحساسية والجلوكوما وتضخم البروستات (قبل المرخّي)، وعن أي فحص سابق أو أخذ خزعة حديثة.",
+    "Ask about pregnancy, allergy, glaucoma and prostate enlargement (before the relaxant) and any recent biopsy or previous study."
+   ]
+  ],
+  "contrast": [
+   [
+    "معلّق كبريتات الباريوم عالي الكثافة (حوالي 500–1000 مل) عبر أنبوب شرجي بالجاذبية.",
+    "High-density barium sulphate suspension (about 500–1000 mL) by gravity through a rectal tube."
+   ],
+   [
+    "هواء أو CO₂ لنفخ القولون بالتباين المزدوج، ويُفضل CO₂.",
+    "Air or CO₂ to inflate the colon for double contrast, CO₂ preferred."
+   ],
+   [
+    "هيوسين بيوتيل بروميد 20 ملغ أو غلوكاغون لإرخاء القولون بقرار الطبيب.",
+    "Hyoscine butylbromide 20 mg or glucagon to relax the colon, at the physician's decision."
+   ],
+   [
+    "صبغة مائية غير أيونية بدل الباريوم عند الاشتباه بثقب أو تسرّب بعد جراحة.",
+    "Non-ionic water-soluble contrast instead of barium when a perforation or post-operative leak is suspected."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة بطن أولية للتحقق من نظافة القولون وغياب الكتلة أو الانسداد.",
+    "Scout abdominal film to check colon cleanliness and exclude a mass or obstruction."
+   ],
+   [
+    "إدخال الأنبوب وتدفق الباريوم إلى الثنية الطحالية في وضع Prone مع صور للمستقيم السيني.",
+    "Tube insertion and barium flow to the splenic flexure in the prone position with rectosigmoid images."
+   ],
+   [
+    "إفراغ الباريوم الزائد ونفخ الغاز، ثم تدوير المريض لتغطية الجدار بالتباين المزدوج.",
+    "Drain excess barium and inflate gas, then roll the patient to coat the wall in double contrast."
+   ],
+   [
+    "صور مؤقتة: Prone وSupine وجانبية يمنى ويسرى ومستقيم جانبية، وصور موجَّهة للثنيتين.",
+    "Overhead films: prone, supine, right and left lateral and lateral rectum, plus spot films of the flexures."
+   ],
+   [
+    "صور قائمة أو أفقية الشعاع لإظهار الغاز والسائل، ثم صورة نهائية وتسجيل الجرعة.",
+    "Erect or horizontal-beam views showing gas and fluid, then a final film and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "ثقب القولون نادر لكنه خطير، ويُمنع الفحص عند الاشتباه به أو بعد خزعة عميقة أو استئصال سلائل حديث.",
+    "Colonic perforation is rare but serious; the study is contraindicated if suspected or after a deep biopsy or recent polypectomy."
+   ],
+   [
+    "ممنوع عند تضخم القولون السام والتهاب القولون الحاد الشديد.",
+    "Contraindicated in toxic megacolon and severe acute colitis."
+   ],
+   [
+    "رد فعل مبهمي (وعائي مبهمي) أو ألم بسبب النفخ، والمرخّي قد يسبب تشوّش الرؤية.",
+    "Vasovagal reaction or pain from inflation; the relaxant may blur vision."
+   ],
+   [
+    "بعد الفحص: الإمساك واحتباس الباريوم، فيُنصح بشرب السوائل الكثيرة وبراز أبيض مؤقت.",
+    "After the study: constipation and barium retention; advise plenty of fluids and expect temporary white stool."
+   ]
+  ],
+  "crit": [
+   [
+    "القولون كله من المستقيم إلى الأعور ظاهر بالتباين المزدوج وجدار مغطى بطبقة رقيقة من الباريوم.",
+    "The entire colon from rectum to caecum is shown in double contrast with a thin barium coat on the wall."
+   ],
+   [
+    "الثنية الكبدية والطحالية والمستقيم السيني بلا تراكب يخفي المرض.",
+    "The hepatic and splenic flexures and rectosigmoid are shown without overlap hiding disease."
+   ],
+   [
+    "لا بقايا براز أو فقاعات تحجب الجدار، وانتفاخ كافٍ للغاز.",
+    "No faecal residue or bubbles obscuring the wall, with adequate gas distension."
+   ],
+   [
+    "صور موثّقة لكل منطقة بزوايا متعددة مع علامة R/L وتسجيل الجرعة.",
+    "Documented images of each region from several angles with R/L marker and dose recorded."
+   ]
+  ],
+  "err": [
+   [
+    "تحضير أمعاء غير كافٍ يحجب السلائل ويُنتج نتائج كاذبة.",
+    "Inadequate bowel preparation hiding polyps and producing false results."
+   ],
+   [
+    "تسرّب الباريوم أو عدم انتفاخ القولون بما يكفي.",
+    "Barium leakage or insufficient colonic distension."
+   ],
+   [
+    "عدم تدوير المريض فيبقى الجدار غير مغطى.",
+    "Not rolling the patient, leaving the wall uncoated."
+   ],
+   [
+    "فلورسكوبي طويل وحقل واسع بلا داعٍ.",
+    "Unnecessarily long fluoroscopy and a wide field."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    "^Sigmoid colon",
+    "^Descending colon",
+    "^Transverse colon",
+    "^Ascending colon"
+   ],
+   "dur": 9000
+  },
+  "exp": {
+   "kv": [
+    "100–120 kVp للباريوم (يضبطه ABC)",
+    "100–120 kVp for barium (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي 1–5 mA، ومعدل 3–15 نبضة/ث (أقل ما يمكن)",
+    "Pulsed fluoroscopy 1–5 mA, 3–15 pulses/s (as low as possible)"
+   ],
+   "ex": [
+    "زمن الفلورسكوبي عادة 3–6 دقائق مع 10–14 صورة موثّقة. الجرعة الفعالة التقريبية 5–10 mSv وتختلف حسب الجهاز والأسلوب",
+    "Fluoroscopy time usually 3–6 minutes with 10–14 recorded images. Approximate effective dose 5–10 mSv, varying with equipment and technique"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت للبالغين، وتُزال عند الأطفال الصغار",
+    "Anti-scatter grid for adults, removed for small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ضع المريض على جنبه الأيسر، ساعد الطبيب في إدخال الأنبوب الشرجي بعد فحص المستقيم بالإصبع.",
+    "Place the patient on the left side and help the radiologist insert the rectal tube after a digital examination."
+   ],
+   [
+    "ابدأ تدفق الباريوم بالجاذبية وراقب بالفلورسكوبي النبضي حتى الثنية الطحالية، ثم أفرغ الزائد.",
+    "Start the barium flow by gravity and watch with pulsed fluoroscopy to the splenic flexure, then drain the excess."
+   ],
+   [
+    "انفخ الغاز بالكمية المطلوبة، دوّر المريض وفق التعليمات، والتقط الصور في كل وضع.",
+    "Inflate gas as required, roll the patient as instructed and take images in each view."
+   ],
+   [
+    "راجع الصور مع الطبيب، ثم ساعد المريض على النهوض وقدّم تعليمات ما بعد الفحص.",
+    "Review the images with the radiologist, then help the patient up and give post-procedure advice."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.3,
+   0.4,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-mcug",
+  "name": [
+   "تصوير المثانة والإحليل أثناء التبول (MCUG)",
+   "Micturating cystourethrogram (MCUG)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "من الخلف إلى الأمام والمريض مستلقٍ والأنبوب تحت الطاولة، مع وضعية مائلة 30–45° في الذكور",
+   "Posterior to anterior with the patient supine and tube under the table, with a 30–45° oblique in males"
+  ],
+  "cr": {
+   "s": "^Urinary bladder$",
+   "at": "center"
+  },
+  "targets": [
+   "^Urinary bladder$",
+   "^Urethra",
+   "^Kidney",
+   "^Ureter"
+  ],
+  "ind": [
+   "التهابات المسالك البولية المتكررة عند الأطفال، ارتداد المثانة الحالبي (VUR)، صمامات الإحليل الخلفي عند الذكور، المثانة العصبية، تضيّقات ورتوج الإحليل، وما بعد الجراحة.",
+   "Recurrent urinary tract infection in children, vesicoureteric reflux (VUR), posterior urethral valves in boys, neurogenic bladder, urethral strictures and diverticula, and post-operative assessment."
+  ],
+  "pos": [
+   "يستلقي المريض على ظهره (طفل أو بالغ) بعد وضع القسطرة المعقمة، وتُملأ المثانة بالجاذبية. يُصوَّر بـAP، ثم أثناء التبول بوضعية مائلة 30–45° في الذكور لإظهار الإحليل الخلفي، وAP في الإناث. تُؤخذ صورة بعد التبول.",
+   "The patient lies supine (child or adult) after sterile catheterisation and the bladder is filled by gravity. Images are taken AP, then during voiding in a 30–45° oblique in males to show the posterior urethra, and AP in females. A post-void film follows."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة والمضخّم فوق الحوض، والمركز عند قمة المثانة فوق ارتفاق العانة. يشمل الحقل المثانة والكليتين عند الحاجة لإظهار الارتداد، ويُضيَّق أثناء إظهار الإحليل.",
+   "Tube under the table, image intensifier over the pelvis, centred over the bladder above the pubic symphysis. The field includes the bladder and kidneys when reflux needs to be shown, and is narrowed when imaging the urethra."
+  ],
+  "br": [
+   "لا حبس نفس بالتبول، أما الأطفال الصغار فيُشجَّعون بالراحة والتهدئة ووجود الوالد.",
+   "No breath-hold is needed for voiding; small children are calmed and comforted with a parent present."
+  ],
+  "tips": [
+   "الأطفال: اسمح بوجود الوالد، استعمل لعبة أو حواراً للتهدئة، وحدّد حجم الملء بحسب العمر (تقريباً (العمر بالسنوات + 2) × 30 مل). استعمل الفلورسكوبي النبضي بأقل معدل ممكن.",
+   "Children: allow a parent to stay, use a toy or conversation for calming, and set the fill volume by age (roughly (age in years + 2) × 30 mL). Use pulsed fluoroscopy at the lowest rate."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر ويمر بالمثانة المملوءة بالصبغة والإحليل، ويخرج من الأمام نحو الكاشف.",
+   "The beam enters the back, passes the contrast-filled bladder and urethra, and exits the front towards the detector."
+  ],
+  "prep": [
+   [
+    "لا صيام عادة، ويُشرح الإجراء بلغة بسيطة للأطفال والأهل ويُؤخذ الإذن.",
+    "No fasting is usually needed; explain the procedure in simple language to children and parents and obtain consent."
+   ],
+   [
+    "تأكد من خلو البول من العدوى أو من البدء بمضاد حيوي وقائي حسب بروتوكول المركز.",
+    "Ensure the urine is free of infection or start prophylactic antibiotics per the centre's protocol."
+   ],
+   [
+    "توفير الخصوصية والتعقيم الكامل لوضع القسطرة، ومخدّر موضعي عند الحاجة.",
+    "Provide privacy and full sterility for catheter placement, and local anaesthetic gel where needed."
+   ],
+   [
+    "السؤال عن الحساسية والحمل عند المراهقات والبالغات.",
+    "Ask about allergies and pregnancy in adolescents and adults."
+   ]
+  ],
+  "contrast": [
+   [
+    "صبغة يودية مائية غير أيونية مخفَّفة (حوالي 150–200 mgI/مل) تُدفَّأ إلى حرارة الجسم.",
+    "Diluted non-ionic water-soluble iodinated contrast (about 150–200 mgI/mL) warmed to body temperature."
+   ],
+   [
+    "تُعطى بالجاذبية من ارتفاع حوالي 100 سم فوق الطاولة عبر القسطرة المعقمة.",
+    "Given by gravity from about 100 cm above the table through the sterile catheter."
+   ],
+   [
+    "حجم الملء: الأطفال تقريباً (العمر + 2) × 30 مل، والبالغون 300–400 مل أو حتى الشعور بالامتلاء.",
+    "Fill volume: children roughly (age + 2) × 30 mL, adults 300–400 mL or until a sense of fullness."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة أولية للحوض قبل الملء.",
+    "Scout pelvic image before filling."
+   ],
+   [
+    "الملء بالجاذبية مع صور متقطعة للمثانة (ويُستعمل تثبيت آخر صورة) لتحديد الارتداد في أي لحظة.",
+    "Gravity filling with intermittent bladder images (last-image hold) to detect reflux at any moment."
+   ],
+   [
+    "صور للمثانة عند الامتلاء الكامل وللعلامات غير الطبيعية (رتوج، حصى، حيلاء).",
+    "Bladder images at full capacity and for abnormalities (diverticula, stones, trabeculation)."
+   ],
+   [
+    "أثناء التبول: صور للإحليل (مائلة 30–45° في الذكور، وAP عند الإناث) وللحالبين والكليتين إذا ظهر ارتداد.",
+    "During voiding: images of the urethra (30–45° oblique in males, AP in females) and of ureters and kidneys if reflux appears."
+   ],
+   [
+    "صورة بعد التبول للمثانة والكليتين وتسجيل الجرعة.",
+    "Post-void image of the bladder and kidneys and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "عدوى المسالك البولية بعد القسطرة: يُنصح بشرب السوائل وتنبيه الأهل إلى الحمى.",
+    "Urinary infection after catheterisation: advise fluids and warn parents about fever."
+   ],
+   [
+    "ألم أو انزعاج أثناء الإدخال أو الملء السريع، ورضح الإحليل نادر.",
+    "Discomfort during insertion or rapid filling; urethral trauma is rare."
+   ],
+   [
+    "ممنوع أثناء التهاب المسالك البولية الحاد غير المعالَج.",
+    "Contraindicated during untreated acute urinary tract infection."
+   ],
+   [
+    "الإشعاع أعلى عند الأطفال، لذا يلتزم الفريق بمبدأ ALARA ويحمي الغدد التناسلية دون إخفاء المنطقة المطلوبة.",
+    "Radiation matters more in children, so the team follows ALARA and shields the gonads without hiding the required area."
+   ]
+  ],
+  "crit": [
+   [
+    "المثانة كاملة الامتلاء مع جدار أملس، وصورة أثناء التبول للإحليل كله (خاصة الخلفي).",
+    "A fully filled bladder with smooth wall and voiding images of the whole urethra (especially posterior)."
+   ],
+   [
+    "الحالبان والكليتان في الصورة عند وجود ارتداد، مع درجة الارتداد.",
+    "Ureters and kidneys in the image when reflux occurs, with the grade documented."
+   ],
+   [
+    "صورة بعد التبول لتحديد البول المتبقي.",
+    "Post-void image to document residual contrast."
+   ],
+   [
+    "كل صورة بزمن ومرحلة (ملء، تبول، بعد التبول) وبأدنى جرعة.",
+    "Each image identified by phase (filling, voiding, post-void) and taken at the lowest dose."
+   ]
+  ],
+  "err": [
+   [
+    "فلورسكوبي مستمر أثناء الملء بدلاً من الصور المتقطعة وتثبيت آخر صورة.",
+    "Continuous fluoroscopy during filling instead of intermittent images and last-image hold."
+   ],
+   [
+    "إغفال الصور المائلة للإحليل في الذكور أو أثناء التبول.",
+    "Missing oblique urethral images in males or during voiding."
+   ],
+   [
+    "وقاية قوية تغطي مناطق التشخيص (الكليتان والمثانة).",
+    "Shielding that covers diagnostic areas (kidneys and bladder)."
+   ],
+   [
+    "بدء التصوير قبل بداية التبول الفعلي.",
+    "Starting images before voiding has actually begun."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    "^Urinary bladder$",
+    "^Urethra"
+   ],
+   "dur": 4200
+  },
+  "exp": {
+   "kv": [
+    "60–80 kVp (يضبطه ABC)",
+    "60–80 kVp (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي منخفض (1–3 نبضات/ث للأطفال)",
+    "Low-rate pulsed fluoroscopy (1–3 pulses/s for children)"
+   ],
+   "ex": [
+    "زمن الفلورسكوبي أقل ما يمكن (غالباً أقل من دقيقة). الجرعة الفعالة التقريبية 0.1–1 mSv للأطفال وأعلى عند البالغين",
+    "Fluoroscopy time as low as possible (often under a minute). Approximate effective dose 0.1–1 mSv for children, higher for adults"
+   ],
+   "grid": [
+    "بدون شبكة عند الرضّع والأطفال الصغار",
+    "No grid for infants and small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ساعد في وضع القسطرة المعقمة وثبّتها، ثم وضّح للمريض كيف سيتبول على الطاولة.",
+    "Assist with sterile catheterisation and secure the catheter, then explain how the patient will void on the table."
+   ],
+   [
+    "اضبط الحقل على المثانة وابدأ الملء بالجاذبية مع صور متقطعة بتثبيت آخر صورة.",
+    "Set the field on the bladder and start gravity filling with intermittent last-image-hold images."
+   ],
+   [
+    "أزل القسطرة قبل التبول عند الحاجة، ثم ضع المريض بالوضعية المناسبة والتقط صور الإحليل والحالبين.",
+    "Remove the catheter before voiding when needed, then position the patient and take urethral and ureteric images."
+   ],
+   [
+    "التقط صورة بعد التبول وراجع الصور مع الطبيب.",
+    "Take a post-void image and review the images with the radiologist."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.3,
+   0.4,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-hsg",
+  "name": [
+   "تصوير الرحم والبوقين بالصبغة (HSG)",
+   "Hysterosalpingography (HSG)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "من الخلف إلى الأمام والمريضة مستلقية والأنبوب تحت الطاولة، مع صور مائلة 35–45° عند الحاجة",
+   "Posterior to anterior with the patient supine and tube under the table, with 35–45° obliques when needed"
+  ],
+  "female": true,
+  "cr": {
+   "s": "^Sacrum$",
+   "at": "center"
+  },
+  "targets": [
+   "^Urinary bladder$",
+   "^Sacrum$",
+   "^Hip bone$"
+  ],
+  "ind": [
+   "العقم (فحص انفتاح البوقين وتجويف الرحم)، الإجهاض المتكرر، التشوهات الخلقية للرحم (حاجز أو رحم ثنائي القرن)، التصاقات الرحم، بعد عمليات البوقين أو التعقيم، وتقييم الاستسقاء البوقي.",
+   "Infertility (tubal patency and uterine cavity), recurrent miscarriage, congenital uterine anomalies (septate or bicornuate), intrauterine adhesions, post-tubal surgery or sterilisation, and hydrosalpinx assessment."
+  ],
+  "pos": [
+   "تستلقي المريضة على ظهرها على طاولة الفلورسكوبي مع ثني الركبتين وتبعيد الوركين (وضعية الحصى)، وتُوضَع وسادة أسفل الحوض أحياناً. يُدخَل المنظار المهبلي ثم قسطرة HSG عبر عنق الرحم، وتُحقن الصبغة ببطء تحت الفلورسكوبي.",
+   "The patient lies supine on the fluoroscopy table with knees flexed and hips abducted (lithotomy-type position), sometimes with a pad under the pelvis. A speculum is inserted, then an HSG catheter through the cervix, and contrast is injected slowly under fluoroscopy."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة والمضخّم فوق الحوض، والمركز عند منتصف الحوض فوق ارتفاق العانة بحوالي 5 سم (مستوى الرحم). يُحدَّد الحقل على الحوض الصغير ويُوسَّع قليلاً لتتبّع انسكاب الصبغة في الصفاق.",
+   "Tube under the table, image intensifier over the pelvis, centred mid-pelvis about 5 cm above the pubic symphysis (uterine level). Collimate to the small pelvis and widen slightly to follow peritoneal spill."
+  ],
+  "br": [
+   "تنفس هادئ، وتُنصح المريضة بالاسترخاء والتنفس العميق عند الألم. لا حبس نفس مطلوب إلا لحظة التعريض.",
+   "Quiet breathing; advise relaxation and deep breaths if painful. A breath-hold is only needed at the moment of exposure."
+  ],
+  "tips": [
+   "اسأل دائماً عن تاريخ آخر دورة والحمل المحتمل، ووفّر الخصوصية والدعم النفسي. استعمل فلورسكوبي نبضياً منخفضاً، وسجّل زمن الفلورسكوبي والجرعة.",
+   "Always ask about the last menstrual period and possible pregnancy, and provide privacy and support. Use low-rate pulsed fluoroscopy and record fluoroscopy time and dose."
+  ],
+  "inout": [
+   "يدخل الشعاع من الظهر ويمر بالحوض والرحم المملوء بالصبغة، ثم يخرج من جدار البطن السفلي نحو الكاشف.",
+   "The beam enters the back, passes the pelvis and the contrast-filled uterus, and exits the lower abdominal wall towards the detector."
+  ],
+  "prep": [
+   [
+    "يُجرى بين اليوم 6 و12 من الدورة بعد توقف النزف وقبل الإباضة (قاعدة 10 أيام) للتأكد من عدم الحمل.",
+    "Performed between days 6 and 12 of the cycle after bleeding stops and before ovulation (the 10-day rule) to exclude pregnancy."
+   ],
+   [
+    "استبعاد الحمل والتهاب الحوض النشط والنزف الفعّال، والسؤال عن الحساسية.",
+    "Exclude pregnancy, active pelvic infection and active bleeding, and ask about allergies."
+   ],
+   [
+    "مسكّن غير ستيرويدي قبل الفحص بـ30–60 دقيقة بقرار الطبيب، ومضاد حيوي وقائي عند تاريخ التهاب الحوض أو الاستسقاء البوقي.",
+    "A non-steroidal analgesic 30–60 minutes beforehand at the physician's decision, and prophylactic antibiotic if there is a history of pelvic infection or hydrosalpinx."
+   ],
+   [
+    "تفريغ المثانة قبل الفحص، ولا حاجة للصيام.",
+    "Empty the bladder before the study; no fasting is needed."
+   ]
+  ],
+  "contrast": [
+   [
+    "صبغة يودية مائية غير أيونية (مثل iohexol 240–300 mgI/مل) بحجم 5–10 مل وقد يصل 15–20 مل.",
+    "Non-ionic water-soluble iodinated contrast (e.g. iohexol 240–300 mgI/mL), 5–10 mL and up to 15–20 mL."
+   ],
+   [
+    "بديل نادر: صبغة زيتية (ethiodised oil) بقرار الطبيب لأسباب خاصة.",
+    "Rare alternative: oil-based contrast (ethiodised oil) at the physician's decision for specific reasons."
+   ],
+   [
+    "تُحقن ببطء عبر قسطرة HSG ذات بالون أو قنية Leech-Wilkinson مع التأكد من إزالة الهواء من الجهاز.",
+    "Injected slowly through a balloon HSG catheter or Leech-Wilkinson cannula after removing all air from the system."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة أولية للحوض قبل الحقن للتحقق من الإعداد واستبعاد أجسام داخل الرحم.",
+    "Scout pelvic film before injection to check technique and exclude intrauterine devices or foreign bodies."
+   ],
+   [
+    "مرحلة الملء المبكر: صورة لتجويف الرحم قبل ظهور الصبغة في البوقين.",
+    "Early filling: image of the uterine cavity before contrast fills the tubes."
+   ],
+   [
+    "مرحلة الملء الكامل: صورة عند امتلاء البوقين مع ظهور انسكاب الصبغة في الصفاق.",
+    "Full filling: image when both tubes are filled with spill into the peritoneum."
+   ],
+   [
+    "صور مائلة 35–45° لإظهار قاع الرحم والبوقين.",
+    "35–45° oblique images showing the uterine fundus and tubes."
+   ],
+   [
+    "صورة متأخرة بعد الحقن (حسب البروتوكول) للتحقق من الانتشار الصفاقي، وتسجيل الجرعة.",
+    "A delayed image after injection (per protocol) to confirm peritoneal spread, and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "الحمل والالتهاب الحوضي النشط والنزف الفعّال من موانع الفحص.",
+    "Pregnancy, active pelvic infection and active bleeding are contraindications."
+   ],
+   [
+    "ألم أو تقلصات أو ردة فعل مبهمية أثناء الحقن أو بعده.",
+    "Pain, cramping or vasovagal reaction during or after injection."
+   ],
+   [
+    "التهاب الحوض بعد الفحص (حوالي 1–3%)، فتنبَّه المريضة للحمى أو الألم الشديد.",
+    "Pelvic infection after the study (roughly 1–3%), so warn the patient about fever or severe pain."
+   ],
+   [
+    "حساسية الصبغة اليودية واجتياح الأوعية (Intravasation) نادرة.",
+    "Iodinated contrast allergy and intravasation are rare."
+   ]
+  ],
+  "crit": [
+   [
+    "تجويف الرحم كامل الحدود (قاع وجسم وعنق) بدون عيوب امتلاء مزيفة.",
+    "The uterine cavity is fully outlined (fundus, body, cervix) without false filling defects."
+   ],
+   [
+    "البوقان ظاهران من الفوهة حتى النهاية مع انسكاب الصبغة في الصفاق في الجهتين.",
+    "Both tubes are shown from the ostium to the end with spill into the peritoneum on both sides."
+   ],
+   [
+    "صورة مائلة لإظهار القاع والبوقين بدون تراكب القسطرة.",
+    "An oblique image showing the fundus and tubes without catheter overlap."
+   ],
+   [
+    "بأقل جرعة ممكنة، وبلا فقاعات هواء تُحاكي أمراضاً.",
+    "At the lowest possible dose, without air bubbles mimicking disease."
+   ]
+  ],
+  "err": [
+   [
+    "فقاعات هواء في الحقنة تُحاكي عيوب امتلاء.",
+    "Air bubbles in the syringe mimicking filling defects."
+   ],
+   [
+    "حقن سريع أو ضغط عالٍ فيحدث ألم وانتقال وعائي للصبغة.",
+    "Rapid or high-pressure injection causing pain and intravasation."
+   ],
+   [
+    "صور قليلة فتفوّت الانسكاب أو الاستسقاء البوقي.",
+    "Too few images, missing spill or hydrosalpinx."
+   ],
+   [
+    "حقل واسع أو فلورسكوبي طويل يزيد جرعة المبيض.",
+    "A wide field or long fluoroscopy increasing ovarian dose."
+   ]
+  ],
+  "fl": {
+   "none": true
+  },
+  "exp": {
+   "kv": [
+    "70–80 kVp (يضبطه ABC)",
+    "70–80 kVp (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي بأقل معدل ممكن مع تثبيت آخر صورة",
+    "Pulsed fluoroscopy at the lowest rate with last-image hold"
+   ],
+   "ex": [
+    "زمن الفلورسكوبي أقل من دقيقة غالباً. الجرعة الفعالة التقريبية 0.5–3 mSv، وتُراعى جرعة المبيض",
+    "Fluoroscopy time often under a minute. Approximate effective dose 0.5–3 mSv, with attention to ovarian dose"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت أو بدونها حسب حجم المريضة",
+    "Anti-scatter grid or none depending on patient size"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ساعد المريضة على وضعية الحصى، واشرح لها خطوات الإدخال لتقليل التوتر.",
+    "Help the patient into the lithotomy-type position and explain each step to reduce anxiety."
+   ],
+   [
+    "ساعد الطبيب في المنظار المهبلي وقسطرة عنق الرحم، وتأكد من خلو الأنبوب من الهواء.",
+    "Assist the radiologist with the speculum and cervical catheter, and ensure the tubing is free of air."
+   ],
+   [
+    "ابدأ الحقن ببطء وتابع بالفلورسكوبي النبضي، والتقط الصور في مرحلتي الملء المبكر والكامل.",
+    "Begin injecting slowly and follow with pulsed fluoroscopy, taking images in early and full filling."
+   ],
+   [
+    "التقط الصور المائلة والمتأخرة المطلوبة، ثم أزل الأدوات واترك المريضة ترتاح قبل خروجها.",
+    "Take the oblique and delayed images required, then remove the devices and let the patient rest before leaving."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
  }
 ]
