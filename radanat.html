@@ -9,7 +9,7 @@
 <script>try{if(localStorage.getItem('lang')=='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}</script>
 <style>
 .atabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
-.atabs a,.atabs span{padding:8px 18px;border:1px solid var(--line);border-radius:22px;font-size:14px;color:var(--ice)}
+.atabs>a,.atabs>span{text-decoration:none;padding:8px 18px;border:1px solid var(--line);border-radius:22px;font-size:14px;color:var(--ice)}
 .atabs a.on{background:var(--blue);border-color:var(--blue);color:#fff}.atabs span{opacity:.5}.atabs small{font-size:11px;margin-inline-start:6px;color:var(--mute)}
 .sel h4{margin:14px 0 8px;font:600 13px "IBM Plex Sans Arabic",sans-serif;color:var(--mute);letter-spacing:.04em}
 .chips button small{margin-inline-start:6px;opacity:.7;font-size:11px}.chips button.z{opacity:.55}
@@ -36,7 +36,7 @@ html[lang=ar] .vin .txt{direction:rtl}
 <main class="wrap page">
 <a class="back" href="index.html"><span data-l="ar">→ الرئيسية</span><span data-l="en">← Home</span></a>
 <h1><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></h1>
-<div class="atabs"><a href="anatomy.html"><span data-l="ar">الجسم ثلاثي الأبعاد</span><span data-l="en">3D body</span></a><span><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span><small data-l="ar">قريباً</small><small data-l="en">soon</small></span><a class="on" href="radanat.html"><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></a></div>
+<div class="atabs"><a href="anatomy.html"><span data-l="ar">الجسم ثلاثي الأبعاد</span><span data-l="en">3D body</span></a><a href="organ3d.html"><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span></a><a class="on" href="radanat.html"><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></a></div>
 <p class="lead"><span data-l="ar">اختر العضو ثم وسيلة التصوير لتشاهد صوراً حقيقية عليها أسماء البنى بالعربية والإنجليزية واللاتينية.</span><span data-l="en">Pick an organ, then a modality, to see real images labelled in Arabic, English and Latin.</span></p>
 <div class="sel"><h4><span data-l="ar">العضو</span><span data-l="en">ORGAN</span></h4><div class="chips" id="sys"></div><div class="chips" id="org" style="margin-top:8px"></div>
 <h4><span data-l="ar">وسيلة التصوير</span><span data-l="en">MODALITY</span></h4><div class="chips" id="mod"></div></div>

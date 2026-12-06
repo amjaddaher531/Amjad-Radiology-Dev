@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تشريح الأعضاء | Amjad Radiology</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600&family=Cormorant+Garamond:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=5">
+<script>try{if(localStorage.getItem('lang')=='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}</script>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<style>
+.atabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}.atabs>a,.atabs>span{text-decoration:none;padding:8px 18px;border:1px solid var(--line);border-radius:22px;font-size:14px;color:var(--ice)}.atabs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.sel h4{margin:14px 0 8px;font:600 13px "IBM Plex Sans Arabic",sans-serif;color:var(--mute);letter-spacing:.04em}.chips button.z{opacity:.5}
+.ostage{position:relative;height:clamp(380px,62vh,640px);margin-top:14px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,rgba(61,139,255,.2),transparent 68%),rgba(3,10,26,.6);direction:ltr}
+.ostage canvas{display:block;width:100%;height:100%;outline:0}
+#oload,#ono{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;background:rgba(3,10,26,.85);padding:8px 18px;border-radius:20px;font-size:14px;color:var(--ice);display:none;text-align:center;max-width:80%}
+#otip{position:absolute;z-index:4;pointer-events:none;background:rgba(3,10,26,.9);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12px;display:none;white-space:nowrap}
+#olock{display:none;position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:4;background:rgba(61,139,255,.9);color:#fff;border:0;border-radius:22px;padding:8px 20px;font:inherit;font-size:14px}#olock.open{background:rgba(6,18,42,.9);border:1px solid var(--blue)}@media(pointer:coarse){#olock{display:block}}
+.oi{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:800px){.oi{grid-template-columns:1fr}}
+#oinfo .ar{font:600 22px "Noto Kufi Arabic",sans-serif;color:#ffd36b;direction:rtl}#oinfo .en{font:600 20px "Cormorant Garamond",serif;color:var(--ice)}#oinfo .la{font:italic 500 17px "Cormorant Garamond",serif;color:var(--mute)}
+.og{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.og a,.og button{background:var(--blue);border:0;color:#fff;border-radius:22px;padding:8px 18px;font:inherit;font-size:14px;cursor:pointer;display:inline-block}.og .s{background:none;border:1px solid var(--line);color:var(--ice)}
+#ol{max-height:260px;overflow:auto;margin-top:8px}#ol div{padding:6px 4px;cursor:pointer;border-top:1px solid var(--line);font-size:13px}#ol div:hover,#ol div.on{background:rgba(61,139,255,.22)}
+</style>
+</head>
+<body data-page="anatomy">
+<main class="wrap page">
+<a class="back" href="index.html"><span data-l="ar">→ الرئيسية</span><span data-l="en">← Home</span></a>
+<h1><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span></h1>
+<div class="atabs"><a href="anatomy.html"><span data-l="ar">الجسم ثلاثي الأبعاد</span><span data-l="en">3D body</span></a><a class="on" href="organ3d.html"><span data-l="ar">تشريح الأعضاء</span><span data-l="en">Organ anatomy</span></a><a href="radanat.html"><span data-l="ar">التشريح الشعاعي</span><span data-l="en">Radiographic anatomy</span></a></div>
+<div class="sel"><div class="chips" id="sys"></div><div class="chips" id="org" style="margin-top:8px"></div></div>
+<div class="ostage" id="os"><canvas id="oc"></canvas><div id="oload"></div><div id="ono"></div><div id="otip"></div><button id="olock" type="button"></button></div>
+<div class="oi"><div class="box" id="oinfo"><div id="oh"></div><div class="og" id="og"></div></div><div class="box"><input id="oq" type="search" autocomplete="off" placeholder="Search / بحث"><div id="ol"></div></div></div>
+<p class="note"><span data-l="ar">اسحب للتدوير، قرّص للتكبير، واضغط على أي بنية لتعرف اسمها. للأغراض التعليمية فقط، والأسماء العربية مسودة قيد المراجعة.</span><span data-l="en">Drag to rotate, pinch to zoom, tap any structure for its name. Educational use only; Arabic names are a draft under review.</span></p>
+<p class="note"><span data-l="ar">النموذج ثلاثي الأبعاد: <a href="https://github.com/Z-Anatomy" target="_blank" rel="noopener">Z-Anatomy</a> (مبني على BodyParts3D)، بترخيص <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</span><span data-l="en">3D model: <a href="https://github.com/Z-Anatomy" target="_blank" rel="noopener">Z-Anatomy</a> (based on BodyParts3D), <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</span></p>
+</main>
+<script src="common.js?v=6"></script>
+<script type="module" src="organ3d.js?v=1"></script>
+</body>
+</html>

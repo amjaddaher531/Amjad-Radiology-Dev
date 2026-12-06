@@ -1,0 +1,335 @@
+{
+"version": 1,
+"organs": {
+"lungs": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "lobe of (left|right) lung|bronchus|^Pleura"
+},
+"n": 34
+},
+"airway": {
+"layers": [
+"viscera",
+"skeleton"
+],
+"rx": {
+"viscera": "^Trachea|Epiglottis|Laryngopharynx|main bronchus",
+"skeleton": "thyroid cartilage|cricoid|arytenoid|tracheal cartilage|corniculate|cuneiform"
+},
+"n": 17
+},
+"heart": {
+"layers": [
+"vessels"
+],
+"rx": {
+"vessels": "ventric|atri(um|oventricular)|leaflet|papillary|coronary|cardiac vein|interventricular|Circumflex artery of heart|Ascending aorta|Aortic arch|pulmonary (trunk|artery)|Bifurcation of pulmonary|pulmonary vein|^Superior vena cava|vena cava \\(thoracic"
+},
+"n": 40
+},
+"aorta": {
+"layers": [
+"vessels"
+],
+"rx": {
+"vessels": "aort(a|ic arch)|Brachiocephalic trunk|Celiac|Superior mesenteric artery|Inferior mesenteric artery|Renal artery|Common iliac artery"
+},
+"n": 17
+},
+"neck-vessels": {
+"layers": [
+"vessels"
+],
+"rx": {
+"vessels": "carotid|Vertebral artery|Basilar|jugular|Subclavian|Circle of Willis|cerebral artery"
+},
+"n": 40
+},
+"peripheral-vessels": {
+"layers": [
+"vessels"
+],
+"rx": {
+"vessels": "(Femoral|Popliteal|Anterior tibial|Posterior tibial|Fibular|Great saphenous|External iliac|Internal iliac) (artery|vein)|Dorsalis pedis|Deep artery of thigh"
+},
+"n": 54
+},
+"salivary": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "parotid|submandibular|sublingual"
+},
+"n": 12
+},
+"esophagus": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "^Oesophagus"
+},
+"n": 1
+},
+"stomach": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "^Stomach|Mucosa of stomach"
+},
+"n": 2
+},
+"small-bowel": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "^Duodenum|^Jejunum"
+},
+"n": 2
+},
+"colon": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "colon$|Vermiform|Meso-appendix"
+},
+"n": 7
+},
+"liver": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "segment of liver"
+},
+"n": 8
+},
+"biliary": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "Gallbladder|^Bile duct"
+},
+"n": 2
+},
+"pancreas": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "^Pancreas|Pancreatic duct"
+},
+"n": 3
+},
+"kidneys": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "^Kidney|Renal pelvis"
+},
+"n": 4
+},
+"ureters": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "^Ureter"
+},
+"n": 2
+},
+"bladder": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "Urinary bladder|^Urethra"
+},
+"n": 2
+},
+"male-genital": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "penis|Prostate|Seminal|Testis|Epididymis|Ductus deferens|Ejaculatory"
+},
+"n": 14
+},
+"brain": {
+"layers": [
+"nerves",
+"viscera"
+],
+"rx": {
+"nerves": "gyrus|nucleus|Corpus callosum|Hippocampus|Hypothalamus|Midbrain|^Pons|Medulla oblongata|Insula|ventricle|Putamen|Thalamus|cerebell|Pyramid of medulla|Lingula",
+"viscera": "hypophysis|Pineal"
+},
+"n": 124
+},
+"spinal-cord": {
+"layers": [
+"nerves"
+],
+"rx": {
+"nerves": "Spinal cord|Conus medullaris|Filum terminale|Cauda equina"
+},
+"n": 4
+},
+"eye": {
+"layers": [
+"nerves"
+],
+"rx": {
+"nerves": "eyeball|Cornea|^Iris|^Lens|^Retina|Sclera|Vitreous|Optic (nerve|chiasm|tract)"
+},
+"n": 26
+},
+"ear": {
+"layers": [
+"nerves"
+],
+"rx": {
+"nerves": "Cochlea$|Incus|Malleus|Stapes|Tympanic membrane|^Vestibule|Semicircular|Vestibulocochlear|Cochlear nerve|Vestibular nerve"
+},
+"n": 12
+},
+"sinuses": {
+"layers": [
+"skeleton",
+"viscera"
+],
+"rx": {
+"skeleton": "^Sinus of",
+"viscera": "Mucosa of nasal cavity"
+},
+"n": 3
+},
+"thyroid": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "Thyroid gland|parathyroid"
+},
+"n": 5
+},
+"adrenal": {
+"layers": [
+"viscera"
+],
+"rx": {
+"viscera": "Suprarenal"
+},
+"n": 2
+},
+"spleen-lymph": {
+"layers": [
+"lymph"
+],
+"rx": {
+"lymph": "^Spleen$|thymus"
+},
+"n": 3
+},
+"skull-face": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Mandible$|^Maxilla$|Frontal bone|Occipital bone|Parietal bone"
+},
+"n": 8
+},
+"tmj": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Mandible$"
+},
+"n": 1
+},
+"spine": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "Vertebra|^Sacrum$|^Coccyx$"
+},
+"n": 24
+},
+"ribs-sternum": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "sternum$"
+},
+"n": 2
+},
+"shoulder": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Clavicle$|^Scapula$|^Humerus$"
+},
+"n": 6
+},
+"elbow": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Radius$|^Ulna$"
+},
+"n": 4
+},
+"wrist-hand": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "bone$|phalanx of .* of hand"
+},
+"n": 103
+},
+"hip-pelvis": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Hip bone$|^Femur$"
+},
+"n": 4
+},
+"knee": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Patella$|^Tibia$|^Fibula$"
+},
+"n": 6
+},
+"ankle-foot": {
+"layers": [
+"skeleton"
+],
+"rx": {
+"skeleton": "^Calcaneus$|^Talus$"
+},
+"n": 4
+}
+}
+}
