@@ -1,0 +1,89 @@
+{
+ "name": [
+  "…ar…",
+  "…en…"
+ ],
+ "ind": [
+  "…ar…",
+  "…en…"
+ ],
+ "pos": [
+  "…ar…",
+  "…en…"
+ ],
+ "crt": [
+  "…ar…",
+  "…en…"
+ ],
+ "br": [
+  "…ar…",
+  "…en…"
+ ],
+ "tips": [
+  "…ar…",
+  "…en…"
+ ],
+ "inout": [
+  "…ar…",
+  "…en…"
+ ],
+ "id": "fl-xxx",
+ "cr": "^Oesophagus$",
+ "pose": "erect",
+ "beam": "PA",
+ "rot": 0,
+ "layers": [
+  "skeleton",
+  "viscera"
+ ],
+ "targets": [
+  "^Oesophagus$"
+ ],
+ "fl": {
+  "seq": [
+   "^Oesophagus$"
+  ]
+ },
+ "crit": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ],
+ "err": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ],
+ "steps": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ],
+ "prep": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ],
+ "contrast": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ],
+ "phases": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ],
+ "risks": [
+  [
+   "…ar…",
+   "…en…"
+  ]
+ ]
+}

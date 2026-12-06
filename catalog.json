@@ -9253,6 +9253,19 @@
         {
          "p": 1,
          "name": [
+          "بلع الباريوم (تصوير المريء)",
+          "Barium swallow (oesophagram)"
+         ],
+         "id": "org-esophagus-fl-barium-swallow",
+         "ex": "fl-barium-swallow",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "الإيكو عبر المريء (TEE)",
           "Transoesophageal echo (TEE)"
          ],
@@ -15208,46 +15221,269 @@
     "التنظير الشعاعي",
     "Fluoroscopy"
    ],
-   "kids": [],
-   "coming": true,
+   "kids": [
+    {
+     "name": [
+      "الجهاز الهضمي",
+      "Gastrointestinal"
+     ],
+     "id": "fl-gi",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "بلع الباريوم (المريء)",
+        "Barium swallow (oesophagram)"
+       ],
+       "id": "fl-barium-swallow",
+       "ex": "fl-barium-swallow"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير البلع الديناميكي (VFSS)",
+        "Videofluoroscopic swallow (VFSS)"
+       ],
+       "id": "gi-vfss",
+       "ex": "gi-vfss"
+      },
+      {
+       "p": 1,
+       "name": [
+        "وجبة الباريوم (المعدة والإثني عشر)",
+        "Upper GI series (barium meal)"
+       ],
+       "id": "fl-barium-meal"
+      },
+      {
+       "p": 1,
+       "name": [
+        "متابعة الأمعاء الدقيقة",
+        "Small bowel follow-through"
+       ],
+       "id": "fl-sbft"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير الأمعاء الدقيقة بالأنبوب",
+        "Enteroclysis (small bowel enema)"
+       ],
+       "id": "fl-enteroclysis"
+      },
+      {
+       "p": 1,
+       "name": [
+        "حقنة الباريوم الشرجية",
+        "Barium enema"
+       ],
+       "id": "fl-barium-enema"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير التبرز",
+        "Defecography"
+       ],
+       "id": "fl-defecography"
+      }
+     ]
+    },
+    {
+     "name": [
+      "البولي والتناسلي",
+      "Urinary and genital"
+     ],
+     "id": "fl-gu",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "تصوير المسالك البولية بالصبغة (IVU)",
+        "Intravenous urography (IVU)"
+       ],
+       "id": "fl-ivu"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير المثانة أثناء التبول (MCUG)",
+        "Micturating cystourethrogram (MCUG)"
+       ],
+       "id": "fl-mcug"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير الإحليل الراجع",
+        "Retrograde urethrogram"
+       ],
+       "id": "fl-rug"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير الحويضة الراجع",
+        "Retrograde pyelography"
+       ],
+       "id": "fl-rpg"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير الرحم والبوقين بالصبغة (HSG)",
+        "Hysterosalpingography (HSG)"
+       ],
+       "id": "fl-hsg"
+      }
+     ]
+    },
+    {
+     "name": [
+      "الكبد والمرارة والبنكرياس",
+      "Hepatobiliary and pancreas"
+     ],
+     "id": "fl-hb",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "تصوير القنوات الصفراوية والبنكرياسية بالمنظار (ERCP)",
+        "ERCP"
+       ],
+       "id": "fl-ercp"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير القناة الصفراوية عبر أنبوب T",
+        "T-tube cholangiogram"
+       ],
+       "id": "fl-ttube"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير القنوات الصفراوية عبر الجلد (PTC)",
+        "Percutaneous transhepatic cholangiography (PTC)"
+       ],
+       "id": "fl-ptc"
+      }
+     ]
+    },
+    {
+     "name": [
+      "القلب والأوعية",
+      "Cardiovascular"
+     ],
+     "id": "fl-cv",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "قسطرة القلب وتصوير الشرايين التاجية",
+        "Cardiac catheterisation and coronary angiography"
+       ],
+       "id": "fl-coronary"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير شرايين الأطراف",
+        "Peripheral angiography"
+       ],
+       "id": "fl-peripheral"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير الأوردة بالصبغة",
+        "Venography"
+       ],
+       "id": "fl-venography"
+      },
+      {
+       "p": 1,
+       "name": [
+        "توجيه القثاطر والخطوط المركزية",
+        "Central line and catheter guidance"
+       ],
+       "id": "fl-lines"
+      }
+     ]
+    },
+    {
+     "name": [
+      "العمود الفقري والمفاصل",
+      "Spine and joints"
+     ],
+     "id": "fl-sj",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "تصوير النخاع الشوكي (Myelography)",
+        "Myelography"
+       ],
+       "id": "fl-myelo"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير المفاصل بالصبغة",
+        "Arthrography"
+       ],
+       "id": "fl-arthro"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير القرص بالصبغة",
+        "Discography"
+       ],
+       "id": "fl-disco"
+      }
+     ]
+    },
+    {
+     "name": [
+      "فحوص أخرى",
+      "Other studies"
+     ],
+     "id": "fl-ot",
+     "kids": [
+      {
+       "p": 1,
+       "name": [
+        "تصوير الغدد اللعابية",
+        "Sialography"
+       ],
+       "id": "fl-sialo"
+      },
+      {
+       "p": 1,
+       "name": [
+        "تصوير النواسير والجيوب",
+        "Fistulogram and sinogram"
+       ],
+       "id": "fl-fistula"
+      },
+      {
+       "p": 1,
+       "name": [
+        "أساسيات التنظير الجراحي (C-arm)",
+        "C-arm fluoroscopy basics"
+       ],
+       "id": "sp-c-arm",
+       "ex": "sp-c-arm"
+      }
+     ]
+    }
+   ],
    "id": "fluoroscopy",
-   "plan": [
-    [
-     "بلع الباريوم",
-     "Barium swallow"
-    ],
-    [
-     "وجبة الباريوم",
-     "Barium meal"
-    ],
-    [
-     "حقنة الباريوم",
-     "Barium enema"
-    ],
-    [
-     "تصوير المسالك البولية (IVU)",
-     "IVU"
-    ],
-    [
-     "تصوير المثانة (MCUG)",
-     "MCUG"
-    ],
-    [
-     "ERCP",
-     "ERCP"
-    ],
-    [
-     "تصوير الرحم بالصبغة (HSG)",
-     "HSG"
-    ],
-    [
-     "قثطرة القلب وتصوير الأوعية",
-     "Cardiac catheterisation and angiography"
-    ],
-    [
-     "تصوير النخاع",
-     "Myelography"
-    ]
+   "d": [
+    "فحوص الأشعة الحيّة (فلورسكوبي): الجهاز الهضمي والبولي والتناسلي والصفراوي والأوعية والمفاصل، مع مسار الصبغة المتحرك في المحاكاة.",
+    "Live X-ray (fluoroscopy): GI, urinary and genital, biliary, vascular and joint studies, with a moving contrast path in the 3D simulation."
    ]
   },
   {

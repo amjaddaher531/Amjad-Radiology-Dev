@@ -63766,5 +63766,264 @@
     "Analyse the ROI, check excluded vertebrae or regions, repeat the scan if positioning was wrong, then save the images."
    ]
   ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "erect",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.3,
+   0.4,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "viscera"
+  ],
+  "limb": false,
+  "id": "fl-barium-swallow",
+  "name": [
+   "بلع الباريوم (تصوير المريء)",
+   "Barium swallow (oesophagram)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "rot": -40,
+  "bt": [
+   "وضعية مائلة أمامية يمنى RAO بزاوية 35–45° (من الخلف اليسار إلى الأمام اليمين)",
+   "Right anterior oblique (RAO) 35–45° (posterior-left to anterior-right)"
+  ],
+  "cr": {
+   "s": "^Oesophagus$",
+   "at": "center"
+  },
+  "targets": [
+   "^Oesophagus$",
+   "^Stomach"
+  ],
+  "ind": [
+   "عسر البلع وألم البلع، الاشتباه بتضيق أو ورم في المريء، الفتق الحجابي والارتجاع المعدي المريئي، تعذّر الارتخاء (Achalasia)، رتوج المريء (مثل Zenker)، اضطراب حركة المريء، الضغط الخارجي على المريء، وتقييم ما بعد الجراحة.",
+   "Dysphagia and odynophagia, suspected stricture or tumour, hiatus hernia and reflux, achalasia, oesophageal diverticula (e.g. Zenker), motility disorders, extrinsic compression and post-operative assessment."
+  ],
+  "pos": [
+   "يبدأ المريض واقفاً (أو شبه واقف) على طاولة الفلورسكوبي المائلة قائمة 90° وظهره نحو الأنبوب، ثم يُدار بوضعية مائلة أمامية يمنى RAO بزاوية 35–45° ليظهر المريء بعيداً عن العمود الفقري والقلب. يمسك كوب الباريوم بيده اليسرى ويضع الذراعين بعيداً عن الحقل. تُجرى لاحقاً أوضاع أخرى: AP وجانبية وبطن مائلة RAO على الطاولة الأفقية.",
+   "The patient starts erect or semi-erect on the tilting fluoroscopy table at 90°, back towards the tube, then is turned into a right anterior oblique (RAO) of 35–45° so the oesophagus projects clear of the spine and heart. The patient holds the barium cup in the left hand with arms out of the field. Other views follow: AP, lateral and prone RAO on the horizontal table."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة خلف المريض ومضخّم الصورة أو الكاشف المسطّح أمامه قريباً من جسمه. يُوجَّه الشعاع في وضع RAO من الخلف اليسار إلى الأمام اليمين، ويتركّز على المريء من الحلق (مستوى C5) حتى المعدة. يُحدَّد الحقل بالمحدِّد ويُتبَع عمود الباريوم أثناء البلع.",
+   "Tube under the table behind the patient, image intensifier or flat-panel detector in front, close to the body. In RAO the beam runs from posterior-left to anterior-right, centred on the oesophagus from the pharynx (about C5) down to the stomach. Collimate tightly and follow the barium column during the swallow."
+  ],
+  "br": [
+   "تنفس هادئ، ثم حبس النفس قصيراً عند التقاط صورة المريء الممتلئ. في اختبار ماء الارتجاع يُطلب الاستلقاء مع مناورة Valsalva أو شرب الماء بالقشة.",
+   "Quiet breathing, then a short breath-hold for the spot film of the distended oesophagus. For reflux testing: supine with a Valsalva manoeuvre or the water-siphon test."
+  ],
+  "tips": [
+   "استخدم الفلورسكوبي النبضي بأقل معدل نبضات ممكن، وثبّت آخر صورة (LIH) بدل الاستمرار بالتشعيع، وقرّب المضخّم من المريض. اسأل دائماً عن الاختناق أو صعوبة البلع، وجهّز الشفط للحالات المعرّضة للاستنشاق.",
+   "Use pulsed fluoroscopy at the lowest pulse rate, hold the last image (LIH) instead of continuing to irradiate, and keep the detector close to the patient. Ask about choking and have suction ready for patients at risk of aspiration."
+  ],
+  "inout": [
+   "يدخل الشعاع الظهر من الجهة اليسرى الخلفية، ويمر بالعمود الفقري المنخفض الكثافة (الصدري) ثم المريء المملوء بالباريوم، ويخرج من الصدر الأيمن الأمامي نحو الكاشف.",
+   "The beam enters the left posterior chest, passes the thoracic spine and the barium-filled oesophagus, and exits the right anterior chest towards the detector."
+  ],
+  "prep": [
+   [
+    "صيام 4–6 ساعات قبل الفحص (لا طعام ولا شراب).",
+    "Fast for 4–6 hours before the study (no food or drink)."
+   ],
+   [
+    "إيقاف التدخين والعلكة في صباح الفحص عند طلب القسم.",
+    "No smoking or chewing gum on the morning of the study if the department requests it."
+   ],
+   [
+    "إزالة القلادات والأزرار المعدنية في منطقة الصدر والرقبة.",
+    "Remove necklaces and metal buttons over the neck and chest."
+   ],
+   [
+    "سؤال عن الاستنشاق أو الاشتباه بثقب أو تسرّب، لأنه يغيّر نوع الصبغة.",
+    "Ask about aspiration or a suspected perforation or leak, because it changes the contrast agent."
+   ]
+  ],
+  "contrast": [
+   [
+    "معلّق كبريتات الباريوم عالي الكثافة (حوالي 100–150 مل) للفحص القياسي.",
+    "High-density barium sulphate suspension (about 100–150 mL) for the standard study."
+   ],
+   [
+    "حبيبات مولّدة للغاز أو مسحوق فوّار مع كمية قليلة من الماء للفحص بالتباين المزدوج.",
+    "Effervescent gas granules or powder with a little water for the double-contrast study."
+   ],
+   [
+    "قرص باريوم قطره 13 ملم أو مادة باريوم سميكة لإظهار التضيّقات الخفيفة والحلقات.",
+    "A 13 mm barium tablet or thick barium to demonstrate subtle strictures and rings."
+   ],
+   [
+    "صبغة مائية غير أيونية (مثل iohexol) بدل الباريوم عند الاشتباه بثقب أو تسرّب أو خطر استنشاق.",
+    "Non-ionic water-soluble contrast (e.g. iohexol) instead of barium when a perforation, leak or aspiration risk is suspected."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة فلورسكوبي أولية للصدر والرقبة بلا تباين للتحقق من الحقل والكشف عن أجسام أو ظلال.",
+    "Initial scout fluoroscopy of the neck and chest without contrast to check the field and look for foreign bodies or shadows."
+   ],
+   [
+    "بلع الباريوم بجرعات متتالية في وضع RAO مع تتبّع عمود الباريوم، وصور للمريء الممتلئ والمتمدد.",
+    "Sequential barium swallows in RAO with tracking of the column, with images of the filled and distended oesophagus."
+   ],
+   [
+    "صور AP وجانبية للمريء السفلي والوصل المعدي المريئي والفتق إن وجد.",
+    "AP and lateral images of the lower oesophagus, GOJ and any hernia."
+   ],
+   [
+    "وضعية بطن مائلة RAO مع شرب مستمر لتمدد المريء وإظهار الحلقات والتضيقات.",
+    "Prone RAO with continuous drinking to distend the oesophagus and show rings and strictures."
+   ],
+   [
+    "قرص الباريوم أو الباريوم السميك عند الحاجة، واختبار الارتجاع (Valsalva أو القشة) مستلقياً.",
+    "Barium tablet or thick barium when needed, and a reflux test (Valsalva or water siphon) lying down."
+   ],
+   [
+    "صور الحركة بالتسجيل الفيديوي لمراحل البلع عند اضطراب الحركة، ثم صورة نهائية وتسجيل الجرعة.",
+    "Cine recording of the swallow for motility disorders, then a final image and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "الاشتباه بثقب أو تسرّب: لا باريوم، وتُستخدم صبغة مائية غير أيونية.",
+    "Suspected perforation or leak: no barium, use non-ionic water-soluble contrast."
+   ],
+   [
+    "خطر الاستنشاق أو اضطراب البلع الشديد: يُجرى تحت إشراف طبيب مع جاهزية الشفط.",
+    "Aspiration risk or severe dysphagia: perform under physician supervision with suction ready."
+   ],
+   [
+    "الحمل: يُؤجَّل الفحص إلا عند الضرورة بقرار الطبيب.",
+    "Pregnancy: defer unless clinically necessary, by physician decision."
+   ],
+   [
+    "بعد الفحص: الإمساك واحتباس الباريوم، فينصح بشرب السوائل الكثيرة، وأن اللون الأبيض للبراز طبيعي.",
+    "After the study: constipation and barium retention, so advise plenty of fluids; pale or white stool is expected."
+   ]
+  ],
+  "crit": [
+   [
+    "المريء كله ظاهر من البلعوم السفلي حتى المعدة، ممتلئاً بالباريوم ومتمدداً.",
+    "The whole oesophagus is shown from the lower pharynx to the stomach, filled and distended with barium."
+   ],
+   [
+    "المريء بعيد عن ظل العمود الفقري والقلب (زاوية RAO صحيحة).",
+    "The oesophagus lies clear of the spine and heart shadow (correct RAO angle)."
+   ],
+   [
+    "الوصل المعدي المريئي والمعدة العلوية ظاهران، ويحدَّد الفتق الحجابي إن وجد.",
+    "The gastro-oesophageal junction and upper stomach are shown, with any hiatus hernia defined."
+   ],
+   [
+    "كثافة وتباين جيدان بلا حركة، مع تسجيل صور التمدد والتلبّد المخاطي.",
+    "Good density and contrast without motion, with images of both distension and mucosal coating."
+   ]
+  ],
+  "err": [
+   [
+    "بدء الصور قبل وصول عمود الباريوم أو بعد مروره، فتضيع مرحلة التمدد.",
+    "Taking images before the column arrives or after it has passed, missing the distended phase."
+   ],
+   [
+    "زاوية RAO غير كافية فيتراكب المريء مع العمود الفقري.",
+    "Insufficient RAO angle so the oesophagus overlaps the spine."
+   ],
+   [
+    "حقل واسع أو فلورسكوبي طويل بلا لزوم يرفع الجرعة.",
+    "A wide field or unnecessarily long fluoroscopy raises the dose."
+   ],
+   [
+    "نسيان علامة R/L أو إهمال تسجيل الجرعة وزمن الفلورسكوبي.",
+    "Forgetting the R/L marker or not recording dose and fluoroscopy time."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    "^Oesophagus$"
+   ],
+   "dur": 5200
+  },
+  "exp": {
+   "kv": [
+    "90–110 kVp للباريوم (يضبطه ABC)",
+    "90–110 kVp for barium (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي 1–5 mA، ومعدل 3–15 نبضة/ث (أقل ما يمكن)",
+    "Pulsed fluoroscopy 1–5 mA, 3–15 pulses/s (as low as possible)"
+   ],
+   "ex": [
+    "زمن الفلورسكوبي عادة 1–3 دقائق مع 6–10 صور موثّقة. الجرعة الفعالة التقريبية 1–3 mSv وتختلف حسب الجهاز والأسلوب",
+    "Fluoroscopy time usually 1–3 minutes with 6–10 recorded images. Approximate effective dose 1–3 mSv, varying with equipment and technique"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت للبالغين، وتُزال عند الأطفال الصغار",
+    "Anti-scatter grid for adults, removed for small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ضع المريض واقفاً على الطاولة المائلة مع مسند القدم، وتأكد من تثبيته وأمانه، ثم ضع العلامة R/L.",
+    "Stand the patient on the tilting table with the footboard, make sure they are secure, and place the R/L marker."
+   ],
+   [
+    "أدِر المريض إلى RAO بزاوية 35–45° وحدّد الحقل من الحلق إلى المعدة العلوية.",
+    "Turn the patient into RAO 35–45° and collimate from the pharynx to the upper stomach."
+   ],
+   [
+    "اطلب من المريض بلع الباريوم على جرعات، وتابع العمود بالفلورسكوبي النبضي وسجّل الصور في وقت التمدد.",
+    "Ask the patient to swallow barium in gulps; follow the column with pulsed fluoroscopy and record images at maximum distension."
+   ],
+   [
+    "أدِر المريض للوضعيات الأخرى (AP وجانبية وبطن RAO) وكرّر البلع، ثم أنزل الطاولة إلى الأفقي للارتجاع.",
+    "Move through the other views (AP, lateral, prone RAO) with repeated swallows, then lower the table to horizontal for reflux."
+   ],
+   [
+    "راجع الصور مع الأخصائي قبل خروج المريض، وأعد التصوير فقط عند الضرورة.",
+    "Review the images with the radiologist before the patient leaves and repeat only when necessary."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
  }
 ]

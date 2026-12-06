@@ -103,8 +103,8 @@ if __name__=='__main__':
 # ---- يبني عقدة «الأعضاء» في catalog.json من السجل والوسوم، ويضيف بلاطة «التنظير الشعاعي» (هيكل فقط)
 MODN = {'xray': ['أشعة سينية', 'X-ray'], 'ct': ['تصوير طبقي', 'CT'], 'mri': ['رنين مغناطيسي', 'MRI'],
         'us': ['إيكو وسونار', 'Ultrasound'], 'dxa': ['كثافة عظمية', 'DEXA'], 'mammo': ['ماموغرافي', 'Mammography'],
-        'dental': ['أسنان', 'Dental']}
-ORDER = ['xray', 'mammo', 'ct', 'mri', 'us', 'dxa', 'dental']
+        'dental': ['أسنان', 'Dental'], 'fluoro': ['تنظير شعاعي', 'Fluoroscopy']}
+ORDER = ['xray', 'fluoro', 'mammo', 'ct', 'mri', 'us', 'dxa', 'dental']
 
 def build_catalog():
     ex = {e['id']: e for e in json.load(open(os.path.join(D, 'exams.json')))}
