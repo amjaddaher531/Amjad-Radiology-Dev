@@ -66281,5 +66281,796 @@
     "Clean the table and dispose of contrast and consumables per local rules."
    ]
   ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.3,
+   0.4,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "vessels"
+  ],
+  "limb": false,
+  "id": "fl-peripheral",
+  "name": [
+   "تصوير شرايين الأطراف السفلية (DSA)",
+   "Lower limb peripheral angiography (DSA)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "الأنبوب تحت الطاولة والكاشف فوق الساقين مع تتبّع الصبغة بتحريك الطاولة (Bolus chase)",
+   "Tube under the table and detector over the legs, following the contrast by moving the table (bolus chase)"
+  ],
+  "cr": {
+   "s": "^Femoral artery",
+   "at": "center"
+  },
+  "targets": [
+   "^Abdominal aorta",
+   "^Common iliac artery",
+   "^External iliac artery",
+   "^Femoral artery",
+   "^Popliteal artery",
+   "^Anterior tibial artery",
+   "^Posterior tibial artery"
+  ],
+  "ind": [
+   "داء الشرايين المحيطية (العرج المتقطع، نقص التروية الحرج)، نقص التروية الحاد، الرضوض الوعائية، التمدد الشرياني، وتخطيط العلاج بالبالون أو الدعامة. يُسبق عادة بالتصوير المقطعي أو الرنين للأوعية.",
+   "Peripheral arterial disease (claudication, critical limb ischaemia), acute limb ischaemia, vascular trauma, aneurysm and planning of balloon or stent treatment. Usually preceded by CT or MR angiography."
+  ],
+  "pos": [
+   "يستلقي المريض على ظهره والساقان مستقيمتان ومثبَّتتان بشريط أو دعامات لمنع الحركة، والقدمان متجهتان للأعلى (دوران داخلي قليل). الوصول من الشريان الفخذي المشترك (الجهة المقابلة بالعبور أو نفس الجهة) أو الكعبري أو المأبضي. يُتتبَّع الصبغة بتحريك الطاولة من الأبهر حتى القدمين.",
+   "The patient lies supine with the legs straight and secured with tape or supports to prevent motion, feet pointing up (slight internal rotation). Access is the common femoral artery (contralateral crossover or ipsilateral), radial or popliteal. The contrast is followed by stepping the table from the aorta to the feet."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة والمضخّم فوق الجزء المُصوَّر (حوض، فخذ، ساق، قدم) بالتتابع. المركز في منتصف الحقل ويُحدَّد المحدِّد على الشريان المقصود، وتُتخذ AP للجميع مع إمالة 30–45° للحوض ولشريان الفخذ العميق، وجانبية للقدم.",
+   "Tube under the table and image intensifier over each segment (pelvis, thigh, calf, foot) in turn. Centre in the middle of the field and collimate on the vessel of interest, taking AP for all with 30–45° obliques for the pelvis and deep femoral artery, and a lateral for the foot."
+  ],
+  "br": [
+   "حبس النفس أثناء تصوير الحوض فقط. بعد ذلك يتنفس المريض بهدوء ويُثبَّت للحد من حركة الساقين لأن طرح الصورة يتأثر بأي حركة.",
+   "Breath-hold only for the pelvis. After that the patient breathes quietly and is immobilised, because subtraction is spoiled by any motion."
+  ],
+  "tips": [
+   "اشرح للمريض أن الدفء عند الحقن طبيعي، وثبّت الساقين بالشريط، وحدّد النبض بعلامات قبل الفحص. استعمل DSA بأقل عدد إطارات ممكن، وقلّل الحقل لحماية الأعضاء التناسلية.",
+   "Tell the patient the warm sensation on injection is normal, tape the legs securely and mark the pulses beforehand. Use DSA with the fewest frames necessary and tight collimation to protect the gonads."
+  ],
+  "inout": [
+   "يدخل الشعاع من خلف الساقين ويمر بالعظم والأوعية المملوءة بالصبغة، ثم يخرج من الأمام نحو الكاشف.",
+   "The beam enters behind the legs, passes bone and the contrast-filled vessels, and exits the front towards the detector."
+  ],
+  "prep": [
+   [
+    "صيام 4–6 ساعات (يسمح بالماء حسب سياسة المركز)، وتركيب قنية وريدية.",
+    "Fast 4–6 hours (water allowed per local policy) and place an IV cannula."
+   ],
+   [
+    "فحص الكرياتينين أو eGFR والتخثر، وإيقاف الميتفورمين ومضادات التخثر حسب البروتوكول.",
+    "Check creatinine or eGFR and coagulation, and hold metformin and anticoagulants per protocol."
+   ],
+   [
+    "تسجيل النبضات المحيطية ومؤشر الكاحل-العضد (ABI)، والسؤال عن الحساسية للصبغة والحمل.",
+    "Document peripheral pulses and the ankle-brachial index (ABI), and ask about contrast allergy and pregnancy."
+   ],
+   [
+    "الموافقة المستنيرة، وتعقيم الموقع (الأربية غالباً) وتوصيل مراقبة المريض.",
+    "Informed consent, sterile preparation of the access site (usually the groin) and patient monitoring."
+   ]
+  ],
+  "contrast": [
+   [
+    "صبغة يودية غير أيونية بتركيز 300–350 mgI/مل، غالباً مخفَّفة بالمحلول الملحي في الأطراف.",
+    "Non-ionic iodinated contrast, 300–350 mgI/mL, often diluted with saline in the limbs."
+   ],
+   [
+    "حقن بمضخة: حوالي 10–20 مل للأبهر والحوض و6–10 مل للفخذ والساق (يُعدَّل حسب الوزن والكلى).",
+    "Power injection: about 10–20 mL for the aorta and pelvis and 6–10 mL for thigh and calf (adjusted for weight and kidneys)."
+   ],
+   [
+    "ثاني أكسيد الكربون CO₂ بديلاً عند ضعف الكلى أو حساسية الصبغة (لا يُستعمل فوق الحجاب).",
+    "CO₂ is an alternative in renal failure or contrast allergy (not used above the diaphragm)."
+   ],
+   [
+    "هيبارين 3000–5000 وحدة في التدخل، ونتروغليسرين 100–200 ميكروغرام لتوسيع الأوعية الطرفية.",
+    "Heparin 3,000–5,000 units for intervention and nitroglycerin 100–200 µg to dilate distal vessels."
+   ]
+  ],
+  "phases": [
+   [
+    "صور أولية AP للحوض والفخذ للتحقق من الحقل وتحديد العلامات العظمية.",
+    "Scout AP images of the pelvis and thigh to check the field and bony landmarks."
+   ],
+   [
+    "تصوير الأبهر البطني والشرايين الحرقفية (AP وPA ومائلة 30–45°).",
+    "Abdominal aorta and iliac arteries (AP and 30–45° obliques)."
+   ],
+   [
+    "تصوير تتبّعي (Bolus chase) للفخذين والمأبض بتحريك الطاولة.",
+    "Bolus chase imaging of the thighs and popliteal region by stepping the table."
+   ],
+   [
+    "تصوير الساقين والقدمين بإطارات أقل مع نتروغليسرين، وجانبية للقدم عند الحاجة.",
+    "Calf and foot imaging at lower frame rates with nitroglycerin and a lateral foot if needed."
+   ],
+   [
+    "إجراء علاجي إن لزم (بالون أو دعامة) ثم صورة نهائية وإغلاق موقع الوصول وتسجيل الجرعة.",
+    "Therapeutic procedure if needed (balloon or stent), then a final image, closure of the access site and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "ورم دموي أو تمدد كاذب أو نزف في موقع الوخز، وتسليخ أو انصمام شرياني.",
+    "Haematoma, pseudoaneurysm or bleeding at the puncture site, and arterial dissection or embolism."
+   ],
+   [
+    "اعتلال الكلى بالصبغة وحساسية الصبغة اليودية.",
+    "Contrast nephropathy and iodinated contrast allergy."
+   ],
+   [
+    "نقص تروية حادّ في الطرف بعد الفحص (نادر) أو تلف جلدي إشعاعي بعد الإجراءات الطويلة.",
+    "Acute limb ischaemia after the procedure (rare) or radiation skin injury after long procedures."
+   ],
+   [
+    "الحمل: يُؤجَّل إلا لضرورة بقرار الطبيب.",
+    "Pregnancy: defer unless essential at the physician's decision."
+   ]
+  ],
+  "crit": [
+   [
+    "الشرايين من الأبهر البطني حتى الأوعية القدمية ظاهرة بامتلاء كافٍ.",
+    "The arteries from the abdominal aorta to the pedal vessels are shown with adequate filling."
+   ],
+   [
+    "تصوير مرحلة الشريان بدون حركة فتنجح عملية الطرح (DSA).",
+    "The arterial phase is imaged without motion so subtraction works."
+   ],
+   [
+    "كل مستوى تضيّق أو انسداد مصوَّر بزاويتين مختلفتين.",
+    "Every stenosis or occlusion level is imaged in two angles."
+   ],
+   [
+    "تسجيل الجرعة وحجم الصبغة وزمن الفلورسكوبي.",
+    "Dose, contrast volume and fluoroscopy time recorded."
+   ]
+  ],
+  "err": [
+   [
+    "حركة الساق تُفسد الصورة المطروحة وتُخفي الشرايين الصغيرة.",
+    "Leg motion spoils the subtracted image and hides small vessels."
+   ],
+   [
+    "تتبّع الصبغة بسرعة غير مناسبة فيفوّت امتلاء الشرايين البعيدة.",
+    "Following the contrast at the wrong speed so distal arteries are missed."
+   ],
+   [
+    "استعمال تكبير أو حقل واسع غير ضروري.",
+    "Unnecessary magnification or a wide field."
+   ],
+   [
+    "عدم تثبيت القدمين فتتراكب العظام على الأوعية.",
+    "Not securing the feet so bones overlap the vessels."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    {
+     "rx": "^Abdominal aorta"
+    },
+    {
+     "rx": "^Common iliac artery",
+     "sd": "R"
+    },
+    {
+     "rx": "^External iliac artery",
+     "sd": "R"
+    },
+    {
+     "rx": "^Femoral artery",
+     "sd": "R"
+    },
+    {
+     "rx": "^Popliteal artery",
+     "sd": "R"
+    },
+    {
+     "rx": "^Anterior tibial artery",
+     "sd": "R"
+    }
+   ],
+   "dur": 9500
+  },
+  "exp": {
+   "kv": [
+    "70–80 kVp مع طرح الصورة (DSA)",
+    "70–80 kVp with subtraction (DSA)"
+   ],
+   "mas": [
+    "DSA بمعدل 2–3 إطارات/ث لأعلى الفخذ و1–2 إطار/ث للساق",
+    "DSA at 2–3 frames/s above the knee and 1–2 frames/s below"
+   ],
+   "ex": [
+    "الجرعة الفعالة التقريبية 3–10 mSv للتشخيص، وأعلى مع التدخل. تُسجَّل DAP وزمن الفلورسكوبي",
+    "Approximate effective dose 3–10 mSv for diagnosis, higher with intervention. Record DAP and fluoroscopy time"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت للبالغين، وتُزال عند الأطفال الصغار",
+    "Anti-scatter grid for adults, removed for small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ساعد في وضع المريض وتثبيت الساقين بالشريط، وحدّد الأربية والنبض.",
+    "Help position the patient, tape the legs securely and mark the groin and pulses."
+   ],
+   [
+    "ضع الحقل على الأبهر والحوض أولاً، وسجّل الصور مع الحقن بالمضخة.",
+    "Set the field on the aorta and pelvis first and record images with each power injection."
+   ],
+   [
+    "حرّك الطاولة على الأطراف مع تتبّع الصبغة، وسجّل الدفعات بالتسلسل مع الزوايا.",
+    "Step the table along the limbs while following the contrast, and record the runs in sequence with angles."
+   ],
+   [
+    "بعد الإجراء ساعد في إغلاق الموقع، وسجّل الجرعة والصبغة، وراقب المريض.",
+    "After the procedure help close the access site, record dose and contrast volume, and observe the patient."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "PA",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.3,
+   0.4,
+   "portrait"
+  ],
+  "dist": 2.2,
+  "layers": [
+   "skeleton",
+   "vessels"
+  ],
+  "limb": false,
+  "id": "fl-venography",
+  "name": [
+   "تصوير الأوردة بالصبغة (الطرف السفلي)",
+   "Lower limb venography"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "الأنبوب تحت الطاولة والكاشف فوق الساق، والطاولة مائلة نحو رأسية جزئية (40–60°) لتحسين امتلاء الأوردة",
+   "Tube under the table and detector over the leg, with the table tilted semi-erect (40–60°) to improve venous filling"
+  ],
+  "cr": {
+   "s": "^Femoral vein",
+   "at": "center"
+  },
+  "targets": [
+   "^Great saphenous vein",
+   "^Femoral vein",
+   "^Popliteal vein",
+   "^External iliac vein",
+   "^Common iliac vein",
+   "^Inferior vena cava"
+  ],
+  "ind": [
+   "الاشتباه بالتخثر الوريدي العميق عند تعذّر التشخيص بالموجات فوق الصوتية، تقييم القصور الوريدي والدوالي قبل الجراحة، التشوّهات الوعائية، وقبل ترشيح الأجوف السفلي أو دعامات الأوردة. تراجع استعماله لصالح الإيكو دوبلر والتصوير المقطعي.",
+   "Suspected deep vein thrombosis when ultrasound is inconclusive, assessment of venous insufficiency and varicose veins before surgery, vascular malformations, and before IVC filter or venous stent placement. Use has declined in favour of Doppler ultrasound and CT."
+  ],
+  "pos": [
+   "يستلقي المريض على طاولة مائلة (حوالي 40–60° نحو الوضع الرأسي) والوزن على الطرف السليم لإبقاء الطرف المصوَّر مرتخياً، وتُثبَّت قنية بالوريد على ظهر القدم، وتُربط رباطات ضاغطة عند الكاحل (وأحياناً فوق الركبة) لتوجيه الصبغة إلى الأوردة العميقة.",
+   "The patient lies on a tilted table (about 40–60° towards upright) with weight on the unaffected leg so the imaged leg is relaxed. A cannula is placed in a dorsal foot vein and tourniquets at the ankle (and sometimes above the knee) direct contrast into the deep veins."
+  ],
+  "crt": [
+   "الأنبوب تحت الطاولة والمضخّم فوق الساق، ويُتابَع عمود الصبغة صعوداً من الساق إلى الحرقفية. الصور AP لكل مستوى مع جانبية عند الحاجة، ودوران داخلي قليل للفخذ، ثم الحوض والأجوف بعد إنزال الطاولة ومناورة Valsalva.",
+   "Tube under the table and image intensifier over the leg, following the contrast column upwards from calf to iliac. AP images at each level with a lateral if needed, slight internal rotation of the thigh, then pelvis and IVC after lowering the table and a Valsalva manoeuvre."
+  ],
+  "br": [
+   "تنفس هادئ أثناء الساق والفخذ، ثم مناورة Valsalva قصيرة أثناء تصوير الحرقفية والأجوف.",
+   "Quiet breathing for the leg and thigh, then a brief Valsalva manoeuvre during the iliac veins and IVC."
+  ],
+  "tips": [
+   "اسأل عن حساسية الصبغة وعن وجود تورّم أو ألم أو حمى. بعد الفحص ارفع الطرف واشطف الوريد بكمية كافية من المحلول الملحي، وقدّم تعليمات للأعراض التي تستدعي المراجعة.",
+   "Ask about contrast allergy, swelling, pain or fever. Afterwards elevate the limb and flush the vein with enough saline, and give instructions about symptoms that need review."
+  ],
+  "inout": [
+   "يدخل الشعاع من خلف الساق ويمر بالعظم والأوردة المملوءة بالصبغة، ثم يخرج من الأمام نحو الكاشف.",
+   "The beam enters behind the leg, passes bone and the contrast-filled veins, and exits the front towards the detector."
+  ],
+  "prep": [
+   [
+    "تركيب قنية على ظهر القدم قبل الفحص وتحديد الوريد المناسب، مع السؤال عن الحساسية والحمل.",
+    "Place a cannula in the dorsum of the foot beforehand and choose a suitable vein, and ask about allergy and pregnancy."
+   ],
+   [
+    "فحص الكرياتينين أو eGFR وفق سياسة القسم، وإيقاف الميتفورمين عند الحاجة.",
+    "Check creatinine or eGFR per department policy and hold metformin when needed."
+   ],
+   [
+    "شرح الإجراء وأن الدفء والضغط عند الحقن طبيعيان، والموافقة المستنيرة.",
+    "Explain the procedure and that warmth and pressure on injection are normal, and obtain informed consent."
+   ],
+   [
+    "إزالة أي ضمادات أو جوارب ضاغطة، وتحديد الطرف المصوَّر.",
+    "Remove bandages or compression stockings and identify the leg to be imaged."
+   ]
+  ],
+  "contrast": [
+   [
+    "صبغة يودية غير أيونية مخفَّفة (حوالي 150–200 mgI/مل) لتقليل الألم والتهاب الوريد.",
+    "Diluted non-ionic iodinated contrast (about 150–200 mgI/mL) to reduce pain and phlebitis."
+   ],
+   [
+    "الحجم حوالي 50–100 مل للطرف الواحد بحقن بطيء باليد أو بالمضخة.",
+    "Volume about 50–100 mL per limb by slow manual or pump injection."
+   ],
+   [
+    "غسل الوريد بـ 50–100 مل من المحلول الملحي بعد الفحص لتقليل الخطر.",
+    "Flush with 50–100 mL of saline afterwards to reduce risk."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة أولية بدون صبغة والتأكد من القنية والرباط والحقل.",
+    "A scout without contrast and checking the cannula, tourniquets and field."
+   ],
+   [
+    "حقن الصبغة وتصوير الساق (AP وجانبية) ثم المأبض والفخذ.",
+    "Inject contrast and image the calf (AP and lateral), then the popliteal region and thigh."
+   ],
+   [
+    "تصوير الوريد الفخذي والحرقفي بعد إنزال الطاولة جزئياً، مع Valsalva لإظهار الصمامات.",
+    "Image the femoral and iliac veins after partially lowering the table, with Valsalva to show valves."
+   ],
+   [
+    "تصوير الأجوف السفلي عند الحاجة بحقن إضافي أو من الوريد الفخذي.",
+    "Image the IVC when needed with an additional injection or through the femoral vein."
+   ],
+   [
+    "شطف الوريد بالمحلول الملحي وصورة أخيرة، وتسجيل الجرعة.",
+    "Saline flush and a final image, and dose recording."
+   ]
+  ],
+  "risks": [
+   [
+    "التهاب الوريد الخثري بعد الحقن (حوالي 2%)، وألم أو تورّم موضعي.",
+    "Thrombophlebitis after injection (about 2%), and local pain or swelling."
+   ],
+   [
+    "تسرّب الصبغة خارج الوريد مع ألم ونخر نسيجي نادر.",
+    "Extravasation with pain and rare tissue necrosis."
+   ],
+   [
+    "حساسية الصبغة اليودية واعتلال الكلى بالصبغة.",
+    "Iodinated contrast allergy and contrast nephropathy."
+   ],
+   [
+    "الحمل: يُؤجَّل إلا لضرورة بقرار الطبيب.",
+    "Pregnancy: defer unless essential at the physician's decision."
+   ]
+  ],
+  "crit": [
+   [
+    "الأوردة العميقة (الظنبوبية والمأبضية والفخذية) ممتلئة بالصبغة ومتواصلة بدون عيوب امتلاء.",
+    "The deep veins (tibial, popliteal, femoral) are filled and continuous without filling defects."
+   ],
+   [
+    "الأوردة الحرقفية والأجوف السفلي ظاهرة عند الحاجة.",
+    "The iliac veins and inferior vena cava are shown when needed."
+   ],
+   [
+    "الصور بزاويتين لكل مستوى مشبوه (AP وجانبية أو مائلة).",
+    "Each suspicious level is imaged in two angles (AP and lateral or oblique)."
+   ],
+   [
+    "صور بعد غسل الوريد بمحلول ملحي لإظهار بقايا الصبغة، وتسجيل الجرعة.",
+    "Images after saline flush showing residual contrast, and dose recorded."
+   ]
+  ],
+  "err": [
+   [
+    "تحريك الساق أو تحمّل وزن عليها فتنضغط الأوردة ويضعف الامتلاء.",
+    "Moving or weight-bearing on the leg so veins are compressed and filling is poor."
+   ],
+   [
+    "عدم إحكام الرباط فتذهب الصبغة إلى الأوردة السطحية.",
+    "Loose tourniquets so contrast goes to the superficial veins."
+   ],
+   [
+    "حقن بطيء أو تسرّب خارج الوريد.",
+    "Slow injection or extravasation."
+   ],
+   [
+    "نسيان غسل الوريد بعد الفحص فيزيد خطر التهاب الوريد.",
+    "Forgetting the saline flush afterwards, increasing the risk of thrombophlebitis."
+   ]
+  ],
+  "fl": {
+   "seq": [
+    {
+     "rx": "^Posterior tibial veins",
+     "sd": "R"
+    },
+    {
+     "rx": "^Popliteal vein",
+     "sd": "R"
+    },
+    {
+     "rx": "^Femoral vein",
+     "sd": "R"
+    },
+    {
+     "rx": "^External iliac vein",
+     "sd": "R"
+    },
+    {
+     "rx": "^Common iliac vein",
+     "sd": "R"
+    },
+    {
+     "rx": "^Inferior vena cava \\(abdominal part\\)"
+    }
+   ],
+   "dur": 9000
+  },
+  "exp": {
+   "kv": [
+    "70–80 kVp (يضبطه ABC)",
+    "70–80 kVp (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي منخفض مع صور موثّقة قليلة",
+    "Low-rate pulsed fluoroscopy with few recorded images"
+   ],
+   "ex": [
+    "الجرعة الفعالة التقريبية 1–3 mSv وتزيد عند تصوير الحرقفية والأجوف",
+    "Approximate effective dose 1–3 mSv, higher when imaging the iliac veins and IVC"
+   ],
+   "grid": [
+    "شبكة مضادة للتشتت للبالغين، وتُزال عند الأطفال الصغار",
+    "Anti-scatter grid for adults, removed for small children"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ساعد في وضع المريض على الطاولة المائلة وتثبيته، وتأكد من استرخاء الطرف المصوَّر.",
+    "Help position the patient on the tilting table and secure them, ensuring the imaged leg is relaxed."
+   ],
+   [
+    "اضبط المحدِّد على الساق، وراقب الحقن بالفلورسكوبي النبضي القصير.",
+    "Collimate on the leg and watch the injection with brief pulsed fluoroscopy."
+   ],
+   [
+    "التقط الصور على المستويات المطلوبة وتتبّع الصبغة صعوداً مع مراعاة الجرعة.",
+    "Take images at the required levels and follow the contrast upwards while minimising dose."
+   ],
+   [
+    "بعد الفحص اشطف الوريد وارفع الطرف، وسجّل الجرعة والصبغة وقدّم التعليمات.",
+    "Afterwards flush the vein, elevate the limb, record dose and contrast volume and give instructions."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
+ },
+ {
+  "mod": "fluoro",
+  "type": "fluoro",
+  "pose": "supine",
+  "beam": "AP",
+  "tilt": 0,
+  "sid": 1.0,
+  "det": [
+   0.24,
+   0.3,
+   "portrait"
+  ],
+  "dist": 1.9,
+  "layers": [
+   "skeleton"
+  ],
+  "limb": true,
+  "id": "fl-arthro",
+  "name": [
+   "تصوير المفصل بالصبغة (الكتف)",
+   "Arthrography (shoulder)"
+  ],
+  "region": [
+   "التنظير الشعاعي",
+   "Fluoroscopy"
+  ],
+  "bt": [
+   "من الأمام إلى الخلف والمريض مستلقٍ والأنبوب فوق الكتف (توجيه الإبرة بالفلورسكوبي ثم صور موثّقة)",
+   "Anterior to posterior with the patient supine and the tube above the shoulder (needle guidance under fluoroscopy, then recorded images)"
+  ],
+  "cr": {
+   "s": "^Humerus$",
+   "at": "top",
+   "dy": -0.03
+  },
+  "targets": [
+   "^(Humerus|Scapula|Clavicle)$"
+  ],
+  "ind": [
+   "الاشتباه بتمزق الشفا (Labrum) أو الكفة المدورة، عدم ثبات الكتف، الالتهاب الكبسولي اللاصق (توسيع المحفظة)، وتقييم الألم بعد الجراحة. يُتبَع عادة بالرنين المغناطيسي للمفصل (MR arthrogram) أو CT.",
+   "Suspected labral or rotator cuff tears, shoulder instability, adhesive capsulitis (capsular distension) and post-operative pain. Usually followed by MR arthrography or CT."
+  ],
+  "pos": [
+   "يستلقي المريض على ظهره والكتف قريب من حافة الطاولة، والذراع بجانب الجسم مع دوران خارجي طفيف (راحة اليد للأعلى) ليتحرك رأس العضد للخارج. يُحدَّد موضع الإبرة الأمامي (فترة الدوّار) تحت الفلورسكوبي وتُحقن الصبغة داخل المفصل.",
+   "The patient lies supine with the shoulder near the table edge and the arm at the side in slight external rotation (palm up) so the humeral head moves outward. The anterior needle site (rotator interval) is marked under fluoroscopy and contrast is injected into the joint."
+  ],
+  "crt": [
+   "الشعاع شاقولي على المفصل الحَقاني العضدي بقطر 24×30 سم، والمركز عند رأس العضد (2–3 سم تحت زاوية الأخرم). تُؤخذ صور بعد الحقن: AP في الدوران الخارجي والداخلي، وجانبية إبطية، مع صور CT أو رنين لاحقة.",
+   "Beam vertical over the glenohumeral joint with a 24×30 cm field centred on the humeral head (2–3 cm below the acromial angle). After injection take AP images in external and internal rotation, an axillary view, and later CT or MRI images."
+  ],
+  "br": [
+   "تنفس هادئ وتوقّف تنفسي عند التعريض بعد الزفير.",
+   "Quiet breathing with a breath-hold at exposure after expiration."
+  ],
+  "tips": [
+   "اشرح للمريض أن الحقن يسبّب ضغطاً مؤقتاً، وأخبره بتحريك المفصل برفق بعد الحقن لتوزيع الصبغة قبل التصوير. احتفظ بالأدوات معقمة وتحقق من كل أنابيب الحقن للهواء.",
+   "Explain that the injection causes temporary pressure, and ask the patient to move the joint gently afterwards to spread the contrast before imaging. Keep instruments sterile and check every syringe for air."
+  ],
+  "inout": [
+   "يدخل الشعاع من أمام الكتف ويمر برأس العضد والمحفظة المملوءة بالصبغة، ويخرج من الخلف نحو الكاشف.",
+   "The beam enters the front of the shoulder, passes the humeral head and the contrast-filled capsule, and exits the back towards the detector."
+  ],
+  "prep": [
+   [
+    "لا صيام، ويُفحَص جلد الموضع من التهابات، وتُراجَع مضادات التخثر بقرار الطبيب.",
+    "No fasting; the skin at the site is checked for infection and anticoagulants are reviewed by the physician."
+   ],
+   [
+    "السؤال عن الحساسية للصبغة اليودية أو الغادوليونيوم والمخدّر الموضعي، وعن الحمل.",
+    "Ask about allergy to iodinated contrast, gadolinium and local anaesthetic, and about pregnancy."
+   ],
+   [
+    "إزالة الملابس والمجوهرات حول الكتف، والموافقة المستنيرة.",
+    "Remove clothing and jewellery around the shoulder and obtain informed consent."
+   ],
+   [
+    "تأكيد موعد الرنين أو CT بعد الحقن مباشرة (خلال 30–60 دقيقة).",
+    "Confirm the MRI or CT slot immediately after the injection (within 30–60 minutes)."
+   ]
+  ],
+  "contrast": [
+   [
+    "تخدير موضعي بالليدوكايين 1% (حوالي 5–10 مل) للجلد والمحفظة.",
+    "Local anaesthetic, lidocaine 1% (about 5–10 mL), to the skin and capsule."
+   ],
+   [
+    "صبغة يودية غير أيونية (1–2 مل) للتأكد من موضع الإبرة داخل المفصل.",
+    "Non-ionic iodinated contrast (1–2 mL) to confirm the needle is inside the joint."
+   ],
+   [
+    "للرنين: غادوليونيوم مخفَّف جداً (حوالي 1:200) مع محلول ملحي بحجم 10–15 مل. وللـCT: صبغة يودية مخفَّفة.",
+    "For MRI: highly diluted gadolinium (about 1:200) in saline, 10–15 mL. For CT: diluted iodinated contrast."
+   ]
+  ],
+  "phases": [
+   [
+    "صورة أولية للكتف بالأشعة للتحقق من الموضع.",
+    "Scout radiograph of the shoulder to check position."
+   ],
+   [
+    "التعقيم والتخدير الموضعي وإدخال الإبرة تحت الفلورسكوبي النبضي.",
+    "Sterile preparation, local anaesthetic and needle insertion under pulsed fluoroscopy."
+   ],
+   [
+    "حقن 1–2 مل من الصبغة لتأكيد موضع الإبرة، ثم الحقن الكامل (10–15 مل).",
+    "Inject 1–2 mL of contrast to confirm needle position, then the full injection (10–15 mL)."
+   ],
+   [
+    "صور بعد الحقن: AP في الدوران الخارجي والداخلي وجانبية إبطية.",
+    "Post-injection images: AP in external and internal rotation and an axillary view."
+   ],
+   [
+    "نقل المريض فوراً إلى الرنين أو CT مع تحريك المفصل برفق قبل التصوير.",
+    "Transfer the patient promptly to MRI or CT, moving the joint gently beforehand."
+   ]
+  ],
+  "risks": [
+   [
+    "ألم أو ضغط مؤقت أو التهاب خفيف بعد الحقن (حرارة وتورّم لبضعة أيام).",
+    "Temporary pain or pressure or mild post-injection inflammation (warmth and swelling for a few days)."
+   ],
+   [
+    "عدوى المفصل نادرة جداً (أقل من 1 من 1000)، وحساسية الصبغة أو المخدّر.",
+    "Joint infection is very rare (under 1 in 1000), as is allergy to contrast or anaesthetic."
+   ],
+   [
+    "رد فعل مبهمي أو إصابة عصبية نادرة، ويُمنع الفحص عند التهاب الجلد في موضع الوخز أو اضطراب التخثر الشديد.",
+    "Vasovagal reaction or rare nerve injury; contraindicated with skin infection at the site or severe coagulopathy."
+   ],
+   [
+    "الحمل: يُؤجَّل إلا لضرورة، ويُفضَّل الرنين على CT.",
+    "Pregnancy: defer unless essential, and MRI is preferred to CT."
+   ]
+  ],
+  "crit": [
+   [
+    "الصبغة داخل المحفظة المفصلية بدون تسرّب خارجها، وتحيط برأس العضد والجِنابة.",
+    "Contrast lies within the joint capsule without leakage outside it, surrounding the humeral head and glenoid."
+   ],
+   [
+    "رأس العضد والجِنابة غير متراكبين بوضوح (AP في الدوران الخارجي).",
+    "Humeral head and glenoid are clearly separated (external rotation AP)."
+   ],
+   [
+    "صور في دورانين (خارجي وداخلي) مع علامة R/L والزمن بعد الحقن.",
+    "Images in two rotations (external and internal) with R/L marker and time after injection."
+   ],
+   [
+    "لا هواء كثير ولا صبغة خارج المفصل تُخفي النتيجة.",
+    "No excess air or extra-articular contrast hiding the result."
+   ]
+  ],
+  "err": [
+   [
+    "وخز بزاوية خاطئة يُسبّب حقناً خارج المفصل.",
+    "A wrong needle angle causing extra-articular injection."
+   ],
+   [
+    "عدم إزالة الهواء من الحقنة فيُحاكي الهواء أجساماً حرة.",
+    "Not removing air from the syringe so bubbles mimic loose bodies."
+   ],
+   [
+    "تأخير الرنين أو CT بعد الحقن فتتسرب الصبغة.",
+    "Delaying MRI or CT after injection so contrast diffuses."
+   ],
+   [
+    "وضعية دوران غير دقيقة فتتراكب البنى.",
+    "Inaccurate rotation so structures overlap."
+   ]
+  ],
+  "fl": {
+   "none": true
+  },
+  "exp": {
+   "kv": [
+    "60–70 kVp (يضبطه ABC)",
+    "60–70 kVp (set by ABC)"
+   ],
+   "mas": [
+    "فلورسكوبي نبضي قصير جداً للتوجيه",
+    "Very short pulsed fluoroscopy for guidance"
+   ],
+   "ex": [
+    "زمن الفلورسكوبي أقل من 30 ثانية. الجرعة الفعالة التقريبية 0.05–0.3 mSv وتزيد عند إضافة صور CT",
+    "Fluoroscopy time under 30 seconds. Approximate effective dose 0.05–0.3 mSv, increasing with added CT images"
+   ],
+   "grid": [
+    "بدون شبكة عادةً للكتف",
+    "No grid is usually needed for the shoulder"
+   ],
+   "aec": [
+    "التحكم التلقائي بالسطوع (ABC) مع تثبيت آخر صورة (LIH) وتحديد الحقل بالمحدِّد",
+    "Automatic brightness control (ABC), last-image hold (LIH) and tight collimation"
+   ]
+  },
+  "steps": [
+   [
+    "تحقق من الطلب وهوية المريض، واسأل النساء في سن الإنجاب عن الحمل وآخر دورة.",
+    "Verify the request and patient ID, and ask women of childbearing age about pregnancy and last period."
+   ],
+   [
+    "اسأل عن الحساسية (الصبغة واللاتكس والأدوية) وعن الصيام والجراحات والفحوص السابقة، واحصل على الموافقة حسب سياسة المركز.",
+    "Ask about allergies (contrast, latex, drugs), fasting, surgery and previous studies, and obtain consent per local policy."
+   ],
+   [
+    "جهّز الغرفة: مادة التباين والأكواب أو القسطرة والشاش والمناديل والعلامات (R/L) وكل ما يلزم الفحص.",
+    "Prepare the room: contrast, cups or catheter, gauze, tissues, R/L markers and everything the study needs."
+   ],
+   [
+    "ارتدِ مئزر الرصاص وواقي الدرقية وجهاز قياس الجرعة، وأعطِ المريض واقياً حيث يمكن.",
+    "Wear a lead apron, thyroid shield and dosimeter, and shield the patient where possible."
+   ],
+   [
+    "ساعد المريض على الاستلقاء والذراع بوضع الدوران الخارجي، وحدّد العلامات السطحية بالفلورسكوبي القصير.",
+    "Help the patient lie with the arm in external rotation and identify surface landmarks with brief fluoroscopy."
+   ],
+   [
+    "جهّز الأدوات المعقمة والحقن الخالية من الهواء، وساعد الطبيب في الإبرة والحقن.",
+    "Prepare sterile instruments and air-free syringes and assist the radiologist with the needle and injection."
+   ],
+   [
+    "التقط صور ما بعد الحقن بالدورانين وصورة إبطية حسب الطلب.",
+    "Take post-injection images in both rotations and an axillary view as requested."
+   ],
+   [
+    "انقل المريض للرنين أو CT فوراً، وسجّل الجرعة وحجم الحقن.",
+    "Send the patient to MRI or CT promptly and record dose and injection volume."
+   ],
+   [
+    "سجّل زمن الفلورسكوبي وDAP وكمية الصبغة في سجل الفحص مع اسم الأخصائي والمشغّل.",
+    "Record fluoroscopy time, DAP and contrast volume in the study log with the radiologist and operator names."
+   ],
+   [
+    "أعطِ المريض تعليمات ما بعد الفحص، وراقبه عند الحاجة قبل المغادرة.",
+    "Give post-procedure instructions and observe the patient before discharge when needed."
+   ],
+   [
+    "نظّف الطاولة وتخلّص من الصبغة والمستهلكات وفق قواعد الجهة.",
+    "Clean the table and dispose of contrast and consumables per local rules."
+   ]
+  ]
  }
 ]

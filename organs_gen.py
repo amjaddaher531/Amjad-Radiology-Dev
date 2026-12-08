@@ -14,7 +14,7 @@ SYS = [
   ("heart", ["القلب", "Heart"], "Cor", r"heart|cardi|coronary|ventric|\batri|atrium|calcium score|ccta|echo|mitral|aortic valve", [r"ventricle$", r"atrium$", r"Ascending aorta"], None),
   ("aorta", ["الأبهر", "Aorta"], "Aorta", r"aort|evar", [r"aorta$", r"Aortic arch"], None),
   ("neck-vessels", ["شرايين الرقبة والدماغ", "Neck and cerebral vessels"], "Arteriae cervicis et cerebri", r"carotid|jugular|vertebral art|cta head|cta neck|ctv|circle of willis|cerebral art", [r"carotid artery", r"Vertebral artery", r"Internal jugular vein"], None),
-  ("peripheral-vessels", ["الأوعية الطرفية", "Peripheral arteries and veins"], "Vasa peripherica", r"runoff|peripheral|femoral|popliteal|(?<!intra)venous|dvt|varic|arter|doppler|vein|vascular|vena cava|ivc|fistula", [r"Femoral (artery|vein)", r"Popliteal (artery|vein)"], None),
+  ("peripheral-vessels", ["الأوعية الطرفية", "Peripheral arteries and veins"], "Vasa peripherica", r"runoff|peripheral|femoral|popliteal|(?<!intra)venous|venograph|dvt|varic|arter|doppler|vein|vascular|vena cava|ivc|fistula", [r"Femoral (artery|vein)", r"Popliteal (artery|vein)"], None),
  ]),
  ("digestive", ["الجهاز الهضمي", "Digestive system"], [
   ("salivary", ["الغدد اللعابية", "Salivary glands"], "Glandulae salivariae", r"parotid|salivary|submandibular|sialo", [r"Parotid gland", r"Submandibular gland", r"Sublingual gland"], None),

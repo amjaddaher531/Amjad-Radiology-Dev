@@ -30,7 +30,7 @@ def build(sp):
     for k in ('ind', 'pos', 'crt', 'br', 'tips', 'inout', 'name'): assert PAIR(sp[k]), '%s: %s must be [ar, en]' % (sp['id'], k)
     for k in ('crit', 'err', 'steps', 'prep', 'contrast', 'phases', 'risks'): assert LIST(sp[k]), '%s: %s must be a list of [ar, en]' % (sp['id'], k)
     e = dict(DEF); e.update(id=sp['id'], name=sp['name'], region=REGION)
-    for k in ('pose', 'beam', 'rot', 'tilt', 'sid', 'det', 'dist', 'layers', 'hideArms', 'bt', 'female'):
+    for k in ('pose', 'beam', 'rot', 'tilt', 'sid', 'det', 'dist', 'layers', 'hideArms', 'bt', 'female', 'limb'):
         if k in sp: e[k] = sp[k]
     e['cr'] = sp['cr'] if isinstance(sp['cr'], dict) else {'s': sp['cr'], 'at': 'center'}
     e['targets'] = sp.get('targets', [e['cr']['s']])

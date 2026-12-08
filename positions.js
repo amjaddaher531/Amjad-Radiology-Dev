@@ -159,7 +159,7 @@ function build(ex){clearEq();eq=new THREE.Group();world.add(eq);const q=state.q,
  fade=performance.now();fdone=false}
 function table0(ex){if(!state.erect){const c=state.sk.getCenter(V(0,0,0));table(eq,state.tableTop,c.z,Math.max(2.1,state.sk.getSize(V(0,0,0)).z+.5))}}
 function buildFL(ex,right,h){const q=state.q,pos=state.pos,fl=ex.fl||{};if(fl.none)return;const seq=fl.seq||[fl.rx||(ex.targets&&ex.targets[0])],P=[];
- seq.forEach(rx=>{const bx=structBox(rx,null,null,true);if(bx)P.push([bx.getCenter(V(0,0,0)),bx])});if(!P.length)return;
+ seq.forEach(it=>{const rx=typeof it=='string'?it:it.rx,bx=structBox(rx,null,typeof it=='string'?null:it.sd,true);if(bx)P.push([bx.getCenter(V(0,0,0)),bx])});if(!P.length)return;
  let pts=P.length==1?[V(P[0][0].x,P[0][1].max.y,P[0][0].z),V(P[0][0].x,P[0][1].min.y,P[0][0].z)]:P.map(p=>p[0]);pts=pts.map(p=>p.clone().applyQuaternion(q).add(pos));
  const bol=[];for(let i=0;i<5;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.014-.002*i,14,12),track(new THREE.MeshBasicMaterial({color:0xffe066}),1-.18*i));eq.add(m);bol.push(m)}
  const seg=[];let L=0;for(let i=0;i<pts.length-1;i++){const d=pts[i].distanceTo(pts[i+1]);seg.push(d);L+=d}flState={pts,bol,seg,L,dur:fl.dur||5200};

@@ -8823,6 +8823,32 @@
         {
          "p": 1,
          "name": [
+          "تصوير شرايين الأطراف السفلية (DSA)",
+          "Lower limb peripheral angiography (DSA)"
+         ],
+         "id": "org-peripheral-vessels-fl-peripheral",
+         "ex": "fl-peripheral",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوردة بالصبغة (الطرف السفلي)",
+          "Lower limb venography"
+         ],
+         "id": "org-peripheral-vessels-fl-venography",
+         "ex": "fl-venography",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT البطن والحوض بالصبغة (طور وريدي)",
           "CT abdomen and pelvis with contrast (portal venous)"
          ],
@@ -8841,6 +8867,19 @@
          ],
          "id": "org-peripheral-vessels-ct-calcium-score",
          "ex": "ct-calcium-score",
+         "d": [
+          "تصوير طبقي",
+          "CT"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الأوردة الدماغية بالـ CT (CTV)",
+          "CT venography of the head (CTV)"
+         ],
+         "id": "org-peripheral-vessels-ctv-head",
+         "ex": "ctv-head",
          "d": [
           "تصوير طبقي",
           "CT"
@@ -13601,6 +13640,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير المفصل بالصبغة (الكتف)",
+          "Arthrography (shoulder)"
+         ],
+         "id": "org-shoulder-fl-arthro",
+         "ex": "fl-arthro",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT الترقوة والمفصل الأخرمي الترقوي",
           "CT clavicle and AC joint"
          ],
@@ -15673,7 +15725,8 @@
         "تصوير شرايين الأطراف",
         "Peripheral angiography"
        ],
-       "id": "fl-peripheral"
+       "id": "fl-peripheral",
+       "ex": "fl-peripheral"
       },
       {
        "p": 1,
@@ -15681,7 +15734,8 @@
         "تصوير الأوردة بالصبغة",
         "Venography"
        ],
-       "id": "fl-venography"
+       "id": "fl-venography",
+       "ex": "fl-venography"
       },
       {
        "p": 1,
@@ -15715,7 +15769,8 @@
         "تصوير المفاصل بالصبغة",
         "Arthrography"
        ],
-       "id": "fl-arthro"
+       "id": "fl-arthro",
+       "ex": "fl-arthro"
       },
       {
        "p": 1,
