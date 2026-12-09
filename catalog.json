@@ -8354,6 +8354,19 @@
         {
          "p": 1,
          "name": [
+          "توجيه القثاطر والخطوط الوريدية المركزية",
+          "Central venous line and catheter guidance"
+         ],
+         "id": "org-heart-fl-lines",
+         "ex": "fl-lines",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "تصوير الشرايين التاجية بالـ CT (CCTA)",
           "CT coronary angiography (CCTA)"
          ],
@@ -9166,6 +9179,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير الغدد اللعابية بالصبغة (Sialography)",
+          "Sialography"
+         ],
+         "id": "org-salivary-fl-sialo",
+         "ex": "fl-sialo",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "الغدة النكفية",
           "Parotid gland"
          ],
@@ -9479,6 +9505,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير الأمعاء الدقيقة بالأنبوب (Enteroclysis)",
+          "Enteroclysis (small bowel enema)"
+         ],
+         "id": "org-small-bowel-fl-enteroclysis",
+         "ex": "fl-enteroclysis",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "متابعة الأمعاء الدقيقة",
           "Small bowel follow-through"
          ],
@@ -9618,6 +9657,32 @@
         {
          "p": 1,
          "name": [
+          "تصوير التبرز (Defecography)",
+          "Evacuation proctography (defecography)"
+         ],
+         "id": "org-colon-fl-defecography",
+         "ex": "fl-defecography",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير النواسير والجيوب بالصبغة",
+          "Fistulogram and sinogram"
+         ],
+         "id": "org-colon-fl-fistula",
+         "ex": "fl-fistula",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT تنظير القولون الافتراضي (CTC)",
           "CT colonography (virtual colonoscopy)"
          ],
@@ -9674,6 +9739,19 @@
          "d": [
           "أشعة سينية",
           "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية عبر الجلد والكبد (PTC)",
+          "Percutaneous transhepatic cholangiography (PTC)"
+         ],
+         "id": "org-liver-fl-ptc",
+         "ex": "fl-ptc",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
          ]
         },
         {
@@ -9797,6 +9875,32 @@
          ],
          "id": "org-biliary-fl-ercp",
          "ex": "fl-ercp",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القنوات الصفراوية عبر الجلد والكبد (PTC)",
+          "Percutaneous transhepatic cholangiography (PTC)"
+         ],
+         "id": "org-biliary-fl-ptc",
+         "ex": "fl-ptc",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القناة الصفراوية عبر أنبوب T",
+          "T-tube cholangiogram"
+         ],
+         "id": "org-biliary-fl-ttube",
+         "ex": "fl-ttube",
          "d": [
           "تنظير شعاعي",
           "Fluoroscopy"
@@ -10066,6 +10170,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير الحويضة الراجع (RPG)",
+          "Retrograde pyelography (RPG)"
+         ],
+         "id": "org-kidneys-fl-rpg",
+         "ex": "fl-rpg",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT الحصى البولية (KUB) بجرعة منخفضة",
           "CT KUB for urinary stones (low dose)"
          ],
@@ -10309,6 +10426,19 @@
         {
          "p": 1,
          "name": [
+          "تصوير الحويضة الراجع (RPG)",
+          "Retrograde pyelography (RPG)"
+         ],
+         "id": "org-ureters-fl-rpg",
+         "ex": "fl-rpg",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
           "CT الحصى البولية (KUB) بجرعة منخفضة",
           "CT KUB for urinary stones (low dose)"
          ],
@@ -10479,6 +10609,19 @@
          ],
          "id": "org-bladder-fl-mcug",
          "ex": "fl-mcug",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير الإحليل الراجع (RUG)",
+          "Retrograde urethrogram (RUG)"
+         ],
+         "id": "org-bladder-fl-rug",
+         "ex": "fl-rug",
          "d": [
           "تنظير شعاعي",
           "Fluoroscopy"
@@ -12850,6 +12993,19 @@
          "d": [
           "أشعة سينية",
           "X-ray"
+         ]
+        },
+        {
+         "p": 1,
+         "name": [
+          "تصوير القرص بالصبغة (Discography)",
+          "Discography"
+         ],
+         "id": "org-spine-fl-disco",
+         "ex": "fl-disco",
+         "d": [
+          "تنظير شعاعي",
+          "Fluoroscopy"
          ]
         },
         {
@@ -15596,7 +15752,8 @@
         "تصوير الأمعاء الدقيقة بالأنبوب",
         "Enteroclysis (small bowel enema)"
        ],
-       "id": "fl-enteroclysis"
+       "id": "fl-enteroclysis",
+       "ex": "fl-enteroclysis"
       },
       {
        "p": 1,
@@ -15613,7 +15770,8 @@
         "تصوير التبرز",
         "Defecography"
        ],
-       "id": "fl-defecography"
+       "id": "fl-defecography",
+       "ex": "fl-defecography"
       }
      ]
     },
@@ -15648,7 +15806,8 @@
         "تصوير الإحليل الراجع",
         "Retrograde urethrogram"
        ],
-       "id": "fl-rug"
+       "id": "fl-rug",
+       "ex": "fl-rug"
       },
       {
        "p": 1,
@@ -15656,7 +15815,8 @@
         "تصوير الحويضة الراجع",
         "Retrograde pyelography"
        ],
-       "id": "fl-rpg"
+       "id": "fl-rpg",
+       "ex": "fl-rpg"
       },
       {
        "p": 1,
@@ -15691,7 +15851,8 @@
         "تصوير القناة الصفراوية عبر أنبوب T",
         "T-tube cholangiogram"
        ],
-       "id": "fl-ttube"
+       "id": "fl-ttube",
+       "ex": "fl-ttube"
       },
       {
        "p": 1,
@@ -15699,7 +15860,8 @@
         "تصوير القنوات الصفراوية عبر الجلد (PTC)",
         "Percutaneous transhepatic cholangiography (PTC)"
        ],
-       "id": "fl-ptc"
+       "id": "fl-ptc",
+       "ex": "fl-ptc"
       }
      ]
     },
@@ -15743,7 +15905,8 @@
         "توجيه القثاطر والخطوط المركزية",
         "Central line and catheter guidance"
        ],
-       "id": "fl-lines"
+       "id": "fl-lines",
+       "ex": "fl-lines"
       }
      ]
     },
@@ -15778,7 +15941,8 @@
         "تصوير القرص بالصبغة",
         "Discography"
        ],
-       "id": "fl-disco"
+       "id": "fl-disco",
+       "ex": "fl-disco"
       }
      ]
     },
@@ -15795,7 +15959,8 @@
         "تصوير الغدد اللعابية",
         "Sialography"
        ],
-       "id": "fl-sialo"
+       "id": "fl-sialo",
+       "ex": "fl-sialo"
       },
       {
        "p": 1,
@@ -15803,7 +15968,8 @@
         "تصوير النواسير والجيوب",
         "Fistulogram and sinogram"
        ],
-       "id": "fl-fistula"
+       "id": "fl-fistula",
+       "ex": "fl-fistula"
       },
       {
        "p": 1,
