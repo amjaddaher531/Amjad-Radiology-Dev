@@ -1,0 +1,18 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CT الأطراف السفلية — Amjad Radiology</title><link rel="stylesheet" href="style.css">
+<style>canvas{display:block;margin:auto;background:#000;border-radius:12px;max-width:100%;max-height:70vh}#s{width:100%}</style></head><body data-page="anatomy"><main class="wrap page" style="max-width:640px">
+<a class="back" href="radanat.html">→ التشريح الشعاعي</a><h1>CT الأطراف السفلية</h1>
+<div class="chips" id="p"><button data-v="1" class="on">إكليلي</button><button data-v="0">محوري</button><button data-v="2">سهمي</button></div>
+<div class="chips" id="w"><button data-v="bone" class="on">عظام</button><button data-v="soft">أنسجة</button></div>
+<canvas id="c"></canvas><input type="range" id="s" aria-label="slice"><div class="box" id="i">جارٍ التحميل…</div>
+<p class="note">CT of a cadaver: vsd-lower-extremities-seg (Alavi, Asseln; after Fischer 2023), CC BY-NC-SA 4.0. للأغراض التعليمية فقط.</p></main>
+<script src="common.js?v=6"></script><script>
+(async()=>{const $=i=>document.getElementById(i),J=await(await fetch('ct-legs.json')).json(),[X,Y,Z,C]=J.dim,V={};
+const load=f=>new Promise((res,rej)=>{const i=new Image;i.onload=()=>{const c=document.createElement('canvas');c.width=X;c.height=Y;const g=c.getContext('2d',{willReadFrequently:true}),v=new Uint8Array(X*Y*Z);for(let z=0;z<Z;z++){g.drawImage(i,(z%C)*X,Math.floor(z/C)*Y,X,Y,0,0,X,Y);const a=g.getImageData(0,0,X,Y).data;for(let k=0;k<X*Y;k++)v[z*X*Y+k]=a[k*4]}res(v)};i.onerror=rej;i.src=f});
+V.bone=await load('ct-legs-bone.jpg');V.soft=await load('ct-legs-soft.jpg');const L=await load('ct-legs-lab.png');
+let p=1,w='bone',sel=0,idx=[Z>>1,Y>>1,X>>1];const c=$('c'),g=c.getContext('2d'),s=$('s');
+const at=(u,v)=>{const k=idx[p],[x,y,z]=p==0?[X-1-u,Y-1-v,k]:p==1?[X-1-u,k,Z-1-v]:[k,Y-1-u,Z-1-v];return(z*Y+y)*X+x};
+function draw(){const[W,H,n]=[[X,Y,Z],[X,Z,Y],[Y,Z,X]][p];c.width=W;c.height=H;s.max=n-1;s.value=idx[p];const im=g.createImageData(W,H),a=V[w];for(let v=0;v<H;v++)for(let u=0;u<W;u++){const i=at(u,v),o=4*(v*W+u),q=a[i],h=sel&&L[i]==sel;im.data.set([h?q*.5:q,h?q*.5+80:q,h?q*.5+140:q,255],o)}g.putImageData(im,0,0);const m=J.names[sel];$('i').innerHTML=m?'<h3>'+m[0]+'</h3><bdi>'+m[1]+'</bdi>':'اضغط على أي عظم ليظهر اسمه.'}
+c.onclick=e=>{const r=c.getBoundingClientRect(),k=Math.min(r.width/c.width,r.height/c.height),u=Math.floor((e.clientX-r.left-(r.width-c.width*k)/2)/k),v=Math.floor((e.clientY-r.top-(r.height-c.height*k)/2)/k);if(u>=0&&v>=0&&u<c.width&&v<c.height){sel=L[at(u,v)];draw()}};
+c.style.objectFit='contain';c.style.width='100%';s.oninput=()=>{idx[p]=+s.value;draw()};
+for(const id of['p','w'])$(id).onclick=e=>{const v=e.target.dataset.v;if(!v)return;if(id=='p')p=+v;else w=v;[...$(id).children].forEach(b=>b.className=b==e.target?'on':'');draw()};draw()})().catch(()=>document.getElementById('i').textContent='تعذّر تحميل الملفات.');
+</script></body></html>
