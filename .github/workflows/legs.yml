@@ -26,7 +26,7 @@ jobs:
           for i in range(1,26):
               m=json.load(open(get(f'metadata/{i:03d}.json')));s=m.get('subjectSnapshot',{})
               sex=str(s.get('sex',s.get('gender','')));print(i,sex,s.get('age'))
-              if sex.lower().startswith('m'):pick=f'{i:03d}';break
+              if'Male' in sex:pick=f'{i:03d}';break
           assert pick,'no male case found'
           c=nib.as_closest_canonical(nib.load(get(B+f'imagesTr/{pick}_0000.nii.gz')))
           L=np.asarray(nib.as_closest_canonical(nib.load(get(B+f'labelsTr/{pick}.nii.gz'))).dataobj).astype(np.uint8)
