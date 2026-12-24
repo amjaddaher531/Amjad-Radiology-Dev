@@ -1,0 +1,86 @@
+name: CT legs
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install huggingface_hub nibabel numpy scipy pillow
+      - name: build images
+        run: |
+          cat > /tmp/legs.py <<'PYEOF'
+          import os,json,math,glob,re,shutil,numpy as np,nibabel as nib
+          from scipy.ndimage import zoom
+          from PIL import Image
+          B='lower_extremity_ct/'
+          if os.environ.get('LOCAL'): get=lambda p:'fake/'+p
+          else:
+              from huggingface_hub import hf_hub_download
+              get=lambda p:hf_hub_download('BoneHub/vsd-lower-extremities-seg',p,repo_type='dataset')
+          pick=None
+          for i in range(1,26):
+              m=json.load(open(get(f'metadata/{i:03d}.json')));s=m.get('subjectSnapshot',{})
+              sex=str(s.get('sex',s.get('gender','')));print(i,sex,s.get('age'))
+              if sex.lower().startswith('m'):pick=f'{i:03d}';break
+          assert pick,'no male case found'
+          c=nib.as_closest_canonical(nib.load(get(B+f'imagesTr/{pick}_0000.nii.gz')))
+          L=np.asarray(nib.as_closest_canonical(nib.load(get(B+f'labelsTr/{pick}.nii.gz'))).dataobj).astype(np.uint8)
+          f=[float(z)/2 for z in c.header.get_zooms()[:3]]
+          d=zoom(np.asarray(c.dataobj,np.float32),f,order=1);L=zoom(L,f,order=0)
+          x,y,_=np.where(d>-400 if not L.any() else L>0)
+          b=(slice(max(x.min()-40,0),x.max()+41),slice(max(y.min()-50,0),y.max()+51));d=d[b];L=L[b]
+          X,Y,Z=L.shape;C=math.ceil(math.sqrt(Z*Y/X));R=math.ceil(Z/C)
+          def atlas(v,n,**k):
+              o=Image.new('L',(X*C,Y*R))
+              for z in range(Z):o.paste(Image.fromarray(v[:,:,z].T),((z%C)*X,(z//C)*Y))
+              o.save(n,**k)
+          for n,lo,hi in (('soft',-160,240),('bone',-450,1350)):
+              atlas((np.clip((d-lo)/(hi-lo),0,1)*255).astype(np.uint8),f'ct-legs-{n}.jpg',quality=80)
+          atlas(L,'ct-legs-lab.png',optimize=True)
+          ds=json.load(open(get(B+'dataset.json')))['labels']
+          AR={'sacrum':'العجز','hip':'عظم الورك','femur':'عظم الفخذ','patella':'الرضفة','tibia':'الظنبوب','fibula':'الشظية','talus':'الكاحل (القنزعي)','calcaneus':'العقب','navicular':'العظم الزورقي','cuboid':'العظم النردي','cuneiform':'العظم الإسفيني','metatarsal':'مشط القدم','phalan':'سلامية إصبع القدم','sesamoid':'عظم سمسماني'}
+          N={}
+          for name,i in ds.items():
+              if not int(i):continue
+              k=name.lower();ar=next((v for q,v in AR.items() if q in k),'عظم')
+              side=' (أيسر)' if re.search(r'(_l|left)$',k) else ' (أيمن)' if re.search(r'(_r|right)$',k) else ''
+              N[int(i)]=[ar+side,name.replace('_',' ')]
+          json.dump({'dim':[X,Y,Z,C],'names':N,'case':pick},open('ct-legs.json','w'),ensure_ascii=False)
+          print('done',pick,X,Y,Z)
+          PYEOF
+          python /tmp/legs.py
+      - name: new page only
+        run: |
+          cat > radanat-legs.html <<'HTMLEOF'
+          <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CT الأطراف السفلية — Amjad Radiology</title><link rel="stylesheet" href="style.css">
+          <style>canvas{display:block;margin:auto;background:#000;border-radius:12px;max-width:100%;max-height:70vh}#s{width:100%}</style></head><body data-page="anatomy"><main class="wrap page" style="max-width:640px">
+          <a class="back" href="radanat.html">→ التشريح الشعاعي</a><h1>CT الأطراف السفلية</h1>
+          <div class="chips" id="p"><button data-v="1" class="on">إكليلي</button><button data-v="0">محوري</button><button data-v="2">سهمي</button></div>
+          <div class="chips" id="w"><button data-v="bone" class="on">عظام</button><button data-v="soft">أنسجة</button></div>
+          <canvas id="c"></canvas><input type="range" id="s" aria-label="slice"><div class="box" id="i">جارٍ التحميل…</div>
+          <p class="note">CT of a cadaver: vsd-lower-extremities-seg (Alavi, Asseln; after Fischer 2023), CC BY-NC-SA 4.0. للأغراض التعليمية فقط.</p></main>
+          <script src="common.js?v=6"></script><script>
+          (async()=>{const $=i=>document.getElementById(i),J=await(await fetch('ct-legs.json')).json(),[X,Y,Z,C]=J.dim,V={};
+          const load=f=>new Promise((res,rej)=>{const i=new Image;i.onload=()=>{const c=document.createElement('canvas');c.width=X;c.height=Y;const g=c.getContext('2d',{willReadFrequently:true}),v=new Uint8Array(X*Y*Z);for(let z=0;z<Z;z++){g.drawImage(i,(z%C)*X,Math.floor(z/C)*Y,X,Y,0,0,X,Y);const a=g.getImageData(0,0,X,Y).data;for(let k=0;k<X*Y;k++)v[z*X*Y+k]=a[k*4]}res(v)};i.onerror=rej;i.src=f});
+          V.bone=await load('ct-legs-bone.jpg');V.soft=await load('ct-legs-soft.jpg');const L=await load('ct-legs-lab.png');
+          let p=1,w='bone',sel=0,idx=[Z>>1,Y>>1,X>>1];const c=$('c'),g=c.getContext('2d'),s=$('s');
+          const at=(u,v)=>{const k=idx[p],[x,y,z]=p==0?[X-1-u,Y-1-v,k]:p==1?[X-1-u,k,Z-1-v]:[k,Y-1-u,Z-1-v];return(z*Y+y)*X+x};
+          function draw(){const[W,H,n]=[[X,Y,Z],[X,Z,Y],[Y,Z,X]][p];c.width=W;c.height=H;s.max=n-1;s.value=idx[p];const im=g.createImageData(W,H),a=V[w];for(let v=0;v<H;v++)for(let u=0;u<W;u++){const i=at(u,v),o=4*(v*W+u),q=a[i],h=sel&&L[i]==sel;im.data.set([h?q*.5:q,h?q*.5+80:q,h?q*.5+140:q,255],o)}g.putImageData(im,0,0);const m=J.names[sel];$('i').innerHTML=m?'<h3>'+m[0]+'</h3><bdi>'+m[1]+'</bdi>':'اضغط على أي عظم ليظهر اسمه.'}
+          c.onclick=e=>{const r=c.getBoundingClientRect(),k=Math.min(r.width/c.width,r.height/c.height),u=Math.floor((e.clientX-r.left-(r.width-c.width*k)/2)/k),v=Math.floor((e.clientY-r.top-(r.height-c.height*k)/2)/k);if(u>=0&&v>=0&&u<c.width&&v<c.height){sel=L[at(u,v)];draw()}};
+          c.style.objectFit='contain';c.style.width='100%';s.oninput=()=>{idx[p]=+s.value;draw()};
+          for(const id of['p','w'])$(id).onclick=e=>{const v=e.target.dataset.v;if(!v)return;if(id=='p')p=+v;else w=v;[...$(id).children].forEach(b=>b.className=b==e.target?'on':'');draw()};draw()})().catch(()=>document.getElementById('i').textContent='تعذّر تحميل الملفات.');
+          </script></body></html>
+          HTMLEOF
+      - name: commit new files only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add ct-legs.json ct-legs-*.jpg ct-legs-lab.png radanat-legs.html
+          git commit -m "Add lower limb CT" || exit 0
+          git pull --rebase
+          git push
