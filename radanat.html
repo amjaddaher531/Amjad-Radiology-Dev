@@ -58,32 +58,28 @@ if(!usRegion)usRegion=regions[0];
 rc.append(chips(regions.map(k=>[k,US_N[k]?t(US_N[k][0],US_N[k][1]):k]),usRegion,k=>{usRegion=k;usIdx=0;usShowName=false;render()}));
 const list=items.filter(x=>x.region===usRegion);
 if(usIdx>=list.length)usIdx=0;
-const cur=list[usIdx];
-const nameBtn=document.createElement('button');nameBtn.type='button';nameBtn.className='lang';nameBtn.style.margin='6px 0 10px';
-const lbl=US_N[usRegion]?US_N[usRegion]:[usRegion,usRegion,''];
-nameBtn.textContent=t('اسم العضو: ','Organ name: ')+t(lbl[0],lbl[1]);
-rc.append(nameBtn);
 const box=document.createElement('div');
-box.innerHTML='<div class="scan"><img alt=""></div><input type="range" min="0" max="'+(list.length-1)+'" value="'+usIdx+'" aria-label="ultrasound slice"><p class="note"></p><div class="box" aria-live="polite"></div>';
+box.innerHTML='<div class="scan"><img alt="" style="cursor:pointer"></div><input type="range" min="0" max="'+(list.length-1)+'" value="'+usIdx+'" aria-label="ultrasound slice"><p class="note"></p><div class="box" aria-live="polite"></div>';
 rc.append(box);
-const img=box.querySelector('img'),slider=box.querySelector('input'),note=box.querySelector('.note'),info=box.querySelector('.box');
-let startX=0;
-box.querySelector('.scan').addEventListener('touchstart',e=>{if(e.touches.length===1)startX=e.touches[0].clientX},{passive:true});
-box.querySelector('.scan').addEventListener('touchend',e=>{if(!startX||!e.changedTouches.length)return;const dx=e.changedTouches[0].clientX-startX;startX=0;if(Math.abs(dx)<35)return;const dir=document.documentElement.dir==='rtl'?(dx>0?-1:1):(dx<0?-1:1);usIdx=(usIdx+dir+list.length)%list.length;paint()},{passive:true});
+const scan=box.querySelector('.scan'),img=box.querySelector('img'),slider=box.querySelector('input'),note=box.querySelector('.note'),info=box.querySelector('.box');
+let startX=0,moved=false;
+scan.addEventListener('touchstart',e=>{if(e.touches.length===1){startX=e.touches[0].clientX;moved=false}},{passive:true});
+scan.addEventListener('touchmove',e=>{if(e.touches.length===1&&Math.abs(e.touches[0].clientX-startX)>12)moved=true},{passive:true});
+scan.addEventListener('touchend',e=>{
+if(!startX||!e.changedTouches.length)return;
+const dx=e.changedTouches[0].clientX-startX;startX=0;
+if(Math.abs(dx)>=35){const dir=document.documentElement.dir==='rtl'?(dx>0?-1:1):(dx<0?-1:1);usIdx=(usIdx+dir+list.length)%list.length;paint();return}
+if(!moved){usShowName=!usShowName;paint()}
+},{passive:true});
+img.onclick=()=>{if(moved){moved=false;return}usShowName=!usShowName;paint()};
 const paint=()=>{
 const it=list[usIdx];
-img.src=it.file;img.alt=it.title||usRegion;
+const lbl=US_N[usRegion]?US_N[usRegion]:[usRegion,usRegion,''];
+img.src=it.file;img.alt=lbl[0];
 slider.value=usIdx;
-note.textContent=t('الصورة ','Image ')+(usIdx+1)+' / '+list.length+t(' · اسحب بالإصبع أو حرّك الشريط',' · Swipe or drag slider');
-const safeUrl=(it.url&&/^https?:\/\//i.test(it.url))?it.url:'';
-const nameHtml=usShowName?'<h3>'+lbl[0]+' · <bdi>'+lbl[1]+'</bdi>'+(lbl[2]?' · <i><bdi>'+lbl[2]+'</bdi></i>':'')+'</h3>':'';
-info.innerHTML=nameHtml
-+'<div>'+(it.title||'')+'</div>'
-+(it.credit?'<small>'+t('المصدر: ','Credit: ')+it.credit+'</small><br>':'')
-+(it.license?'<small>'+t('الرخصة: ','License: ')+it.license+'</small>':'')
-+(safeUrl?'<br><a href="'+safeUrl+'" target="_blank" rel="noopener">'+t('عرض في ويكيميديا','View on Wikimedia')+'</a>':'');
+note.textContent=t('الصورة ','Image ')+(usIdx+1)+' / '+list.length;
+info.innerHTML=usShowName?'<h3>'+lbl[0]+'</h3><bdi>'+lbl[1]+'</bdi>'+(lbl[2]?'<br><i><bdi>'+lbl[2]+'</bdi></i>':''):t('اضغط على الصورة ليظهر اسم العضو.','Tap the image to see the organ name.');
 };
-nameBtn.onclick=()=>{usShowName=!usShowName;paint()};
 slider.oninput=()=>{usIdx=+slider.value;paint()};
 paint();
 }).catch(()=>{if(wait.isConnected)wait.textContent=t('تعذّر تحميل us/candidates.json.','Failed to load us/candidates.json.')});
