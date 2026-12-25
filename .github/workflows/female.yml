@@ -1,0 +1,93 @@
+name: CT female parts
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install huggingface_hub nibabel numpy scipy pillow requests
+      - name: build images
+        run: |
+          cat > /tmp/fem.py <<'PYEOF'
+          import os,io,csv,re,json,math,numpy as np,nibabel as nib,requests
+          from scipy.ndimage import zoom
+          from PIL import Image
+          from huggingface_hub import hf_hub_download,list_repo_files
+          def get(repo,p): return hf_hub_download(repo,p,repo_type='dataset')
+          def load(path): return nib.as_closest_canonical(nib.load(path))
+          def build(c,L,key,names,focus=None):
+              f=[float(z)/2 for z in c.header.get_zooms()[:3]]
+              d=zoom(np.asarray(c.dataobj,np.float32),f,order=1);L=zoom(L,f,order=0)
+              x,y,_=np.where(L>0)
+              b=(slice(max(x.min()-40,0),x.max()+41),slice(max(y.min()-50,0),y.max()+51));d=d[b];L=L[b]
+              X,Y,Z=L.shape;C=math.ceil(math.sqrt(Z*Y/X));R=math.ceil(Z/C)
+              def atlas(v,n,**k):
+                  o=Image.new('L',(X*C,Y*R))
+                  for z in range(Z):o.paste(Image.fromarray(v[:,:,z].T),((z%C)*X,(z//C)*Y))
+                  o.save(n,**k)
+              for n,lo,hi in (('soft',-160,240),('bone',-450,1350)):
+                  atlas((np.clip((d-lo)/(hi-lo),0,1)*255).astype(np.uint8),f'ct-{key}-{n}.jpg',quality=80)
+              atlas(L,f'ct-{key}-lab.png',optimize=True)
+              mid=[Z//2,Y//2,X//2]
+              if focus:
+                  w=np.where(L==focus);mid=[int(w[2].mean()),int(w[1].mean()),int(w[0].mean())];mid[2]=X-1-mid[2]
+                  mid=[mid[0],int(w[1].mean()),int(w[0].mean())]
+              json.dump({'dim':[X,Y,Z,C],'names':names,'mid':mid},open(f'ct-{key}.json','w'),ensure_ascii=False)
+              print('done',key,X,Y,Z)
+
+          # 1) female lower limbs
+          V='BoneHub/vsd-lower-extremities-seg';B='lower_extremity_ct/'
+          for i in range(1,26):
+              s=json.load(open(get(V,f'metadata/{i:03d}.json'))).get('subjectSnapshot',{})
+              if 'Female' in str(s.get('sex',s.get('gender',''))):break
+          else: raise SystemExit('no female leg case')
+          p=f'{i:03d}'
+          c=load(get(V,B+f'imagesTr/{p}_0000.nii.gz'))
+          L=np.asarray(load(get(V,B+f'labelsTr/{p}.nii.gz')).dataobj).astype(np.uint8)
+          AR={'sacrum':'العجز','hip':'عظم الورك','femur':'عظم الفخذ','patella':'الرضفة','tibia':'الظنبوب','fibula':'الشظية','talus':'القنزعي','calcaneus':'العقب','navicular':'الزورقي','cuboid':'النردي','cuneiform':'الإسفيني','metatarsal':'مشط القدم','phalan':'سلامية إصبع القدم','sesamoid':'عظم سمسماني'}
+          N={}
+          for name,n in json.load(open(get(V,B+'dataset.json')))['labels'].items():
+              if not int(n):continue
+              k=name.lower();ar=next((v for q,v in AR.items() if q in k),'عظم')
+              side=' (أيسر)' if re.search(r'(_l|left)$',k) else ' (أيمن)' if re.search(r'(_r|right)$',k) else ''
+              N[int(n)]=[ar+side,name.replace('_',' ')]
+          build(c,L,'flegs',N)
+
+          # 2) uterus: female abdominal CT from AMOS22
+          files=requests.get('https://zenodo.org/api/records/7262581',timeout=60).json()['files']
+          u=next(f for f in files if f['key'].endswith('.csv') and '0000' in f['key'])['links']['self']
+          rows=list(csv.DictReader(io.StringIO(requests.get(u,timeout=60).content.decode('utf-8-sig'))))
+          print('columns',list(rows[0]))
+          col=lambda *w:next(k for k in rows[0] if any(x in k.lower() for x in w))
+          ci,cs,ca=col('id'),col('sex'),col('age')
+          num=lambda v:int(re.sub(r'\D','',str(v)) or 999)
+          fem=sorted((num(r[ca]),num(r[ci])) for r in rows if r[cs].strip().upper().startswith('F') and num(r[ci])<507 and 18<=num(r[ca])<100)
+          R='YongchengYAO/AMOS22-Lite';have=list_repo_files(R,repo_type='dataset');tried=0
+          for age,cid in fem:
+              name=f'amos_{cid:04d}.nii.gz'
+              m=[h for h in have if h=='AMOS22-CT/Masks/'+name]
+              if not m:continue
+              L=np.asarray(load(get(R,m[0])).dataobj).astype(np.uint8)
+              img=load(get(R,'AMOS22-CT/Images/'+name))
+              ml=(L==15).sum()*np.prod(img.header.get_zooms()[:3])/1000
+              print('case',cid,age,'uterus ml',round(float(ml)));tried+=1
+              if 30<ml<250 and (L==14).any():break
+              if tried==12:raise SystemExit('no suitable uterus case')
+          else: raise SystemExit('no suitable uterus case')
+          U=[('الطحال','Spleen'),('الكلية اليمنى','Right kidney'),('الكلية اليسرى','Left kidney'),('المرارة','Gallbladder'),('المريء','Esophagus'),('الكبد','Liver'),('المعدة','Stomach'),('الأبهر','Aorta'),('الوريد الأجوف السفلي','Inferior vena cava'),('البنكرياس','Pancreas'),('الغدة الكظرية اليمنى','Right adrenal'),('الغدة الكظرية اليسرى','Left adrenal'),('العفج','Duodenum'),('المثانة','Urinary bladder'),('الرحم','Uterus')]
+          build(img,L,'uterus',{i+1:list(v) for i,v in enumerate(U)},focus=15)
+          PYEOF
+          python /tmp/fem.py
+      - name: commit new files only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add ct-flegs* ct-uterus*
+          git commit -m "Add female lower limbs and uterus CT" || exit 0
+          git pull --rebase
+          git push
