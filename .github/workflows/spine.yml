@@ -18,9 +18,21 @@ jobs:
           from scipy.ndimage import zoom,label
           from PIL import Image
           from remotezip import RemoteZip
-          files=requests.get('https://zenodo.org/api/records/22688334',timeout=60).json()['files']
+          import time
+          UA={'User-Agent':'Amjad-Radiology/1.0'}
+          def get_files():
+              for i in range(5):
+                  try:
+                      r=requests.get('https://zenodo.org/api/records/22688334',headers={**UA,'Accept':'application/json'},timeout=60)
+                      if r.ok:return r.json()['files']
+                      print('attempt',i+1,'status',r.status_code,r.text[:300],flush=True)
+                  except (requests.RequestException,ValueError,KeyError) as e:
+                      print('attempt',i+1,'error',repr(e),flush=True)
+                  if i<4:time.sleep(15*(i+1))
+              raise SystemExit('Zenodo did not return the file list')
+          files=get_files()
           print('files',[f['key'] for f in files])
-          z=RemoteZip(next(f for f in files if f['key'].endswith('.zip'))['links']['self'])
+          z=RemoteZip(next(f for f in files if f['key'].endswith('.zip'))['links']['self'],headers=UA)
           names=z.namelist()
           def load(n,tag):
               open(f'/tmp/{tag}.nii.gz','wb').write(z.read(n));return nib.as_closest_canonical(nib.load(f'/tmp/{tag}.nii.gz'))
@@ -101,4 +113,3 @@ jobs:
           git commit -m "Add spine MRI" || exit 0
           git pull --rebase
           git push
-      
