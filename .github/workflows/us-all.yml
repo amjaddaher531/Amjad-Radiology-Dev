@@ -1,0 +1,167 @@
+name: US images all
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - name: fetch images and optional motion
+        run: |
+          cat > /tmp/us_all.py <<'PYEOF'
+          import requests, json, os, re, time, io
+          from PIL import Image
+
+          API = 'https://commons.wikimedia.org/w/api.php'
+          H = {'User-Agent': 'Amjad-Radiology/1.0 (amjaddaher531@gmail.com)'}
+          Q = {
+              'liver': 'normal liver ultrasound',
+              'gallbladder': 'gallbladder ultrasound',
+              'kidney': 'normal kidney ultrasound',
+              'spleen': 'spleen ultrasound',
+              'pancreas': 'pancreas ultrasound',
+              'thyroid': 'normal thyroid ultrasound',
+              'bladder': 'urinary bladder ultrasound',
+              'uterus': 'normal uterus ultrasound',
+              'aorta': 'abdominal aorta ultrasound',
+              'testis': 'testicle ultrasound',
+              'ovary': 'ovary ultrasound',
+              'prostate': 'prostate ultrasound',
+              'carotid': 'carotid doppler ultrasound',
+              'heart': 'echocardiogram ultrasound',
+              'lung': 'lung ultrasound',
+              'breast': 'breast ultrasound',
+          }
+
+          os.makedirs('us/candidates', exist_ok=True)
+          out = []
+
+          def get(url, **k):
+              for i in range(4):
+                  r = requests.get(url, headers=H, timeout=60, **k)
+                  if r.ok:
+                      return r
+                  print('status', r.status_code, flush=True)
+                  time.sleep(10 * (i + 1))
+              r.raise_for_status()
+
+          for region, q in Q.items():
+              d = get(
+                  API,
+                  params={
+                      'action': 'query',
+                      'format': 'json',
+                      'generator': 'search',
+                      'gsrsearch': q + ' filetype:bitmap',
+                      'gsrnamespace': 6,
+                      'gsrlimit': 20,
+                      'prop': 'imageinfo',
+                      'iiprop': 'url|extmetadata',
+                      'iiurlwidth': 960,
+                  },
+              ).json()
+              pages = sorted(
+                  d.get('query', {}).get('pages', {}).values(),
+                  key=lambda p: p.get('index', 999999),
+              )
+              n = 0
+              for p in pages:
+                  ii_list = p.get('imageinfo') or []
+                  if not ii_list:
+                      continue
+                  ii = ii_list[0]
+                  m = ii.get('extmetadata', {})
+                  v = lambda k: re.sub('<[^>]+>', '', str(m.get(k, {}).get('value', ''))).strip()
+                  lic = v('LicenseShortName')
+                  if not re.match(r'(CC0|CC BY|Public domain)', lic, re.I):
+                      continue
+                  try:
+                      raw = get(ii.get('thumburl') or ii['url']).content
+                      im = Image.open(io.BytesIO(raw)).convert('RGB')
+                  except Exception as e:
+                      print('skip', p.get('title'), e)
+                      continue
+                  n += 1
+                  f = f'us/candidates/{region}-{n}.jpg'
+                  im.save(f, quality=85)
+                  out.append({
+                      'file': f,
+                      'type': 'image',
+                      'region': region,
+                      'title': p.get('title', ''),
+                      'credit': v('Artist'),
+                      'license': lic,
+                      'url': ii.get('descriptionurl', ''),
+                  })
+                  time.sleep(1)
+                  if n == 6:
+                      break
+
+              if region in ('heart', 'aorta', 'carotid'):
+                  gd = get(
+                      API,
+                      params={
+                          'action': 'query',
+                          'format': 'json',
+                          'generator': 'search',
+                          'gsrsearch': f'{q} filetype:gif',
+                          'gsrnamespace': 6,
+                          'gsrlimit': 6,
+                          'prop': 'imageinfo',
+                          'iiprop': 'url|extmetadata',
+                      },
+                  ).json()
+                  gpages = sorted(
+                      gd.get('query', {}).get('pages', {}).values(),
+                      key=lambda p: p.get('index', 999999),
+                  )
+                  for gp in gpages:
+                      gii = (gp.get('imageinfo') or [None])[0]
+                      if not gii or not gii.get('url', '').lower().endswith('.gif'):
+                          continue
+                      gm = gii.get('extmetadata', {})
+                      gv = lambda k: re.sub('<[^>]+>', '', str(gm.get(k, {}).get('value', ''))).strip()
+                      glic = gv('LicenseShortName')
+                      if not re.match(r'(CC0|CC BY|Public domain)', glic, re.I):
+                          continue
+                      try:
+                          graw = get(gii['url']).content
+                          if len(graw) > 8_000_000:
+                              continue
+                          gf = f'us/candidates/{region}-cine.gif'
+                          open(gf, 'wb').write(graw)
+                          out.append({
+                              'file': gf,
+                              'type': 'gif',
+                              'region': region,
+                              'title': gp.get('title', ''),
+                              'credit': gv('Artist'),
+                              'license': glic,
+                              'url': gii.get('descriptionurl', ''),
+                          })
+                          break
+                      except Exception as e:
+                          print('skip-gif', gp.get('title'), e)
+                          continue
+
+              print(region, n, flush=True)
+
+          with open('us/candidates.json', 'w', encoding='utf-8') as fp:
+              json.dump(out, fp, ensure_ascii=False, indent=1)
+          assert out, 'nothing downloaded'
+          PYEOF
+          python -u /tmp/us_all.py
+      - name: commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add us/
+          git commit -m "Add US candidate images and optional cine loops" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME:-main}" || true
+          git push
