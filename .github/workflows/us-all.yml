@@ -5,7 +5,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,12 +47,15 @@ jobs:
           done = {x.get('region') for x in out}
 
           def get(url, **k):
-              for i in range(4):
+              for i in range(6):
+                  time.sleep(5)
                   r = requests.get(url, headers=H, timeout=60, **k)
                   if r.ok:
                       return r
-                  print('status', r.status_code, flush=True)
-                  time.sleep(10 * (i + 1))
+                  ra = r.headers.get('retry-after', '')
+                  wait = int(ra) if ra.isdigit() else 30 * (i + 1)
+                  print('status', r.status_code, 'waiting', wait, flush=True)
+                  time.sleep(min(wait, 300))
               r.raise_for_status()
 
           for region, q in Q.items():
