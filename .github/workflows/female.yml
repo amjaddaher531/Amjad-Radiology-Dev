@@ -1,3 +1,4 @@
+
 name: CT female parts
 on: workflow_dispatch
 permissions:
@@ -10,14 +11,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install huggingface_hub nibabel numpy scipy pillow requests
+      - run: pip install huggingface_hub nibabel numpy scipy pillow requests remotezip
       - name: build images
         run: |
           cat > /tmp/fem.py <<'PYEOF'
           import os,io,csv,re,json,math,numpy as np,nibabel as nib,requests
           from scipy.ndimage import zoom
           from PIL import Image
-          from huggingface_hub import hf_hub_download,list_repo_files
+          from huggingface_hub import hf_hub_download
           def get(repo,p): return hf_hub_download(repo,p,repo_type='dataset')
           def load(path): return nib.as_closest_canonical(nib.load(path))
           def build(c,L,key,names,focus=None):
@@ -39,7 +40,7 @@ jobs:
                   mid=[mid[0],int(w[1].mean()),int(w[0].mean())]
               json.dump({'dim':[X,Y,Z,C],'names':names,'mid':mid},open(f'ct-{key}.json','w'),ensure_ascii=False)
               print('done',key,X,Y,Z)
-
+ 
           # 1) female lower limbs
           V='BoneHub/vsd-lower-extremities-seg';B='lower_extremity_ct/'
           for i in range(1,26):
@@ -57,7 +58,7 @@ jobs:
               side=' (أيسر)' if re.search(r'(_l|left)$',k) else ' (أيمن)' if re.search(r'(_r|right)$',k) else ''
               N[int(n)]=[ar+side,name.replace('_',' ')]
           build(c,L,'flegs',N)
-
+ 
           # 2) uterus: female abdominal CT from AMOS22 (a failure here must not block the legs)
           def uterus():
               files=requests.get('https://zenodo.org/api/records/7262581',timeout=60).json()['files']
@@ -67,24 +68,29 @@ jobs:
               ci,cs,ca=col('id'),col('sex'),col('age')
               num=lambda v:int(re.sub(r'\D','',str(v).split('.')[0]) or 999)
               fem=sorted((num(r[ca]),num(r[ci])) for r in rows if r[cs].strip().upper().startswith('F') and num(r[ci])<507)
-              R='YongchengYAO/AMOS22-Lite';have=list_repo_files(R,repo_type='dataset')
+              from remotezip import RemoteZip
+              zurl=next(f for f in files if f['key']=='amos22.zip')['links']['self']
+              z=RemoteZip(zurl);have=[n for n in z.namelist() if n.endswith('.nii.gz') and '__MACOSX' not in n]
+              def fetch(n):
+                  out='amos_'+('lab' if 'labels' in n else 'img')+'.nii.gz'
+                  open('/tmp/'+out,'wb').write(z.read(n));return load('/tmp/'+out)
               print('sample rows',[(r[ci],r[cs],r[ca]) for r in rows[:4]])
-              print('female CT rows',len(fem),'repo files',len(have),[h for h in have if 'nii' in h][:4])
+              print('female CT rows',len(fem),'zip files',len(have),have[:3])
               best=None;tried=0
               for age,cid in fem:
                   name=f'amos_{cid:04d}.nii.gz'
-                  m=[h for h in have if h.endswith(name) and re.search('mask|label',h,re.I)]
-                  i=[h for h in have if h.endswith(name) and re.search('image',h,re.I)]
+                  m=[h for h in have if h.endswith('/'+name) and '/labels' in h]
+                  i=[h for h in have if h.endswith('/'+name) and '/images' in h]
                   if not m or not i:continue
-                  L=np.asarray(load(get(R,m[0])).dataobj).astype(np.uint8)
-                  ml=float((L==15).sum()*np.prod(load(get(R,m[0])).header.get_zooms()[:3])/1000);tried+=1
+                  mk=fetch(m[0]);L=np.asarray(mk.dataobj).astype(np.uint8)
+                  ml=float((L==15).sum()*np.prod(mk.header.get_zooms()[:3])/1000);tried+=1
                   print('case',cid,age,'uterus ml',round(ml))
                   if 15<ml<400:
                       score=abs(ml-80)
                       if best is None or score<best[0]:best=(score,i[0],L)
                   if (best and best[0]<50) or tried>=25:break
               if not best:print('no suitable uterus case');return
-              img=load(get(R,best[1]));L=best[2]
+              img=fetch(best[1]);L=best[2]
               U=[('الطحال','Spleen'),('الكلية اليمنى','Right kidney'),('الكلية اليسرى','Left kidney'),('المرارة','Gallbladder'),('المريء','Esophagus'),('الكبد','Liver'),('المعدة','Stomach'),('الأبهر','Aorta'),('الوريد الأجوف السفلي','Inferior vena cava'),('البنكرياس','Pancreas'),('الغدة الكظرية اليمنى','Right adrenal'),('الغدة الكظرية اليسرى','Left adrenal'),('العفج','Duodenum'),('المثانة','Urinary bladder'),('الرحم','Uterus')]
               build(img,L,'uterus',{i+1:list(v) for i,v in enumerate(U)},focus=15)
           try: uterus()
