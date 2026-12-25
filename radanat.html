@@ -27,7 +27,7 @@ function pick(list){const d=document.createElement('div');d.className='pick';lis
 const EX={mrknee:['mr','رنين الركبة','Knee MRI',2,'soft'],mrspine:['mr','رنين العمود الفقري','Spine MRI',2,'soft'],legs:['m','CT الأطراف السفلية (رجل)','Lower limb CT (male)',1,'bone'],flegs:['f','CT الأطراف السفلية (امرأة)','Lower limb CT (female)',1,'bone'],uterus:['f','CT الحوض والرحم','Pelvis and uterus CT',2,'soft']};
 function goPart(k){fetch('ct-'+k+'.json').then(x=>{if(!x.ok)throw 0;return x.json()}).then(J=>{sex=k;D[k]=[...J.dim,J.mid];LG=J.names;cache={};idx=null;w=EX[k][4];p=EX[k][3];step=2;render()}).catch(()=>alert(t('ملفات هذا القسم غير مرفوعة بعد','This section is not uploaded yet')))}
 function render(){rc.innerHTML='';if(step){const b=document.createElement('button');b.className='lang';b.textContent=t('→ رجوع','← Back');b.onclick=()=>{step--;sel=0;if(sex=='mrspine'||sex=='mrknee')sex='mr';render()};rc.append(b)}
-const h=document.createElement('h3');h.textContent=step==0?t('اختر وسيلة التصوير','Choose a modality'):step==1?(sex=='mr'?t('اختر المنطقة','Choose a region'):t('اختر النموذج','Choose a model')):step==3?t('Ultrasound (أمواج فوق صوتية)','Ultrasound'):sex=='mr'?t('رنين الدماغ','Brain MRI'):EX[sex]?t(EX[sex][1],EX[sex][2]):t('CT من الرأس إلى أعلى الفخذ','CT, head to upper thigh');h.style.margin='12px 0';rc.append(h);
+const h=document.createElement('h3');h.textContent=step==0?t('اختر وسيلة التصوير','Choose a modality'):step==1?(sex=='mr'?t('اختر المنطقة','Choose a region'):t('اختر النموذج','Choose a model')):step==3?t('أمواج فوق صوتية (Ultrasound)','Ultrasound'):sex=='mr'?t('رنين الدماغ','Brain MRI'):EX[sex]?t(EX[sex][1],EX[sex][2]):t('CT من الرأس إلى أعلى الفخذ','CT, head to upper thigh');h.style.margin='12px 0';rc.append(h);
 const go=s=>()=>{sex=s;cache={};idx=null;step=2;render()};
 if(step==0)rc.append(pick([['CT',t('التصوير المقطعي','Computed tomography'),()=>{step=1;sex='m';w='soft';render()}],['X-ray'],['MRI',t('الرنين المغناطيسي','Magnetic resonance'),()=>{step=1;sex='mr';render()}],['Ultrasound',t('أمواج فوق صوتية','Ultrasound'),()=>{step=3;usRegion=null;usIdx=0;usShowName=false;render()}]]));
 else if(step==1&&sex=='mr')rc.append(pick([[t('الدماغ','Brain'),t('متاح','Available'),()=>{cache={};idx=null;w='t1';p=0;step=2;render()}],[t('العمود الفقري','Spine'),t('متاح','Available'),()=>goPart('mrspine')],[t('الركبة','Knee'),t('متاح','Available'),()=>goPart('mrknee')]]));else if(step==1)rc.append(pick([[t('رجل','Male'),t('74 سنة · يوجد ورم عظمي','74 years · bone tumor'),go('m')],[t('امرأة','Female'),t('78 سنة','78 years'),go('f')]]));
@@ -55,7 +55,7 @@ if(step!=3||!wait.isConnected)return;wait.remove();
 if(!Array.isArray(items)||!items.length){const p=document.createElement('p');p.textContent=t('لا توجد صور سونار متاحة بعد.','No ultrasound images available yet.');rc.append(p);return}
 const regions=[...new Set(items.map(x=>x.region).filter(Boolean))];
 if(!usRegion)usRegion=regions[0];
-rc.append(chips(regions.map(k=>[k,US_N[k]?US_N[k][1]:k]),usRegion,k=>{usRegion=k;usIdx=0;usShowName=false;render()}));
+rc.append(chips(regions.map(k=>[k,US_N[k]?t(US_N[k][0],US_N[k][1]):k]),usRegion,k=>{usRegion=k;usIdx=0;usShowName=false;render()}));
 const list=items.filter(x=>x.region===usRegion);
 if(usIdx>=list.length)usIdx=0;
 const box=document.createElement('div');
