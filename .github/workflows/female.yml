@@ -58,36 +58,46 @@ jobs:
               N[int(n)]=[ar+side,name.replace('_',' ')]
           build(c,L,'flegs',N)
 
-          # 2) uterus: female abdominal CT from AMOS22
-          files=requests.get('https://zenodo.org/api/records/7262581',timeout=60).json()['files']
-          u=next(f for f in files if f['key'].endswith('.csv') and '0000' in f['key'])['links']['self']
-          rows=list(csv.DictReader(io.StringIO(requests.get(u,timeout=60).content.decode('utf-8-sig'))))
-          print('columns',list(rows[0]))
-          col=lambda *w:next(k for k in rows[0] if any(x in k.lower() for x in w))
-          ci,cs,ca=col('id'),col('sex'),col('age')
-          num=lambda v:int(re.sub(r'\D','',str(v)) or 999)
-          fem=sorted((num(r[ca]),num(r[ci])) for r in rows if r[cs].strip().upper().startswith('F') and num(r[ci])<507 and 18<=num(r[ca])<100)
-          R='YongchengYAO/AMOS22-Lite';have=list_repo_files(R,repo_type='dataset');tried=0
-          for age,cid in fem:
-              name=f'amos_{cid:04d}.nii.gz'
-              m=[h for h in have if h=='AMOS22-CT/Masks/'+name]
-              if not m:continue
-              L=np.asarray(load(get(R,m[0])).dataobj).astype(np.uint8)
-              img=load(get(R,'AMOS22-CT/Images/'+name))
-              ml=(L==15).sum()*np.prod(img.header.get_zooms()[:3])/1000
-              print('case',cid,age,'uterus ml',round(float(ml)));tried+=1
-              if 30<ml<250 and (L==14).any():break
-              if tried==12:raise SystemExit('no suitable uterus case')
-          else: raise SystemExit('no suitable uterus case')
-          U=[('الطحال','Spleen'),('الكلية اليمنى','Right kidney'),('الكلية اليسرى','Left kidney'),('المرارة','Gallbladder'),('المريء','Esophagus'),('الكبد','Liver'),('المعدة','Stomach'),('الأبهر','Aorta'),('الوريد الأجوف السفلي','Inferior vena cava'),('البنكرياس','Pancreas'),('الغدة الكظرية اليمنى','Right adrenal'),('الغدة الكظرية اليسرى','Left adrenal'),('العفج','Duodenum'),('المثانة','Urinary bladder'),('الرحم','Uterus')]
-          build(img,L,'uterus',{i+1:list(v) for i,v in enumerate(U)},focus=15)
+          # 2) uterus: female abdominal CT from AMOS22 (a failure here must not block the legs)
+          def uterus():
+              files=requests.get('https://zenodo.org/api/records/7262581',timeout=60).json()['files']
+              u=next(f for f in files if f['key'].endswith('.csv') and '0000' in f['key'])['links']['self']
+              rows=list(csv.DictReader(io.StringIO(requests.get(u,timeout=60).content.decode('utf-8-sig'))))
+              col=lambda w:next(k for k in rows[0] if w in k.lower())
+              ci,cs,ca=col('id'),col('sex'),col('age')
+              num=lambda v:int(re.sub(r'\D','',str(v).split('.')[0]) or 999)
+              fem=sorted((num(r[ca]),num(r[ci])) for r in rows if r[cs].strip().upper().startswith('F') and num(r[ci])<507)
+              R='YongchengYAO/AMOS22-Lite';have=list_repo_files(R,repo_type='dataset')
+              print('sample rows',[(r[ci],r[cs],r[ca]) for r in rows[:4]])
+              print('female CT rows',len(fem),'repo files',len(have),[h for h in have if 'nii' in h][:4])
+              best=None;tried=0
+              for age,cid in fem:
+                  name=f'amos_{cid:04d}.nii.gz'
+                  m=[h for h in have if h.endswith(name) and re.search('mask|label',h,re.I)]
+                  i=[h for h in have if h.endswith(name) and re.search('image',h,re.I)]
+                  if not m or not i:continue
+                  L=np.asarray(load(get(R,m[0])).dataobj).astype(np.uint8)
+                  ml=float((L==15).sum()*np.prod(load(get(R,m[0])).header.get_zooms()[:3])/1000);tried+=1
+                  print('case',cid,age,'uterus ml',round(ml))
+                  if 15<ml<400:
+                      score=abs(ml-80)
+                      if best is None or score<best[0]:best=(score,i[0],L)
+                  if (best and best[0]<50) or tried>=25:break
+              if not best:print('no suitable uterus case');return
+              img=load(get(R,best[1]));L=best[2]
+              U=[('الطحال','Spleen'),('الكلية اليمنى','Right kidney'),('الكلية اليسرى','Left kidney'),('المرارة','Gallbladder'),('المريء','Esophagus'),('الكبد','Liver'),('المعدة','Stomach'),('الأبهر','Aorta'),('الوريد الأجوف السفلي','Inferior vena cava'),('البنكرياس','Pancreas'),('الغدة الكظرية اليمنى','Right adrenal'),('الغدة الكظرية اليسرى','Left adrenal'),('العفج','Duodenum'),('المثانة','Urinary bladder'),('الرحم','Uterus')]
+              build(img,L,'uterus',{i+1:list(v) for i,v in enumerate(U)},focus=15)
+          try: uterus()
+          except Exception as e:
+              import traceback;traceback.print_exc()
           PYEOF
           python /tmp/fem.py
       - name: commit new files only
         run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add ct-flegs* ct-uterus*
+          git add ct-flegs*
+          git add ct-uterus* || echo "no uterus files"
           git commit -m "Add female lower limbs and uterus CT" || exit 0
           git pull --rebase
           git push
