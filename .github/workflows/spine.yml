@@ -42,9 +42,21 @@ jobs:
               r=rows.get(s,{});txt=' '.join(str(v).lower() for v in r.values())
               return (0 if re.search('spine|lumbar',txt) else 1,0 if 'no_pathology' in txt else 1,s)
           best=None;good=0
-          for s in sorted(scans,key=pref)[:150]:
+          def txt(s):return ' '.join(str(v).lower() for v in rows.get(s,{}).values())
+          def age(s):
+              try:return float(rows[s]['age'])
+              except Exception:return 999
+          pcol=[k for k in (next(iter(rows.values())) if rows else []) if 'patho' in k.lower()]
+          if pcol:
+              print('pathology values',sorted({r[pcol[0]] for r in rows.values()})[:30])
+              pool=[s for s in scans if rows.get(s,{}).get(pcol[0],'').strip().lower() in ('no_pathology','no pathology','normal','none')]
+          else:pool=list(scans)
+          adults=[s for s in pool if 18<=age(s)<=40]
+          pool=sorted(adults or pool,key=lambda s:(0 if re.search('spine|lumbar',txt(s)) else 1,age(s),s))
+          print('healthy pool',len(pool),'pathology column',pcol)
+          for s in pool[:250]:
               d=seg(s,'intervertebral_discs');sac=seg(s,'sacrum');v=seg(s,'vertebrae')
-              if d is None or v is None or sac is None or d.sum()<300 or sac.sum()<300 or label(d)[1]<4:continue
+              if d is None or v is None or sac is None or d.sum()<300 or sac.sum()<300 or label(d)[1]<5 or label(v)[1]<6:continue
               h=load(scans[s],'mri');sp=h.header.get_zooms()[:3];ext=[a*b for a,b in zip(h.shape,sp)]
               if ext[2]>550 or min(h.shape)<10:continue
               score=(pref(s)[:2],sp[2]*sp[1]*sp[0]**.5)
@@ -77,7 +89,7 @@ jobs:
           g=(np.clip(a/np.percentile(a[a>0],99.3),0,1)*255).astype(np.uint8)
           atlas(g,'ct-mrspine-soft.jpg',quality=85);atlas(L,'ct-mrspine-lab.png',optimize=True)
           w=np.where(np.isin(L,[i for i,v in N.items() if v[1].startswith(('Vertebra','Disc'))]))
-          json.dump({'dim':[X,Y,Z,C],'names':N,'mid':[int(w[2].mean()),int(w[1].mean()),int(w[0].mean())]},open('ct-mrspine.json','w'),ensure_ascii=False)
+          json.dump({'case':s,'info':rows.get(s),'dim':[X,Y,Z,C],'names':N,'mid':[int(w[2].mean()),int(w[1].mean()),int(w[0].mean())]},open('ct-mrspine.json','w'),ensure_ascii=False)
           print('done spine',X,Y,Z,len(N))
           PYEOF
           python /tmp/spine.py
@@ -89,3 +101,4 @@ jobs:
           git commit -m "Add spine MRI" || exit 0
           git pull --rebase
           git push
+      
