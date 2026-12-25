@@ -1,0 +1,60 @@
+name: US images
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - name: fetch images
+        run: |
+          cat > /tmp/us.py <<'PYEOF'
+          import requests,json,os,re,time,io
+          from PIL import Image
+          API='https://commons.wikimedia.org/w/api.php'
+          H={'User-Agent':'Amjad-Radiology/1.0 (amjaddaher531@gmail.com)'}
+          Q={'liver':'normal liver ultrasound','gallbladder':'gallbladder ultrasound','kidney':'normal kidney ultrasound','spleen':'spleen ultrasound','pancreas':'pancreas ultrasound','thyroid':'normal thyroid ultrasound','bladder':'urinary bladder ultrasound','uterus':'normal uterus ultrasound','aorta':'abdominal aorta ultrasound','testis':'testicle ultrasound'}
+          os.makedirs('us/candidates',exist_ok=True)
+          out=[]
+          def get(url,**k):
+              for i in range(4):
+                  r=requests.get(url,headers=H,timeout=60,**k)
+                  if r.ok:return r
+                  print('status',r.status_code,flush=True);time.sleep(10*(i+1))
+              r.raise_for_status()
+          for region,q in Q.items():
+              d=get(API,params={'action':'query','format':'json','generator':'search','gsrsearch':q+' filetype:bitmap','gsrnamespace':6,'gsrlimit':20,'prop':'imageinfo','iiprop':'url|extmetadata','iiurlwidth':960}).json()
+              pages=sorted(d.get('query',{}).get('pages',{}).values(),key=lambda p:p['index'])
+              n=0
+              for p in pages:
+                  ii=p['imageinfo'][0];m=ii.get('extmetadata',{})
+                  v=lambda k:re.sub('<[^>]+>','',str(m.get(k,{}).get('value',''))).strip()
+                  lic=v('LicenseShortName')
+                  if not re.match(r'(CC0|CC BY|Public domain)',lic,re.I):continue
+                  try:
+                      im=Image.open(io.BytesIO(get(ii.get('thumburl') or ii['url']).content)).convert('RGB')
+                  except Exception as e:
+                      print('skip',p['title'],e);continue
+                  n+=1;f=f'us/candidates/{region}-{n}.jpg';im.save(f,quality=85)
+                  out.append({'file':f,'region':region,'title':p['title'],'credit':v('Artist'),'license':lic,'url':ii['descriptionurl']})
+                  time.sleep(1)
+                  if n==6:break
+              print(region,n,flush=True)
+          json.dump(out,open('us/candidates.json','w'),ensure_ascii=False,indent=1)
+          assert out,'nothing downloaded'
+          PYEOF
+          python -u /tmp/us.py
+      - name: commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add us/
+          git commit -m "Add US candidate images" || exit 0
+          git pull --rebase
+          git push
