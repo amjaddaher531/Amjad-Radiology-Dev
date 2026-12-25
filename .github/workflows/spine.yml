@@ -1,0 +1,91 @@
+name: MRI spine
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install nibabel numpy scipy pillow requests remotezip
+      - name: build images
+        run: |
+          cat > /tmp/spine.py <<'PYEOF'
+          import io,csv,re,json,math,numpy as np,nibabel as nib,requests
+          from scipy.ndimage import zoom,label
+          from PIL import Image
+          from remotezip import RemoteZip
+          files=requests.get('https://zenodo.org/api/records/22688334',timeout=60).json()['files']
+          print('files',[f['key'] for f in files])
+          z=RemoteZip(next(f for f in files if f['key'].endswith('.zip'))['links']['self'])
+          names=z.namelist()
+          def load(n,tag):
+              open(f'/tmp/{tag}.nii.gz','wb').write(z.read(n));return nib.as_closest_canonical(nib.load(f'/tmp/{tag}.nii.gz'))
+          meta=[n for n in names if n.endswith('meta.csv')]
+          rows={}
+          if meta:
+              t=z.read(meta[0]).decode('utf-8-sig');d=';' if t.split('\n')[0].count(';') else ','
+              for r in csv.DictReader(io.StringIO(t),delimiter=d):rows[r[list(r)[0]]]=r
+              print('columns',list(next(iter(rows.values()))))
+          scans={}
+          for n in names:
+              m=re.search(r'(s\d+)/mri\.nii\.gz$',n)
+              if m:scans[m.group(1)]=n
+          print('scans',len(scans))
+          def seg(s,part):
+              n=scans[s].replace('mri.nii.gz',f'segmentations/{part}.nii.gz')
+              return np.asarray(load(n,'seg').dataobj)>0 if n in names else None
+          def pref(s):
+              r=rows.get(s,{});txt=' '.join(str(v).lower() for v in r.values())
+              return (0 if re.search('spine|lumbar',txt) else 1,0 if 'no_pathology' in txt else 1,s)
+          best=None;good=0
+          for s in sorted(scans,key=pref)[:150]:
+              d=seg(s,'intervertebral_discs');sac=seg(s,'sacrum');v=seg(s,'vertebrae')
+              if d is None or v is None or sac is None or d.sum()<300 or sac.sum()<300 or label(d)[1]<4:continue
+              h=load(scans[s],'mri');sp=h.header.get_zooms()[:3];ext=[a*b for a,b in zip(h.shape,sp)]
+              if ext[2]>550 or min(h.shape)<10:continue
+              score=(pref(s)[:2],sp[2]*sp[1]*sp[0]**.5)
+              if best is None or score<best[0]:best=(score,s,sp)
+              good+=1
+              if good>=12:break
+          assert best,'no suitable spine scan'
+          s=best[1];print('picked',s,best[2],rows.get(s))
+          h=load(scans[s],'mri');a=np.asarray(h.dataobj,np.float32);f=[float(v)/1.0 for v in h.header.get_zooms()[:3]]
+          a=zoom(a,f,order=1)
+          L=np.zeros(a.shape,np.uint8);N={}
+          def put(mask,ar,en):
+              i=len(N)+1;L[zoom(mask.astype(np.uint8),f,order=0)>0]=i;N[i]=[ar,en]
+          for part,ar,en in (('spinal_cord','الحبل الشوكي','Spinal cord'),('sacrum','العجز','Sacrum'),('aorta','الأبهر','Aorta'),('inferior_vena_cava','الوريد الأجوف السفلي','Inferior vena cava'),('kidney_left','الكلية اليسرى','Left kidney'),('kidney_right','الكلية اليمنى','Right kidney'),('liver','الكبد','Liver'),('spleen','الطحال','Spleen'),('urinary_bladder','المثانة','Urinary bladder'),('autochthon_left','عضلات الظهر (أيسر)','Left back muscles'),('autochthon_right','عضلات الظهر (أيمن)','Right back muscles'),('iliopsoas_left','الحرقفية القطنية (أيسر)','Left iliopsoas'),('iliopsoas_right','الحرقفية القطنية (أيمن)','Right iliopsoas')):
+              m=seg(s,part)
+              if m is not None and m.any():put(m,ar,en)
+          # name vertebrae and discs by level, counting up from the sacrum
+          def levels(part):
+              m=seg(s,part);c,n=label(m);k=[(np.where(c==i)[2].mean(),c==i) for i in range(1,n+1) if (c==i).sum()>200]
+              return [x[1] for x in sorted(k,key=lambda x:x[0])]
+          V=['L5','L4','L3','L2','L1']+[f'T{i}' for i in range(12,0,-1)]+[f'C{i}' for i in range(7,0,-1)]
+          for i,m in enumerate(levels('vertebrae')[:len(V)]):put(m,'الفقرة '+V[i]+' (تقريبي)','Vertebra '+V[i]+' (approx.)')
+          for i,m in enumerate(levels('intervertebral_discs')[:len(V)]):
+              nm=V[i]+'-'+('S1' if i==0 else V[i-1]);put(m,'القرص '+nm+' (تقريبي)','Disc '+nm+' (approx.)')
+          X,Y,Z=a.shape;C=math.ceil(math.sqrt(Z*Y/X));R=math.ceil(Z/C)
+          def atlas(v,n,**k):
+              o=Image.new('L',(X*C,Y*R))
+              for i in range(Z):o.paste(Image.fromarray(v[:,:,i].T),((i%C)*X,(i//C)*Y))
+              o.save(n,**k)
+          g=(np.clip(a/np.percentile(a[a>0],99.3),0,1)*255).astype(np.uint8)
+          atlas(g,'ct-mrspine-soft.jpg',quality=85);atlas(L,'ct-mrspine-lab.png',optimize=True)
+          w=np.where(np.isin(L,[i for i,v in N.items() if v[1].startswith(('Vertebra','Disc'))]))
+          json.dump({'dim':[X,Y,Z,C],'names':N,'mid':[int(w[2].mean()),int(w[1].mean()),int(w[0].mean())]},open('ct-mrspine.json','w'),ensure_ascii=False)
+          print('done spine',X,Y,Z,len(N))
+          PYEOF
+          python /tmp/spine.py
+      - name: commit new files only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add ct-mrspine*
+          git commit -m "Add spine MRI" || exit 0
+          git pull --rebase
+          git push
