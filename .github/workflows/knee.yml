@@ -1,0 +1,96 @@
+
+name: MRI knee
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install nibabel numpy scipy pillow requests remotezip huggingface_hub
+      - name: build images
+        run: |
+          cat > /tmp/knee.py <<'PYEOF'
+          import io,re,csv,json,math,zipfile,numpy as np,nibabel as nib
+          from scipy.ndimage import zoom
+          from PIL import Image
+          from huggingface_hub import HfApi,hf_hub_download,hf_hub_url
+          from remotezip import RemoteZip
+          REPO='YongchengYAO/OAIZIB-CM'
+          files=HfApi().list_repo_files(REPO,repo_type='dataset')
+          print('repo files',len(files),files[:15])
+          def get(p):return hf_hub_download(REPO,p,repo_type='dataset')
+          def zips(word):return [f for f in files if f.endswith('.zip') and word in f]
+          # pick a case with the lowest KL grade (healthiest)
+          kl={}
+          def read_table(name,data):
+              rows=list(csv.DictReader(io.StringIO(data.decode('utf-8-sig',errors='ignore'))))
+              if not rows:return
+              cols=list(rows[0]);k=[c for c in cols if 'kl' in c.lower()];i=[c for c in cols if re.search('id|case|name|file',c.lower())]
+              print('table',name,cols)
+              if k and i:
+                  for r in rows:
+                      m=re.search(r'oaizib_(\d+)',r[i[0]] or '')
+                      try:
+                          if m:kl[m.group(1)]=float(r[k[0]])
+                      except ValueError:pass
+          for f in files:
+              if f.endswith('.csv'):read_table(f,open(get(f),'rb').read())
+          for f in zips('info'):
+              z=zipfile.ZipFile(get(f));print(f,z.namelist()[:10])
+              for n in z.namelist():
+                  if n.endswith('.csv'):read_table(n,z.read(n))
+          # collect image/label entries, either loose files or inside zips
+          def index(kind):
+              out={}
+              pat=re.compile(kind+r'(Tr|Ts)/oaizib_(\d+)(_0000)?\.nii\.gz$')
+              for f in files:
+                  m=pat.search(f)
+                  if m:out[m.group(2)]=(None,f)
+              if not out:
+                  for zname in [kind+'Ts.zip',kind+'Tr.zip']:
+                      for f in [f for f in files if f.endswith(zname)]:
+                          z=RemoteZip(hf_hub_url(REPO,f,repo_type='dataset'),timeout=120)
+                          for n in z.namelist():
+                              m=re.search(r'oaizib_(\d+)(_0000)?\.nii\.gz$',n)
+                              if m:out[m.group(1)]=(z,n)
+              return out
+          imgs,labs=index('images'),index('labels')
+          ids=sorted(set(imgs)&set(labs),key=lambda c:(kl.get(c,9),c))
+          assert ids,'no image/label pairs found'
+          case=ids[0];print('picked',case,'KL',kl.get(case),'of',len(ids),flush=True)
+          def load(entry,tag):
+              z,n=entry
+              p=f'/tmp/{tag}.nii.gz'
+              open(p,'wb').write(z.read(n) if z else open(get(n),'rb').read())
+              return nib.as_closest_canonical(nib.load(p))
+          h=load(imgs[case],'img');l=load(labs[case],'lab')
+          f=[float(v)/0.7 for v in h.header.get_zooms()[:3]]
+          a=zoom(np.asarray(h.dataobj,np.float32),f,order=1)
+          L=zoom(np.asarray(l.dataobj).astype(np.uint8),f,order=0)
+          N={1:['عظم الفخذ','Femur'],2:['غضروف الفخذ','Femoral cartilage'],3:['عظم الظنبوب','Tibia'],4:['غضروف الظنبوب الإنسي','Medial tibial cartilage'],5:['غضروف الظنبوب الوحشي','Lateral tibial cartilage']}
+          X,Y,Z=a.shape;C=math.ceil(math.sqrt(Z*Y/X));R=math.ceil(Z/C)
+          def atlas(v,n,**k):
+              o=Image.new('L',(X*C,Y*R))
+              for i in range(Z):o.paste(Image.fromarray(v[:,:,i].T),((i%C)*X,(i//C)*Y))
+              o.save(n,**k)
+          g=(np.clip(a/np.percentile(a[a>0],99.3),0,1)*255).astype(np.uint8)
+          atlas(g,'ct-mrknee-soft.jpg',quality=85);atlas(L,'ct-mrknee-lab.png',optimize=True)
+          w=np.where(L>0)
+          json.dump({'case':case,'info':{'KL':kl.get(case)},'dim':[X,Y,Z,C],'names':N,'mid':[int(w[2].mean()),int(w[1].mean()),int(w[0].mean())]},open('ct-mrknee.json','w'),ensure_ascii=False)
+          print('done knee',X,Y,Z)
+          PYEOF
+          python -u /tmp/knee.py
+      - name: commit new files only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add ct-mrknee*
+          git commit -m "Add knee MRI" || exit 0
+          git pull --rebase
+          git push
