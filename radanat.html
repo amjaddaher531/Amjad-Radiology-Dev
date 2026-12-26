@@ -48,7 +48,7 @@ const m=(sex=='mr'?M:EX[sex]?LG:N)[sel];info.innerHTML=m?'<h3>'+m[en()?1:0]+'</h
 const fit=Math.min(rc.clientWidth-18,innerHeight*.65*W/H);c.style.width=fit+'px';c.style.height=fit*H/W+'px';
 s.oninput=()=>{idx[p]=+s.value;draw()};c.onclick=e=>{const r=c.getBoundingClientRect();sel=Lb[at(Math.floor((e.clientX-r.left)/r.width*W),Math.floor((e.clientY-r.top)/r.height*H))]||0;draw()};draw()},()=>wait.textContent=t('تعذّر تحميل الصور. تأكد أن كل الملفات مرفوعة.','Images failed to load. Check that all files are uploaded.'))}
 function usViewer(){
-const loadUs=galCache[gal]?Promise.resolve(galCache[gal]):fetch(gal+'/candidates.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>(galCache[gal]=d));
+const loadUs=galCache[gal]?Promise.resolve(galCache[gal]):fetch(gal=='xray'?'xray-list.json':gal+'/candidates.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>(galCache[gal]=d));
 const wait=document.createElement('p');wait.textContent=t('جارٍ تحميل صور السونار…','Loading ultrasound images…');rc.append(wait);
 loadUs.then(items=>{
 if(step!=3||!wait.isConnected)return;wait.remove();
