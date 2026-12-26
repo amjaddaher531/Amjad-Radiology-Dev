@@ -1,0 +1,69 @@
+name: Xray images
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - name: fetch images
+        run: |
+          cat > /tmp/xray.py <<'PYEOF'
+          import requests,json,os,re,time,io
+          from PIL import Image
+          API='https://commons.wikimedia.org/w/api.php'
+          H={'User-Agent':'Amjad-Radiology/1.0 (amjaddaher531@gmail.com)'}
+          Q={'chest-pa':['normal chest radiograph PA','normal chest x-ray'],'chest-lat':['normal chest x-ray lateral'],
+          'abdomen-ap':['normal abdominal x-ray supine','KUB radiograph'],'pelvis-ap':['normal pelvis x-ray'],
+          'skull-ap':['skull x-ray AP normal'],'skull-lat':['skull x-ray lateral normal'],
+          'cspine-ap':['cervical spine x-ray AP'],'cspine-lat':['cervical spine x-ray lateral normal'],
+          'tspine':['thoracic spine x-ray'],'lspine-ap':['lumbar spine x-ray AP'],'lspine-lat':['lumbar spine x-ray lateral normal'],
+          'shoulder':['normal shoulder x-ray'],'elbow':['normal elbow x-ray'],'wrist':['normal wrist x-ray'],'hand':['normal hand x-ray'],
+          'hip':['normal hip x-ray'],'knee':['normal knee x-ray'],'ankle':['normal ankle x-ray'],'foot':['normal foot x-ray']}
+          BAD=re.compile(r'fractur|dislocat|cancer|carcinoma|tumou?r|cyst|stone|calculi|metasta|arthritis|pneumo|effusion|implant|prosthes|screw|scolio|foreign|\b(cat|dog)\b|feline|canine|veterinar',re.I)
+          os.makedirs('xray/review',exist_ok=True)
+          out=[];seen=set()
+          def get(url,**k):
+              for i in range(6):
+                  time.sleep(5)
+                  r=requests.get(url,headers=H,timeout=60,**k)
+                  if r.ok:return r
+                  ra=r.headers.get('retry-after','');wait=min(int(ra) if ra.isdigit() else 30*(i+1),300)
+                  print('status',r.status_code,'waiting',wait,flush=True);time.sleep(wait)
+              r.raise_for_status()
+          for region,queries in Q.items():
+              n=0
+              for q in queries:
+                  if n>=8:break
+                  try:
+                      d=get(API,params={'action':'query','format':'json','generator':'search','gsrsearch':q+' filetype:bitmap','gsrnamespace':6,'gsrlimit':40,'prop':'imageinfo','iiprop':'url|extmetadata','iiurlwidth':960}).json()
+                      for p in sorted(d.get('query',{}).get('pages',{}).values(),key=lambda p:p['index']):
+                          if n>=8:break
+                          if p['title'] in seen or BAD.search(p['title']):continue
+                          ii=p['imageinfo'][0];m=ii.get('extmetadata',{})
+                          v=lambda k:re.sub('<[^>]+>','',str(m.get(k,{}).get('value',''))).strip()
+                          if not re.match(r'(CC0|CC BY|Public domain)',v('LicenseShortName'),re.I):continue
+                          seen.add(p['title'])
+                          try:im=Image.open(io.BytesIO(get(ii.get('thumburl') or ii['url']).content)).convert('RGB')
+                          except Exception as e:print('skip',p['title'],e);continue
+                          n+=1;f=f'xray/review/{region}-{n}.jpg';im.save(f,quality=85)
+                          out.append({'file':f,'type':'image','region':region,'title':p['title'],'credit':v('Artist'),'license':v('LicenseShortName'),'url':ii['descriptionurl']})
+                  except Exception as e:print('FAILED',region,q,repr(e),flush=True)
+              print(region,n,flush=True)
+              json.dump(out,open('xray/review.json','w'),ensure_ascii=False,indent=1)
+          PYEOF
+          python -u /tmp/xray.py
+      - name: commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add xray/
+          git commit -m "Add xray images" || exit 0
+          git pull --rebase
+          git push
