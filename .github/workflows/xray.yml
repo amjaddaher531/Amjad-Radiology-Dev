@@ -19,19 +19,13 @@ jobs:
           from PIL import Image
           API='https://commons.wikimedia.org/w/api.php'
           H={'User-Agent':'Amjad-Radiology/1.0 (amjaddaher531@gmail.com)'}
-          Q={'chest-pa':['normal chest radiograph PA','normal chest x-ray'],'chest-lat':['normal chest x-ray lateral'],
-          'abdomen-ap':['normal abdominal x-ray supine','KUB radiograph'],'pelvis-ap':['normal pelvis x-ray'],
-          'skull-ap':['skull x-ray AP normal'],'skull-lat':['skull x-ray lateral normal'],
-          'cspine-ap':['cervical spine x-ray AP'],'cspine-lat':['cervical spine x-ray lateral normal'],
-          'tspine':['thoracic spine x-ray'],'lspine-ap':['lumbar spine x-ray AP'],'lspine-lat':['lumbar spine x-ray lateral normal'],
-          'shoulder':['normal shoulder x-ray'],'elbow':['normal elbow x-ray'],'wrist':['normal wrist x-ray'],'hand':['normal hand x-ray'],
-          'hip':['normal hip x-ray'],'knee':['normal knee x-ray'],'ankle':['normal ankle x-ray'],'foot':['normal foot x-ray']}
+          Q={'chest-pa': ['chest radiograph PA', 'Thorax Roentgen pa', 'chest x-ray'], 'chest-lat': ['chest radiograph lateral', 'Thorax Roentgen seitlich'], 'abdomen-ap': ['abdomen radiograph', 'abdominal x-ray'], 'skull-ap': ['skull radiograph frontal', 'Schaedel Roentgen'], 'skull-lat': ['skull radiograph lateral'], 'cspine-ap': ['cervical spine radiograph AP', 'HWS ap'], 'cspine-lat': ['cervical spine radiograph lateral', 'HWS seitlich'], 'tspine': ['thoracic spine radiograph', 'BWS Roentgen'], 'lspine-lat': ['lumbar spine radiograph lateral', 'LWS seitlich'], 'shoulder': ['shoulder radiograph', 'X-ray of shoulder'], 'elbow': ['elbow radiograph', 'X-ray of elbow'], 'ankle': ['ankle radiograph', 'X-ray of ankle'], 'foot': ['foot radiograph', 'X-ray of foot']}
           BAD=re.compile(r'fractur|dislocat|cancer|carcinoma|tumou?r|cyst|stone|calculi|metasta|arthritis|pneumo|effusion|implant|prosthes|screw|scolio|foreign|\b(cat|dog)\b|feline|canine|veterinar',re.I)
           os.makedirs('xray/review',exist_ok=True)
           out=[];seen=set()
           def get(url,**k):
               for i in range(6):
-                  time.sleep(5)
+                  time.sleep(10)
                   r=requests.get(url,headers=H,timeout=60,**k)
                   if r.ok:return r
                   ra=r.headers.get('retry-after','');wait=min(int(ra) if ra.isdigit() else 30*(i+1),300)
