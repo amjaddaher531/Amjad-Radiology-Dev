@@ -1,344 +1,407 @@
 [
  {
-  "file": "xray/review/abdomen-ap-1.jpg",
+  "file": "xray/review/chest-pa-1.jpg",
   "type": "image",
-  "region": "abdomen-ap",
-  "title": "File:Leech scoring areas.jpg",
-  "credit": "Mikael Häggström and Nevit Dilmen",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Leech_scoring_areas.jpg"
+  "region": "chest-pa",
+  "title": "File:Rectilinear scan and chest X-ray fusion.png",
+  "credit": "Hicks R, Lau E, Binns D",
+  "license": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Rectilinear_scan_and_chest_X-ray_fusion.png"
  },
  {
-  "file": "xray/review/abdomen-ap-2.jpg",
+  "file": "xray/review/chest-pa-2.jpg",
   "type": "image",
-  "region": "abdomen-ap",
-  "title": "File:Medical X-Ray imaging UEI07 nevit.jpg",
+  "region": "chest-pa",
+  "title": "File:Boy chest x-ray pic.jpg",
+  "credit": "Mahdi2ha",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Boy_chest_x-ray_pic.jpg"
+ },
+ {
+  "file": "xray/review/chest-pa-3.jpg",
+  "type": "image",
+  "region": "chest-pa",
+  "title": "File:Chest x-ray - posteroanterior view.jpg",
+  "credit": "O'Dea",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_x-ray_-_posteroanterior_view.jpg"
+ },
+ {
+  "file": "xray/review/chest-pa-4.jpg",
+  "type": "image",
+  "region": "chest-pa",
+  "title": "File:Colonic cut off sign on chest X-ray.jpg",
+  "credit": "Cerevisae",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Colonic_cut_off_sign_on_chest_X-ray.jpg"
+ },
+ {
+  "file": "xray/review/chest-pa-5.jpg",
+  "type": "image",
+  "region": "chest-pa",
+  "title": "File:Chest X-ray 1300275.JPG",
   "credit": "Nevit Dilmen (talk)",
   "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_UEI07_nevit.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_1300275.JPG"
  },
  {
-  "file": "xray/review/pelvis-ap-1.jpg",
+  "file": "xray/review/chest-pa-6.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of the pelvis of a 22 months old male - Lauenstein.jpg",
+  "region": "chest-pa",
+  "title": "File:Human chest x-ray, adult male, with central venous catheter.jpg",
+  "credit": "A medical image produced in the course of obtaining a diagnosis. Not a copyrightable work in the country of origin (Poland).",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Human_chest_x-ray,_adult_male,_with_central_venous_catheter.jpg"
+ },
+ {
+  "file": "xray/review/chest-pa-7.jpg",
+  "type": "image",
+  "region": "chest-pa",
+  "title": "File:Normal PA chest x-ray (5414485536).jpg",
+  "credit": "Yale Rosen from USA",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_PA_chest_x-ray_(5414485536).jpg"
+ },
+ {
+  "file": "xray/review/chest-pa-8.jpg",
+  "type": "image",
+  "region": "chest-pa",
+  "title": "File:Chest x-ray.jpg",
+  "credit": "Aidan Jones from Oxford, U.K.",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_x-ray.jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-1.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Bed sheets artifact on lateral chest radiograph.jpg",
   "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
   "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_22_months_old_male_-_Lauenstein.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Bed_sheets_artifact_on_lateral_chest_radiograph.jpg"
  },
  {
-  "file": "xray/review/pelvis-ap-2.jpg",
+  "file": "xray/review/chest-lat-2.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of the pelvis of a 22 months old male - anteroposterior.jpg",
+  "region": "chest-lat",
+  "title": "File:Normal posteroanterior (PA) chest radiograph (X-ray).jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-3.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Normal lateral chest radiograph (X-ray).jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-4.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Chest radiograph of a lung with Kerley B lines - lateral.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_lateral.jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-5.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Chest radiograph of a lung with Kerley B lines.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines.jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-6.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Chest radiograph with signs of congestive heart failure - annotated.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_with_signs_of_congestive_heart_failure_-_annotated.jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-7.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Chest radiograph of a lung with Kerley B lines - annotated.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_annotated.jpg"
+ },
+ {
+  "file": "xray/review/chest-lat-8.jpg",
+  "type": "image",
+  "region": "chest-lat",
+  "title": "File:Chest radiograph in influensa and H influenzae, lateral.jpg",
   "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
   "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_22_months_old_male_-_anteroposterior.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_in_influensa_and_H_influenzae,_lateral.jpg"
  },
  {
-  "file": "xray/review/pelvis-ap-3.jpg",
+  "file": "xray/review/cspine-ap-1.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of the pelvis of a 3 year old male - case 2 - anteroposterior.jpg",
-  "credit": "Staff at the Department of Radiology, UC San Diego Health.",
+  "region": "cspine-ap",
+  "title": "File:Sprengel-Deformitaet mit Os omocervicale 8M - HWS CR ap - 001.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sprengel-Deformitaet_mit_Os_omocervicale_8M_-_HWS_CR_ap_-_001.jpg"
+ },
+ {
+  "file": "xray/review/cspine-ap-2.jpg",
+  "type": "image",
+  "region": "cspine-ap",
+  "title": "File:Halbwirbel HWS - Roe ap.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Halbwirbel_HWS_-_Roe_ap.jpg"
+ },
+ {
+  "file": "xray/review/cspine-ap-3.jpg",
+  "type": "image",
+  "region": "cspine-ap",
+  "title": "File:Bogenspalten HWS 42jw - Roe ap.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bogenspalten_HWS_42jw_-_Roe_ap.jpg"
+ },
+ {
+  "file": "xray/review/cspine-ap-4.jpg",
+  "type": "image",
+  "region": "cspine-ap",
+  "title": "File:WWII Hughes H-4 Hercules.jpg",
+  "credit": "SDASM Archives",
   "license": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_3_year_old_male_-_case_2_-_anteroposterior.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:WWII_Hughes_H-4_Hercules.jpg"
  },
  {
-  "file": "xray/review/pelvis-ap-4.jpg",
+  "file": "xray/review/cspine-ap-5.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of the pelvis of a 3 year old male - case 1 - anteroposterior.jpg",
-  "credit": "Staff at the Department of Radiology, UC San Diego Health.",
-  "license": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_3_year_old_male_-_case_1_-_anteroposterior.jpg"
+  "region": "cspine-ap",
+  "title": "File:PIIGS Mk 4 map.png",
+  "credit": "The original uploader was Snow storm in Eastern Asia at English Wikipedia.",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png"
  },
  {
-  "file": "xray/review/pelvis-ap-5.jpg",
+  "file": "xray/review/cspine-lat-1.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of the pelvis of a 3 year old male - case 3 - anteroposterior.jpg",
-  "credit": "Staff at the Department of Radiology, UC San Diego Health.",
-  "license": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_3_year_old_male_-_case_3_-_anteroposterior.jpg"
+  "region": "cspine-lat",
+  "title": "File:HWS seitlich 1.png",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HWS_seitlich_1.png"
  },
  {
-  "file": "xray/review/pelvis-ap-6.jpg",
+  "file": "xray/review/cspine-lat-2.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of pelvis with total arthroplasty.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication. The consent also included mentioning occupation, age, sex, and clinical history.",
+  "region": "cspine-lat",
+  "title": "File:HWS seitlich Annotation.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HWS_seitlich_Annotation.jpg"
+ },
+ {
+  "file": "xray/review/cspine-lat-3.jpg",
+  "type": "image",
+  "region": "cspine-lat",
+  "title": "File:HWS seitlich.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HWS_seitlich.jpg"
+ },
+ {
+  "file": "xray/review/cspine-lat-4.jpg",
+  "type": "image",
+  "region": "cspine-lat",
+  "title": "File:Spondylometaphysaere Dysplasie Typ Koslowski - Platyspondylie der HWS 14M - CR seitlich - 001.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Spondylometaphysaere_Dysplasie_Typ_Koslowski_-_Platyspondylie_der_HWS_14M_-_CR_seitlich_-_001.jpg"
+ },
+ {
+  "file": "xray/review/cspine-lat-5.jpg",
+  "type": "image",
+  "region": "cspine-lat",
+  "title": "File:Blockwirbel obere HWS - Roe seitlich.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Blockwirbel_obere_HWS_-_Roe_seitlich.jpg"
+ },
+ {
+  "file": "xray/review/cspine-lat-6.jpg",
+  "type": "image",
+  "region": "cspine-lat",
+  "title": "File:Membranstenose des Oesophagus 68M - RF seitlich und schraeg - 001.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Membranstenose_des_Oesophagus_68M_-_RF_seitlich_und_schraeg_-_001.jpg"
+ },
+ {
+  "file": "xray/review/cspine-lat-7.jpg",
+  "type": "image",
+  "region": "cspine-lat",
+  "title": "File:Membranstenose des Oesophagus 68M - RF seitlich und schraeg - 001 - Annotation.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Membranstenose_des_Oesophagus_68M_-_RF_seitlich_und_schraeg_-_001_-_Annotation.jpg"
+ },
+ {
+  "file": "xray/review/cspine-lat-8.jpg",
+  "type": "image",
+  "region": "cspine-lat",
+  "title": "File:Normal atlanto-dental joint on X-ray.jpg",
+  "credit": "Hellerhoff, derivative by Mikael Häggström",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_atlanto-dental_joint_on_X-ray.jpg"
+ },
+ {
+  "file": "xray/review/ankle-1.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - frontal.jpg",
+  "credit": "Mikael Häggström",
   "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_pelvis_with_total_arthroplasty.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg"
  },
  {
-  "file": "xray/review/pelvis-ap-7.jpg",
+  "file": "xray/review/ankle-2.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of a normal hip.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - lateral.jpg",
+  "credit": "Mikael Häggström",
   "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg"
  },
  {
-  "file": "xray/review/pelvis-ap-8.jpg",
+  "file": "xray/review/ankle-3.jpg",
   "type": "image",
-  "region": "pelvis-ap",
-  "title": "File:X-ray of the pelvis of a 9 year old female - case 1 - anteroposterior.jpg",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - lateral oblique.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral_oblique.jpg"
+ },
+ {
+  "file": "xray/review/ankle-4.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - 15 degrees internal rotation.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_15_degrees_internal_rotation.jpg"
+ },
+ {
+  "file": "xray/review/ankle-5.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:Ankle Right x-ray 0002 - no info.jpg",
+  "credit": "Eric Schmuttenmaer",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ankle_Right_x-ray_0002_-_no_info.jpg"
+ },
+ {
+  "file": "xray/review/ankle-6.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of the ankle of a 9 year old female - case 1 - anteroposterior.jpg",
   "credit": "Staff at the Department of Radiology, UC San Diego Health.",
   "license": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_a_9_year_old_female_-_case_1_-_anteroposterior.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_ankle_of_a_9_year_old_female_-_case_1_-_anteroposterior.jpg"
  },
  {
-  "file": "xray/review/skull-lat-1.jpg",
+  "file": "xray/review/ankle-7.jpg",
   "type": "image",
-  "region": "skull-lat",
-  "title": "File:Rad 160601 Skull X-ray False color.nevit.jpg",
-  "credit": "Nevit Dilmen (talk)",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Rad_160601_Skull_X-ray_False_color.nevit.jpg"
+  "region": "ankle",
+  "title": "File:Left ankle x-ray, adult male.jpg",
+  "credit": "A medical image produced in the course of obtaining a diagnosis. Not a copyrightable work in the country of origin (Poland).",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Left_ankle_x-ray,_adult_male.jpg"
  },
  {
-  "file": "xray/review/skull-lat-2.jpg",
+  "file": "xray/review/ankle-8.jpg",
   "type": "image",
-  "region": "skull-lat",
-  "title": "File:False color medical X-ray 0706S1 nevit.jpg",
-  "credit": "Nevit Dilmen (talk)",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:False_color_medical_X-ray_0706S1_nevit.jpg"
+  "region": "ankle",
+  "title": "File:Right ankle x-ray, adult male.jpg",
+  "credit": "A medical image produced in the course of obtaining a diagnosis. Not a copyrightable work in the country of origin (Poland).",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Right_ankle_x-ray,_adult_male.jpg"
  },
  {
-  "file": "xray/review/skull-lat-3.jpg",
+  "file": "xray/review/foot-1.jpg",
   "type": "image",
-  "region": "skull-lat",
-  "title": "File:False color medical X-ray 0706S1 nevit remix.jpg",
-  "credit": "False_color_medical_X-ray_0706S1_nevit.jpg: Nevit Dilmen (talk)\nderivative work: Nevit",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:False_color_medical_X-ray_0706S1_nevit_remix.jpg"
- },
- {
-  "file": "xray/review/skull-lat-4.jpg",
-  "type": "image",
-  "region": "skull-lat",
-  "title": "File:X-ray from \"Psychosurgery and society\" Wellcome L0072638.jpg",
+  "region": "foot",
+  "title": "File:Radiograph; foot of a pantomime artist. Wellcome L0000623EB.jpg",
   "credit": "",
   "license": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_from_%22Psychosurgery_and_society%22_Wellcome_L0072638.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Radiograph;_foot_of_a_pantomime_artist._Wellcome_L0000623EB.jpg"
  },
  {
-  "file": "xray/review/skull-lat-5.jpg",
+  "file": "xray/review/foot-2.jpg",
   "type": "image",
-  "region": "skull-lat",
-  "title": "File:Fletcher Oxycephaly 20.jpg",
-  "credit": "H. Morley Fletcher",
+  "region": "foot",
+  "title": "File:Radiograph; foot of Leonard Schuster, aged six and a half. Wellcome L0000621EB.jpg",
+  "credit": "",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Radiograph;_foot_of_Leonard_Schuster,_aged_six_and_a_half._Wellcome_L0000621EB.jpg"
+ },
+ {
+  "file": "xray/review/foot-3.jpg",
+  "type": "image",
+  "region": "foot",
+  "title": "File:Bones of the ankle, and part of the foot and leg. Radiograph Wellcome L0026320.jpg",
+  "credit": "",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bones_of_the_ankle,_and_part_of_the_foot_and_leg._Radiograph_Wellcome_L0026320.jpg"
+ },
+ {
+  "file": "xray/review/foot-4.jpg",
+  "type": "image",
+  "region": "foot",
+  "title": "File:Laminitis radiograph with annotation.jpg",
+  "credit": "Malcolm Morley",
   "license": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Fletcher_Oxycephaly_20.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Laminitis_radiograph_with_annotation.jpg"
  },
  {
-  "file": "xray/review/skull-lat-6.jpg",
+  "file": "xray/review/foot-5.jpg",
   "type": "image",
-  "region": "skull-lat",
-  "title": "File:Gorham's disease.jpg",
-  "credit": "see above",
-  "license": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gorham%27s_disease.jpg"
- },
- {
-  "file": "xray/review/skull-lat-7.jpg",
-  "type": "image",
-  "region": "skull-lat",
-  "title": "File:Common-Avian-Infection-Plagued-the-Tyrant-Dinosaurs-pone.0007288.g003.jpg",
-  "credit": "Wolff E, Salisbury S, Horner J, Varricchio D",
-  "license": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Common-Avian-Infection-Plagued-the-Tyrant-Dinosaurs-pone.0007288.g003.jpg"
- },
- {
-  "file": "xray/review/lspine-ap-1.jpg",
-  "type": "image",
-  "region": "lspine-ap",
-  "title": "File:AP lumbar xray.jpg",
-  "credit": "FitBro",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:AP_lumbar_xray.jpg"
- },
- {
-  "file": "xray/review/lspine-ap-2.jpg",
-  "type": "image",
-  "region": "lspine-ap",
-  "title": "File:Lumbar Sacralization.jpg",
-  "credit": "Tsudeepshukla",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Lumbar_Sacralization.jpg"
- },
- {
-  "file": "xray/review/lspine-ap-3.jpg",
-  "type": "image",
-  "region": "lspine-ap",
-  "title": "File:LWS ap.jpg",
-  "credit": "Couraco",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:LWS_ap.jpg"
- },
- {
-  "file": "xray/review/lspine-ap-4.jpg",
-  "type": "image",
-  "region": "lspine-ap",
-  "title": "File:Hemisacralizacion L5.jpg",
-  "credit": "SCiardullo",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Hemisacralizacion_L5.jpg"
- },
- {
-  "file": "xray/review/lspine-ap-5.jpg",
-  "type": "image",
-  "region": "lspine-ap",
-  "title": "File:12a costilla hipoplásica.jpg",
-  "credit": "SCiardullo",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:12a_costilla_hipopl%C3%A1sica.jpg"
- },
- {
-  "file": "xray/review/hip-1.jpg",
-  "type": "image",
-  "region": "hip",
-  "title": "File:X-ray normal hip.jpg",
-  "credit": "Drhan9394",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_normal_hip.jpg"
- },
- {
-  "file": "xray/review/hip-2.jpg",
-  "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of a normal hip joint.jpg",
-  "credit": "Article authors: Ruiz Santiago, Fernando; Santiago Chinchilla, Alicia; Ansari, Afshin; Guzmán Álvarez, Luis; Castellano García, Maria del Mar; Martínez Martínez, Alberto; Tercedor Sánchez, Juan",
+  "region": "foot",
+  "title": "File:Right foot before surgery in a CT.png",
+  "credit": "ClemensDunzinger",
   "license": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip_joint.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Right_foot_before_surgery_in_a_CT.png"
  },
  {
-  "file": "xray/review/hip-3.jpg",
+  "file": "xray/review/foot-6.jpg",
   "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of hip with total arthroplasty - Anteroposterior.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_hip_with_total_arthroplasty_-_Anteroposterior.jpg"
- },
- {
-  "file": "xray/review/hip-4.jpg",
-  "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of hip with total arthroplasty - Lateral.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_hip_with_total_arthroplasty_-_Lateral.jpg"
- },
- {
-  "file": "xray/review/hip-5.jpg",
-  "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of normal hip.jpg",
-  "credit": "M A Modi, A D Mate, Amrit Nasta, A K Gvalani",
-  "license": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hip.jpg"
- },
- {
-  "file": "xray/review/hip-6.jpg",
-  "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of measurements on a normal hip.jpg",
-  "credit": "Fernando Ruiz Santiago,Alicia Santiago Chinchilla, Afshin Ansari, Luis Guzmán Álvarez, Maria del Mar Castellano García, Alberto Martínez Martínez, and Juan Tercedor Sánchez",
+  "region": "foot",
+  "title": "File:Side view of my right foot after OP.png",
+  "credit": "ClemensDunzinger",
   "license": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_measurements_on_a_normal_hip.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Side_view_of_my_right_foot_after_OP.png"
  },
  {
-  "file": "xray/review/hip-7.jpg",
+  "file": "xray/review/foot-7.jpg",
   "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of measurements in hip dysplasia.jpg",
-  "credit": "Fernando Ruiz Santiago,Alicia Santiago Chinchilla, Afshin Ansari, Luis Guzmán Álvarez, Maria del Mar Castellano García, Alberto Martínez Martínez, and Juan Tercedor Sánchez",
+  "region": "foot",
+  "title": "File:X-ray of normal right foot by lateral projection.jpg",
+  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg"
+ },
+ {
+  "file": "xray/review/foot-8.jpg",
+  "type": "image",
+  "region": "foot",
+  "title": "File:Foot by Arthur Schuster.jpg",
+  "credit": "Arthur Schuster (1851–1934)",
   "license": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_measurements_in_hip_dysplasia.jpg"
- },
- {
-  "file": "xray/review/hip-8.jpg",
-  "type": "image",
-  "region": "hip",
-  "title": "File:X-ray of soft tissue swelling of right thigh.jpg",
-  "credit": "M A Modi, A D Mate, Amrit Nasta, A K Gvalani",
-  "license": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_soft_tissue_swelling_of_right_thigh.jpg"
- },
- {
-  "file": "xray/review/knee-1.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of a normal knee by lateral projection.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg"
- },
- {
-  "file": "xray/review/knee-2.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of a normal knee by anteroposterior projection.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg"
- },
- {
-  "file": "xray/review/knee-3.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of a normal patella.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_patella.jpg"
- },
- {
-  "file": "xray/review/knee-4.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of the knee of a 9 year old female - case 1 - anteroposterior.jpg",
-  "credit": "Staff at the Department of Radiology, UC San Diego Health.",
-  "license": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_knee_of_a_9_year_old_female_-_case_1_-_anteroposterior.jpg"
- },
- {
-  "file": "xray/review/knee-5.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of patella and knees.jpg",
-  "credit": "BastienM",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_patella_and_knees.jpg"
- },
- {
-  "file": "xray/review/knee-6.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of normal hand by lateral projection.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_lateral_projection.jpg"
- },
- {
-  "file": "xray/review/knee-7.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of normal hand by dorsoplantar projection.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg"
- },
- {
-  "file": "xray/review/knee-8.jpg",
-  "type": "image",
-  "region": "knee",
-  "title": "File:X-ray of normal wrist by dorsoplantar projection.jpg",
-  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Foot_by_Arthur_Schuster.jpg"
  }
 ]
