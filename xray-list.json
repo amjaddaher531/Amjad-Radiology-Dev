@@ -219,5 +219,213 @@
    "خلفي أمامي PA",
    "PA"
   ]
+ },
+ {
+  "file": "xray-chest-1.jpg",
+  "type": "image",
+  "region": "chest",
+  "title": "File:Chest x-ray - posteroanterior view.jpg",
+  "credit": "O'Dea",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chest_x-ray_-_posteroanterior_view.jpg",
+  "view": [
+   "خلفي أمامي PA",
+   "PA"
+  ]
+ },
+ {
+  "file": "xray-chest-2.jpg",
+  "type": "image",
+  "region": "chest",
+  "title": "File:Normal PA chest x-ray (5414485536).jpg",
+  "credit": "Yale Rosen from USA",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_PA_chest_x-ray_(5414485536).jpg",
+  "view": [
+   "خلفي أمامي PA",
+   "PA"
+  ]
+ },
+ {
+  "file": "xray-chest-3.jpg",
+  "type": "image",
+  "region": "chest",
+  "title": "File:Normal posteroanterior (PA) chest radiograph (X-ray).jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+  "view": [
+   "خلفي أمامي PA",
+   "PA"
+  ]
+ },
+ {
+  "file": "xray-chest-4.jpg",
+  "type": "image",
+  "region": "chest",
+  "title": "File:Normal lateral chest radiograph (X-ray).jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+  "view": [
+   "جانبي",
+   "Lateral"
+  ]
+ },
+ {
+  "file": "xray-cspine-1.jpg",
+  "type": "image",
+  "region": "cspine",
+  "title": "File:HWS seitlich.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HWS_seitlich.jpg",
+  "view": [
+   "جانبي",
+   "Lateral"
+  ]
+ },
+ {
+  "file": "xray-cspine-2.jpg",
+  "type": "image",
+  "region": "cspine",
+  "title": "File:HWS seitlich 1.png",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HWS_seitlich_1.png",
+  "view": [
+   "جانبي",
+   "Lateral"
+  ]
+ },
+ {
+  "file": "xray-cspine-3.jpg",
+  "type": "image",
+  "region": "cspine",
+  "title": "File:HWS seitlich Annotation.jpg",
+  "credit": "Hellerhoff",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:HWS_seitlich_Annotation.jpg",
+  "view": [
+   "جانبي مع ترقيم الفقرات",
+   "Lateral, numbered"
+  ]
+ },
+ {
+  "file": "xray-cspine-4.jpg",
+  "type": "image",
+  "region": "cspine",
+  "title": "File:Normal atlanto-dental joint on X-ray.jpg",
+  "credit": "Hellerhoff, derivative by Mikael Häggström",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_atlanto-dental_joint_on_X-ray.jpg",
+  "view": [
+   "جانبي (C1-C2)",
+   "Lateral (C1-C2)"
+  ]
+ },
+ {
+  "file": "xray-ankle-1.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - frontal.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg",
+  "view": [
+   "أمامي خلفي AP",
+   "AP"
+  ]
+ },
+ {
+  "file": "xray-ankle-2.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - 15 degrees internal rotation.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_15_degrees_internal_rotation.jpg",
+  "view": [
+   "Mortise",
+   "Mortise"
+  ]
+ },
+ {
+  "file": "xray-ankle-3.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - lateral.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg",
+  "view": [
+   "جانبي",
+   "Lateral"
+  ]
+ },
+ {
+  "file": "xray-ankle-4.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of normal ankle - lateral oblique.jpg",
+  "credit": "Mikael Häggström",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral_oblique.jpg",
+  "view": [
+   "مائل",
+   "Oblique"
+  ]
+ },
+ {
+  "file": "xray-ankle-5.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:Left ankle x-ray, adult male.jpg",
+  "credit": "A medical image produced in the course of obtaining a diagnosis. Not a copyrightable work in the country of origin (Poland).",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Left_ankle_x-ray,_adult_male.jpg",
+  "view": [
+   "أمامي خلفي AP",
+   "AP"
+  ]
+ },
+ {
+  "file": "xray-ankle-6.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:Right ankle x-ray, adult male.jpg",
+  "credit": "A medical image produced in the course of obtaining a diagnosis. Not a copyrightable work in the country of origin (Poland).",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Right_ankle_x-ray,_adult_male.jpg",
+  "view": [
+   "أمامي خلفي AP",
+   "AP"
+  ]
+ },
+ {
+  "file": "xray-ankle-7.jpg",
+  "type": "image",
+  "region": "ankle",
+  "title": "File:X-ray of the ankle of a 9 year old female - case 1 - anteroposterior.jpg",
+  "credit": "Staff at the Department of Radiology, UC San Diego Health.",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_ankle_of_a_9_year_old_female_-_case_1_-_anteroposterior.jpg",
+  "view": [
+   "AP (طفل)",
+   "AP (child)"
+  ]
+ },
+ {
+  "file": "xray-foot-1.jpg",
+  "type": "image",
+  "region": "foot",
+  "title": "File:X-ray of normal right foot by lateral projection.jpg",
+  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg",
+  "view": [
+   "جانبي",
+   "Lateral"
+  ]
  }
 ]
